@@ -1,0 +1,80 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Set 2 | Simulador de test</title>
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1 id="dataset-title">Set 2</h1>
+    <p id="dataset-subtitle">Temario 2</p>
+  </header>
+
+  <main class="layout">
+    <section id="view-home" class="card view active" aria-labelledby="home-title">
+      <h2 id="home-title">Configurar test</h2>
+
+      <form id="setup-form" class="form-grid">
+        <fieldset>
+          <legend>Modo</legend>
+          <label><input type="radio" name="mode" value="unit" checked /> Por unidad</label>
+          <label><input type="radio" name="mode" value="mixed" /> Mixto (todos los temas)</label>
+          <label><input type="radio" name="mode" value="failed" /> Repaso de falladas</label>
+        </fieldset>
+
+        <label for="unit-select">Unidad</label>
+        <select id="unit-select" name="unit" aria-describedby="unit-help"></select>
+        <small id="unit-help" class="muted">Solo aplica para "Por unidad".</small>
+
+        <label for="question-count">Numero de preguntas</label>
+        <select id="question-count" name="questionCount">
+          <option value="10">10</option>
+          <option value="15">15</option>
+          <option value="20" selected>20</option>
+        </select>
+
+        <button type="submit" class="btn primary">Iniciar test</button>
+      </form>
+
+      <section class="stats" aria-live="polite">
+        <h3>Tu progreso</h3>
+        <p id="failed-count">Preguntas falladas registradas: 0</p>
+        <p id="history-count">Intentos guardados: 0</p>
+      </section>
+    </section>
+
+    <section id="view-test" class="card view" aria-labelledby="test-title">
+      <div class="test-head">
+        <h2 id="test-title">Realizando test</h2>
+        <p id="test-meta"></p>
+      </div>
+
+      <div id="question-box" class="question-box"></div>
+
+      <nav class="test-nav" aria-label="Navegacion del test">
+        <button id="prev-btn" class="btn">Anterior</button>
+        <button id="next-btn" class="btn">Siguiente</button>
+        <button id="finish-btn" class="btn primary">Entregar test</button>
+      </nav>
+    </section>
+
+    <section id="view-results" class="card view" aria-labelledby="results-title">
+      <h2 id="results-title">Resultados</h2>
+      <div id="score-box" class="score-box"></div>
+      <div id="review-box" class="review-box"></div>
+      <button id="restart-btn" class="btn primary">Nuevo test</button>
+    </section>
+  </main>
+
+  <script>
+    window.SI_APP_CONFIG = {
+      setId: "set2",
+      setLabel: "Set 2 - Temario Unidades 01-11"
+    };
+  </script>
+  <script src="data/questions.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
