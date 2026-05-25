@@ -749,19 +749,9 @@ for unit, seeds in seed_data.items():
 
     q_index = 1
     for seed in seeds:
-        for variant in range(4):
-            if variant == 0:
-                statement = seed["question"]
-                explanation = seed["explanation"]
-            elif variant == 1:
-                statement = f"En relacion con {seed['topicRef']}, selecciona la opcion correcta."
-                explanation = seed["explanation"] + " Esta pregunta repasa el mismo concepto en formato contextual."
-            elif variant == 2:
-                statement = f"Sobre {seed['topicRef']}, indica la afirmacion correcta."
-                explanation = seed["explanation"] + " Esta variante cambia el enunciado para reforzar la comprension."
-            else:
-                statement = f"Marca la opcion correcta segun {seed['topicRef']}."
-                explanation = seed["explanation"] + " Esta variante valida el mismo contenido con redaccion alternativa."
+        for _ in range(4):
+            statement = seed["question"]
+            explanation = seed["explanation"]
 
             options = [seed["correct"], *seed["wrongs"]]
             rng.shuffle(options)

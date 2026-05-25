@@ -29,7 +29,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI01-002",
     "unit": 1,
-    "statement": "En relacion con SI01 1 Sistema Informatico, selecciona la opcion correcta.",
+    "statement": "¿Que elemento pertenece al hardware de un sistema informatico?",
     "options": [
       "La licencia de uso del software",
       "La memoria RAM instalada en la placa base",
@@ -37,13 +37,13 @@ window.SI_QUESTIONS = [
       "El navegador web"
     ],
     "correctIndex": 1,
-    "explanation": "El hardware son componentes fisicos; la RAM es un modulo electronico tangible. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El hardware son componentes fisicos; la RAM es un modulo electronico tangible.",
     "topicRef": "SI01 1 Sistema Informatico"
   },
   {
     "id": "SI01-003",
     "unit": 1,
-    "statement": "Sobre SI01 1 Sistema Informatico, indica la afirmacion correcta.",
+    "statement": "¿Que elemento pertenece al hardware de un sistema informatico?",
     "options": [
       "La licencia de uso del software",
       "La memoria RAM instalada en la placa base",
@@ -51,13 +51,13 @@ window.SI_QUESTIONS = [
       "El sistema operativo"
     ],
     "correctIndex": 1,
-    "explanation": "El hardware son componentes fisicos; la RAM es un modulo electronico tangible. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El hardware son componentes fisicos; la RAM es un modulo electronico tangible.",
     "topicRef": "SI01 1 Sistema Informatico"
   },
   {
     "id": "SI01-004",
     "unit": 1,
-    "statement": "Marca la opcion correcta segun SI01 1 Sistema Informatico.",
+    "statement": "¿Que elemento pertenece al hardware de un sistema informatico?",
     "options": [
       "El sistema operativo",
       "El navegador web",
@@ -65,7 +65,7 @@ window.SI_QUESTIONS = [
       "La memoria RAM instalada en la placa base"
     ],
     "correctIndex": 3,
-    "explanation": "El hardware son componentes fisicos; la RAM es un modulo electronico tangible. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El hardware son componentes fisicos; la RAM es un modulo electronico tangible.",
     "topicRef": "SI01 1 Sistema Informatico"
   },
   {
@@ -85,7 +85,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI01-006",
     "unit": 1,
-    "statement": "En relacion con SI01 1 Sistema Informatico, selecciona la opcion correcta.",
+    "statement": "¿Como se denomina el software grabado en memoria no volatil que controla funciones basicas del equipo?",
     "options": [
       "Firmware",
       "Driver grafico",
@@ -93,13 +93,13 @@ window.SI_QUESTIONS = [
       "Aplicacion ofimatica"
     ],
     "correctIndex": 0,
-    "explanation": "El firmware reside en ROM/flash y ofrece control basico de dispositivos. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El firmware reside en ROM/flash y ofrece control basico de dispositivos.",
     "topicRef": "SI01 1 Sistema Informatico"
   },
   {
     "id": "SI01-007",
     "unit": 1,
-    "statement": "Sobre SI01 1 Sistema Informatico, indica la afirmacion correcta.",
+    "statement": "¿Como se denomina el software grabado en memoria no volatil que controla funciones basicas del equipo?",
     "options": [
       "Firmware",
       "Aplicacion ofimatica",
@@ -107,13 +107,13 @@ window.SI_QUESTIONS = [
       "Driver grafico"
     ],
     "correctIndex": 0,
-    "explanation": "El firmware reside en ROM/flash y ofrece control basico de dispositivos. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El firmware reside en ROM/flash y ofrece control basico de dispositivos.",
     "topicRef": "SI01 1 Sistema Informatico"
   },
   {
     "id": "SI01-008",
     "unit": 1,
-    "statement": "Marca la opcion correcta segun SI01 1 Sistema Informatico.",
+    "statement": "¿Como se denomina el software grabado en memoria no volatil que controla funciones basicas del equipo?",
     "options": [
       "Hypervisor",
       "Aplicacion ofimatica",
@@ -121,7 +121,7 @@ window.SI_QUESTIONS = [
       "Firmware"
     ],
     "correctIndex": 3,
-    "explanation": "El firmware reside en ROM/flash y ofrece control basico de dispositivos. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El firmware reside en ROM/flash y ofrece control basico de dispositivos.",
     "topicRef": "SI01 1 Sistema Informatico"
   },
   {
@@ -141,7 +141,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI01-010",
     "unit": 1,
-    "statement": "En relacion con SI01 Clasificacion de ordenadores, selecciona la opcion correcta.",
+    "statement": "¿Para que destaca un superordenador frente a otros equipos?",
     "options": [
       "Para editar texto en oficinas pequenas",
       "Para almacenar copias de seguridad en cinta",
@@ -149,13 +149,13 @@ window.SI_QUESTIONS = [
       "Para sustituir todos los switches de red"
     ],
     "correctIndex": 2,
-    "explanation": "Los superordenadores se orientan a alto rendimiento de calculo paralelo. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Los superordenadores se orientan a alto rendimiento de calculo paralelo.",
     "topicRef": "SI01 Clasificacion de ordenadores"
   },
   {
     "id": "SI01-011",
     "unit": 1,
-    "statement": "Sobre SI01 Clasificacion de ordenadores, indica la afirmacion correcta.",
+    "statement": "¿Para que destaca un superordenador frente a otros equipos?",
     "options": [
       "Para sustituir todos los switches de red",
       "Para editar texto en oficinas pequenas",
@@ -163,13 +163,13 @@ window.SI_QUESTIONS = [
       "Para almacenar copias de seguridad en cinta"
     ],
     "correctIndex": 2,
-    "explanation": "Los superordenadores se orientan a alto rendimiento de calculo paralelo. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Los superordenadores se orientan a alto rendimiento de calculo paralelo.",
     "topicRef": "SI01 Clasificacion de ordenadores"
   },
   {
     "id": "SI01-012",
     "unit": 1,
-    "statement": "Marca la opcion correcta segun SI01 Clasificacion de ordenadores.",
+    "statement": "¿Para que destaca un superordenador frente a otros equipos?",
     "options": [
       "Para calculo cientifico masivo y simulaciones complejas",
       "Para almacenar copias de seguridad en cinta",
@@ -177,7 +177,7 @@ window.SI_QUESTIONS = [
       "Para editar texto en oficinas pequenas"
     ],
     "correctIndex": 0,
-    "explanation": "Los superordenadores se orientan a alto rendimiento de calculo paralelo. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Los superordenadores se orientan a alto rendimiento de calculo paralelo.",
     "topicRef": "SI01 Clasificacion de ordenadores"
   },
   {
@@ -197,7 +197,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI01-014",
     "unit": 1,
-    "statement": "En relacion con SI01 Clasificacion de ordenadores, selecciona la opcion correcta.",
+    "statement": "¿Que caracteristica define mejor a un mainframe?",
     "options": [
       "No admite redundancia de hardware",
       "Solo se usa sin sistema operativo",
@@ -205,13 +205,13 @@ window.SI_QUESTIONS = [
       "Se diseña para videojuegos domesticos"
     ],
     "correctIndex": 2,
-    "explanation": "El mainframe prioriza concurrencia, estabilidad y capacidad transaccional. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El mainframe prioriza concurrencia, estabilidad y capacidad transaccional.",
     "topicRef": "SI01 Clasificacion de ordenadores"
   },
   {
     "id": "SI01-015",
     "unit": 1,
-    "statement": "Sobre SI01 Clasificacion de ordenadores, indica la afirmacion correcta.",
+    "statement": "¿Que caracteristica define mejor a un mainframe?",
     "options": [
       "Procesa muchas transacciones y usuarios concurrentes con alta fiabilidad",
       "Se diseña para videojuegos domesticos",
@@ -219,13 +219,13 @@ window.SI_QUESTIONS = [
       "Solo se usa sin sistema operativo"
     ],
     "correctIndex": 0,
-    "explanation": "El mainframe prioriza concurrencia, estabilidad y capacidad transaccional. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El mainframe prioriza concurrencia, estabilidad y capacidad transaccional.",
     "topicRef": "SI01 Clasificacion de ordenadores"
   },
   {
     "id": "SI01-016",
     "unit": 1,
-    "statement": "Marca la opcion correcta segun SI01 Clasificacion de ordenadores.",
+    "statement": "¿Que caracteristica define mejor a un mainframe?",
     "options": [
       "No admite redundancia de hardware",
       "Procesa muchas transacciones y usuarios concurrentes con alta fiabilidad",
@@ -233,7 +233,7 @@ window.SI_QUESTIONS = [
       "Solo se usa sin sistema operativo"
     ],
     "correctIndex": 1,
-    "explanation": "El mainframe prioriza concurrencia, estabilidad y capacidad transaccional. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El mainframe prioriza concurrencia, estabilidad y capacidad transaccional.",
     "topicRef": "SI01 Clasificacion de ordenadores"
   },
   {
@@ -253,7 +253,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI01-018",
     "unit": 1,
-    "statement": "En relacion con SI01 Arquitectura de un ordenador, selecciona la opcion correcta.",
+    "statement": "¿Cual es la funcion principal de la CPU?",
     "options": [
       "Ejecutar instrucciones y coordinar el resto de componentes",
       "Convertir paquetes IP en senales de video",
@@ -261,13 +261,13 @@ window.SI_QUESTIONS = [
       "Sustituir al sistema operativo"
     ],
     "correctIndex": 0,
-    "explanation": "La CPU interpreta y ejecuta instrucciones, coordinando operaciones del sistema. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "La CPU interpreta y ejecuta instrucciones, coordinando operaciones del sistema.",
     "topicRef": "SI01 Arquitectura de un ordenador"
   },
   {
     "id": "SI01-019",
     "unit": 1,
-    "statement": "Sobre SI01 Arquitectura de un ordenador, indica la afirmacion correcta.",
+    "statement": "¿Cual es la funcion principal de la CPU?",
     "options": [
       "Ejecutar instrucciones y coordinar el resto de componentes",
       "Convertir paquetes IP en senales de video",
@@ -275,13 +275,13 @@ window.SI_QUESTIONS = [
       "Almacenar datos de forma permanente como un SSD"
     ],
     "correctIndex": 0,
-    "explanation": "La CPU interpreta y ejecuta instrucciones, coordinando operaciones del sistema. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "La CPU interpreta y ejecuta instrucciones, coordinando operaciones del sistema.",
     "topicRef": "SI01 Arquitectura de un ordenador"
   },
   {
     "id": "SI01-020",
     "unit": 1,
-    "statement": "Marca la opcion correcta segun SI01 Arquitectura de un ordenador.",
+    "statement": "¿Cual es la funcion principal de la CPU?",
     "options": [
       "Ejecutar instrucciones y coordinar el resto de componentes",
       "Almacenar datos de forma permanente como un SSD",
@@ -289,7 +289,7 @@ window.SI_QUESTIONS = [
       "Sustituir al sistema operativo"
     ],
     "correctIndex": 0,
-    "explanation": "La CPU interpreta y ejecuta instrucciones, coordinando operaciones del sistema. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "La CPU interpreta y ejecuta instrucciones, coordinando operaciones del sistema.",
     "topicRef": "SI01 Arquitectura de un ordenador"
   },
   {
@@ -309,7 +309,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI01-022",
     "unit": 1,
-    "statement": "En relacion con SI01 Arquitectura de un ordenador, selecciona la opcion correcta.",
+    "statement": "¿Que unidad se utiliza para medir la frecuencia de reloj de un procesador?",
     "options": [
       "Voltio (V)",
       "Hertz (Hz)",
@@ -317,13 +317,13 @@ window.SI_QUESTIONS = [
       "Byte (B)"
     ],
     "correctIndex": 1,
-    "explanation": "La frecuencia expresa ciclos por segundo, medidos en hertzios. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "La frecuencia expresa ciclos por segundo, medidos en hertzios.",
     "topicRef": "SI01 Arquitectura de un ordenador"
   },
   {
     "id": "SI01-023",
     "unit": 1,
-    "statement": "Sobre SI01 Arquitectura de un ordenador, indica la afirmacion correcta.",
+    "statement": "¿Que unidad se utiliza para medir la frecuencia de reloj de un procesador?",
     "options": [
       "Byte (B)",
       "Voltio (V)",
@@ -331,13 +331,13 @@ window.SI_QUESTIONS = [
       "Hertz (Hz)"
     ],
     "correctIndex": 3,
-    "explanation": "La frecuencia expresa ciclos por segundo, medidos en hertzios. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "La frecuencia expresa ciclos por segundo, medidos en hertzios.",
     "topicRef": "SI01 Arquitectura de un ordenador"
   },
   {
     "id": "SI01-024",
     "unit": 1,
-    "statement": "Marca la opcion correcta segun SI01 Arquitectura de un ordenador.",
+    "statement": "¿Que unidad se utiliza para medir la frecuencia de reloj de un procesador?",
     "options": [
       "Pixel (px)",
       "Voltio (V)",
@@ -345,7 +345,7 @@ window.SI_QUESTIONS = [
       "Hertz (Hz)"
     ],
     "correctIndex": 3,
-    "explanation": "La frecuencia expresa ciclos por segundo, medidos en hertzios. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "La frecuencia expresa ciclos por segundo, medidos en hertzios.",
     "topicRef": "SI01 Arquitectura de un ordenador"
   },
   {
@@ -365,7 +365,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI01-026",
     "unit": 1,
-    "statement": "En relacion con SI01 Arquitectura de un ordenador, selecciona la opcion correcta.",
+    "statement": "¿Que representa un byte en arquitectura digital?",
     "options": [
       "La mitad de un bit",
       "Un conjunto de 8 bits",
@@ -373,13 +373,13 @@ window.SI_QUESTIONS = [
       "Un conjunto de 16 bits"
     ],
     "correctIndex": 1,
-    "explanation": "Por convencion, 1 byte equivale a 8 bits. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Por convencion, 1 byte equivale a 8 bits.",
     "topicRef": "SI01 Arquitectura de un ordenador"
   },
   {
     "id": "SI01-027",
     "unit": 1,
-    "statement": "Sobre SI01 Arquitectura de un ordenador, indica la afirmacion correcta.",
+    "statement": "¿Que representa un byte en arquitectura digital?",
     "options": [
       "Un conjunto de 8 bits",
       "Un conjunto de 16 bits",
@@ -387,13 +387,13 @@ window.SI_QUESTIONS = [
       "La mitad de un bit"
     ],
     "correctIndex": 0,
-    "explanation": "Por convencion, 1 byte equivale a 8 bits. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Por convencion, 1 byte equivale a 8 bits.",
     "topicRef": "SI01 Arquitectura de un ordenador"
   },
   {
     "id": "SI01-028",
     "unit": 1,
-    "statement": "Marca la opcion correcta segun SI01 Arquitectura de un ordenador.",
+    "statement": "¿Que representa un byte en arquitectura digital?",
     "options": [
       "Un conjunto de 16 bits",
       "La mitad de un bit",
@@ -401,7 +401,7 @@ window.SI_QUESTIONS = [
       "Un ciclo de CPU"
     ],
     "correctIndex": 2,
-    "explanation": "Por convencion, 1 byte equivale a 8 bits. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Por convencion, 1 byte equivale a 8 bits.",
     "topicRef": "SI01 Arquitectura de un ordenador"
   },
   {
@@ -421,7 +421,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI01-030",
     "unit": 1,
-    "statement": "En relacion con SI01 Perifericos, selecciona la opcion correcta.",
+    "statement": "¿Cual de estos dispositivos es de entrada de datos?",
     "options": [
       "Proyector",
       "Monitor",
@@ -429,13 +429,13 @@ window.SI_QUESTIONS = [
       "Altavoz"
     ],
     "correctIndex": 2,
-    "explanation": "El teclado introduce datos hacia el sistema, por eso es periferico de entrada. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El teclado introduce datos hacia el sistema, por eso es periferico de entrada.",
     "topicRef": "SI01 Perifericos"
   },
   {
     "id": "SI01-031",
     "unit": 1,
-    "statement": "Sobre SI01 Perifericos, indica la afirmacion correcta.",
+    "statement": "¿Cual de estos dispositivos es de entrada de datos?",
     "options": [
       "Proyector",
       "Monitor",
@@ -443,13 +443,13 @@ window.SI_QUESTIONS = [
       "Altavoz"
     ],
     "correctIndex": 2,
-    "explanation": "El teclado introduce datos hacia el sistema, por eso es periferico de entrada. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El teclado introduce datos hacia el sistema, por eso es periferico de entrada.",
     "topicRef": "SI01 Perifericos"
   },
   {
     "id": "SI01-032",
     "unit": 1,
-    "statement": "Marca la opcion correcta segun SI01 Perifericos.",
+    "statement": "¿Cual de estos dispositivos es de entrada de datos?",
     "options": [
       "Monitor",
       "Teclado",
@@ -457,7 +457,7 @@ window.SI_QUESTIONS = [
       "Altavoz"
     ],
     "correctIndex": 1,
-    "explanation": "El teclado introduce datos hacia el sistema, por eso es periferico de entrada. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El teclado introduce datos hacia el sistema, por eso es periferico de entrada.",
     "topicRef": "SI01 Perifericos"
   },
   {
@@ -477,7 +477,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI01-034",
     "unit": 1,
-    "statement": "En relacion con SI01 Arquitectura de von Neumann, selecciona la opcion correcta.",
+    "statement": "En el modelo de von Neumann, ¿que componente almacena instrucciones y datos en memoria principal?",
     "options": [
       "Dos CPUs separadas para datos y programas",
       "Solo registros sin RAM",
@@ -485,13 +485,13 @@ window.SI_QUESTIONS = [
       "Una memoria comun para datos e instrucciones"
     ],
     "correctIndex": 3,
-    "explanation": "Von Neumann define una memoria compartida para instrucciones y datos. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Von Neumann define una memoria compartida para instrucciones y datos.",
     "topicRef": "SI01 Arquitectura de von Neumann"
   },
   {
     "id": "SI01-035",
     "unit": 1,
-    "statement": "Sobre SI01 Arquitectura de von Neumann, indica la afirmacion correcta.",
+    "statement": "En el modelo de von Neumann, ¿que componente almacena instrucciones y datos en memoria principal?",
     "options": [
       "Memoria exclusiva de video",
       "Una memoria comun para datos e instrucciones",
@@ -499,13 +499,13 @@ window.SI_QUESTIONS = [
       "Dos CPUs separadas para datos y programas"
     ],
     "correctIndex": 1,
-    "explanation": "Von Neumann define una memoria compartida para instrucciones y datos. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Von Neumann define una memoria compartida para instrucciones y datos.",
     "topicRef": "SI01 Arquitectura de von Neumann"
   },
   {
     "id": "SI01-036",
     "unit": 1,
-    "statement": "Marca la opcion correcta segun SI01 Arquitectura de von Neumann.",
+    "statement": "En el modelo de von Neumann, ¿que componente almacena instrucciones y datos en memoria principal?",
     "options": [
       "Memoria exclusiva de video",
       "Dos CPUs separadas para datos y programas",
@@ -513,7 +513,7 @@ window.SI_QUESTIONS = [
       "Una memoria comun para datos e instrucciones"
     ],
     "correctIndex": 3,
-    "explanation": "Von Neumann define una memoria compartida para instrucciones y datos. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Von Neumann define una memoria compartida para instrucciones y datos.",
     "topicRef": "SI01 Arquitectura de von Neumann"
   },
   {
@@ -533,7 +533,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI01-038",
     "unit": 1,
-    "statement": "En relacion con SI01 Software de sistema, selecciona la opcion correcta.",
+    "statement": "¿Que tipo de software gestiona recursos hardware y sirve de base para aplicaciones?",
     "options": [
       "Sistema operativo",
       "Cliente de correo",
@@ -541,13 +541,13 @@ window.SI_QUESTIONS = [
       "Editor de imagen"
     ],
     "correctIndex": 0,
-    "explanation": "El sistema operativo administra CPU, memoria, dispositivos y procesos. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El sistema operativo administra CPU, memoria, dispositivos y procesos.",
     "topicRef": "SI01 Software de sistema"
   },
   {
     "id": "SI01-039",
     "unit": 1,
-    "statement": "Sobre SI01 Software de sistema, indica la afirmacion correcta.",
+    "statement": "¿Que tipo de software gestiona recursos hardware y sirve de base para aplicaciones?",
     "options": [
       "Sistema operativo",
       "Cliente de correo",
@@ -555,13 +555,13 @@ window.SI_QUESTIONS = [
       "Editor de imagen"
     ],
     "correctIndex": 0,
-    "explanation": "El sistema operativo administra CPU, memoria, dispositivos y procesos. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El sistema operativo administra CPU, memoria, dispositivos y procesos.",
     "topicRef": "SI01 Software de sistema"
   },
   {
     "id": "SI01-040",
     "unit": 1,
-    "statement": "Marca la opcion correcta segun SI01 Software de sistema.",
+    "statement": "¿Que tipo de software gestiona recursos hardware y sirve de base para aplicaciones?",
     "options": [
       "Editor de imagen",
       "Suite ofimatica",
@@ -569,7 +569,7 @@ window.SI_QUESTIONS = [
       "Cliente de correo"
     ],
     "correctIndex": 2,
-    "explanation": "El sistema operativo administra CPU, memoria, dispositivos y procesos. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El sistema operativo administra CPU, memoria, dispositivos y procesos.",
     "topicRef": "SI01 Software de sistema"
   },
   {
@@ -589,7 +589,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI02-002",
     "unit": 2,
-    "statement": "En relacion con SI02 1 Software de un sistema informatico, selecciona la opcion correcta.",
+    "statement": "¿Que software se encarga de gestionar recursos y dar servicios basicos al resto de programas?",
     "options": [
       "Software de aplicacion exclusivamente",
       "Firmware de impresora",
@@ -597,13 +597,13 @@ window.SI_QUESTIONS = [
       "Unicamente hojas de calculo"
     ],
     "correctIndex": 2,
-    "explanation": "El software de sistema incluye SO y utilidades base para el funcionamiento general. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El software de sistema incluye SO y utilidades base para el funcionamiento general.",
     "topicRef": "SI02 1 Software de un sistema informatico"
   },
   {
     "id": "SI02-003",
     "unit": 2,
-    "statement": "Sobre SI02 1 Software de un sistema informatico, indica la afirmacion correcta.",
+    "statement": "¿Que software se encarga de gestionar recursos y dar servicios basicos al resto de programas?",
     "options": [
       "Software de aplicacion exclusivamente",
       "Unicamente hojas de calculo",
@@ -611,13 +611,13 @@ window.SI_QUESTIONS = [
       "Software de sistema"
     ],
     "correctIndex": 3,
-    "explanation": "El software de sistema incluye SO y utilidades base para el funcionamiento general. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El software de sistema incluye SO y utilidades base para el funcionamiento general.",
     "topicRef": "SI02 1 Software de un sistema informatico"
   },
   {
     "id": "SI02-004",
     "unit": 2,
-    "statement": "Marca la opcion correcta segun SI02 1 Software de un sistema informatico.",
+    "statement": "¿Que software se encarga de gestionar recursos y dar servicios basicos al resto de programas?",
     "options": [
       "Unicamente hojas de calculo",
       "Software de sistema",
@@ -625,7 +625,7 @@ window.SI_QUESTIONS = [
       "Firmware de impresora"
     ],
     "correctIndex": 1,
-    "explanation": "El software de sistema incluye SO y utilidades base para el funcionamiento general. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El software de sistema incluye SO y utilidades base para el funcionamiento general.",
     "topicRef": "SI02 1 Software de un sistema informatico"
   },
   {
@@ -645,7 +645,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI02-006",
     "unit": 2,
-    "statement": "En relacion con SI02 1.1 Requisitos de instalacion, selecciona la opcion correcta.",
+    "statement": "Antes de instalar una aplicacion, ¿que comprobacion es prioritaria?",
     "options": [
       "Cambiar siempre la tabla de particiones",
       "Eliminar todos los usuarios locales",
@@ -653,13 +653,13 @@ window.SI_QUESTIONS = [
       "Desactivar definitivamente las actualizaciones"
     ],
     "correctIndex": 2,
-    "explanation": "Comprobar requisitos evita instalaciones fallidas y bajo rendimiento. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Comprobar requisitos evita instalaciones fallidas y bajo rendimiento.",
     "topicRef": "SI02 1.1 Requisitos de instalacion"
   },
   {
     "id": "SI02-007",
     "unit": 2,
-    "statement": "Sobre SI02 1.1 Requisitos de instalacion, indica la afirmacion correcta.",
+    "statement": "Antes de instalar una aplicacion, ¿que comprobacion es prioritaria?",
     "options": [
       "Desactivar definitivamente las actualizaciones",
       "Cambiar siempre la tabla de particiones",
@@ -667,13 +667,13 @@ window.SI_QUESTIONS = [
       "Eliminar todos los usuarios locales"
     ],
     "correctIndex": 2,
-    "explanation": "Comprobar requisitos evita instalaciones fallidas y bajo rendimiento. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Comprobar requisitos evita instalaciones fallidas y bajo rendimiento.",
     "topicRef": "SI02 1.1 Requisitos de instalacion"
   },
   {
     "id": "SI02-008",
     "unit": 2,
-    "statement": "Marca la opcion correcta segun SI02 1.1 Requisitos de instalacion.",
+    "statement": "Antes de instalar una aplicacion, ¿que comprobacion es prioritaria?",
     "options": [
       "Verificar requisitos minimos de hardware y sistema",
       "Desactivar definitivamente las actualizaciones",
@@ -681,7 +681,7 @@ window.SI_QUESTIONS = [
       "Eliminar todos los usuarios locales"
     ],
     "correctIndex": 0,
-    "explanation": "Comprobar requisitos evita instalaciones fallidas y bajo rendimiento. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Comprobar requisitos evita instalaciones fallidas y bajo rendimiento.",
     "topicRef": "SI02 1.1 Requisitos de instalacion"
   },
   {
@@ -701,7 +701,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI02-010",
     "unit": 2,
-    "statement": "En relacion con SI02 1.2 Ejecucion del programa de instalacion, selecciona la opcion correcta.",
+    "statement": "¿Que funcion cumple normalmente un asistente de instalacion?",
     "options": [
       "Convertir discos MBR en GPT sin permiso",
       "Guiar al usuario paso a paso en la copia y configuracion inicial",
@@ -709,13 +709,13 @@ window.SI_QUESTIONS = [
       "Eliminar controladores del sistema"
     ],
     "correctIndex": 1,
-    "explanation": "El instalador dirige fases como licencia, ruta de destino y componentes. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El instalador dirige fases como licencia, ruta de destino y componentes.",
     "topicRef": "SI02 1.2 Ejecucion del programa de instalacion"
   },
   {
     "id": "SI02-011",
     "unit": 2,
-    "statement": "Sobre SI02 1.2 Ejecucion del programa de instalacion, indica la afirmacion correcta.",
+    "statement": "¿Que funcion cumple normalmente un asistente de instalacion?",
     "options": [
       "Convertir discos MBR en GPT sin permiso",
       "Guiar al usuario paso a paso en la copia y configuracion inicial",
@@ -723,13 +723,13 @@ window.SI_QUESTIONS = [
       "Reemplazar al antivirus de forma obligatoria"
     ],
     "correctIndex": 1,
-    "explanation": "El instalador dirige fases como licencia, ruta de destino y componentes. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El instalador dirige fases como licencia, ruta de destino y componentes.",
     "topicRef": "SI02 1.2 Ejecucion del programa de instalacion"
   },
   {
     "id": "SI02-012",
     "unit": 2,
-    "statement": "Marca la opcion correcta segun SI02 1.2 Ejecucion del programa de instalacion.",
+    "statement": "¿Que funcion cumple normalmente un asistente de instalacion?",
     "options": [
       "Reemplazar al antivirus de forma obligatoria",
       "Eliminar controladores del sistema",
@@ -737,7 +737,7 @@ window.SI_QUESTIONS = [
       "Guiar al usuario paso a paso en la copia y configuracion inicial"
     ],
     "correctIndex": 3,
-    "explanation": "El instalador dirige fases como licencia, ruta de destino y componentes. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El instalador dirige fases como licencia, ruta de destino y componentes.",
     "topicRef": "SI02 1.2 Ejecucion del programa de instalacion"
   },
   {
@@ -757,7 +757,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI02-014",
     "unit": 2,
-    "statement": "En relacion con SI02 1.3 Configuracion de la aplicacion, selecciona la opcion correcta.",
+    "statement": "¿Que opcion de instalacion suele permitir elegir componentes concretos?",
     "options": [
       "Instalacion silenciosa sin parametros",
       "Modo seguro de arranque",
@@ -765,13 +765,13 @@ window.SI_QUESTIONS = [
       "Instalacion personalizada"
     ],
     "correctIndex": 3,
-    "explanation": "La modalidad personalizada habilita seleccionar caracteristicas y rutas. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "La modalidad personalizada habilita seleccionar caracteristicas y rutas.",
     "topicRef": "SI02 1.3 Configuracion de la aplicacion"
   },
   {
     "id": "SI02-015",
     "unit": 2,
-    "statement": "Sobre SI02 1.3 Configuracion de la aplicacion, indica la afirmacion correcta.",
+    "statement": "¿Que opcion de instalacion suele permitir elegir componentes concretos?",
     "options": [
       "Instalacion personalizada",
       "Instalacion silenciosa sin parametros",
@@ -779,13 +779,13 @@ window.SI_QUESTIONS = [
       "Arranque dual"
     ],
     "correctIndex": 0,
-    "explanation": "La modalidad personalizada habilita seleccionar caracteristicas y rutas. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "La modalidad personalizada habilita seleccionar caracteristicas y rutas.",
     "topicRef": "SI02 1.3 Configuracion de la aplicacion"
   },
   {
     "id": "SI02-016",
     "unit": 2,
-    "statement": "Marca la opcion correcta segun SI02 1.3 Configuracion de la aplicacion.",
+    "statement": "¿Que opcion de instalacion suele permitir elegir componentes concretos?",
     "options": [
       "Arranque dual",
       "Modo seguro de arranque",
@@ -793,7 +793,7 @@ window.SI_QUESTIONS = [
       "Instalacion silenciosa sin parametros"
     ],
     "correctIndex": 2,
-    "explanation": "La modalidad personalizada habilita seleccionar caracteristicas y rutas. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "La modalidad personalizada habilita seleccionar caracteristicas y rutas.",
     "topicRef": "SI02 1.3 Configuracion de la aplicacion"
   },
   {
@@ -813,7 +813,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI02-018",
     "unit": 2,
-    "statement": "En relacion con SI02 Controladores, selecciona la opcion correcta.",
+    "statement": "¿Para que sirve un controlador (driver)?",
     "options": [
       "Disenar paginas web",
       "Permite que el sistema operativo se comunique con un dispositivo hardware",
@@ -821,13 +821,13 @@ window.SI_QUESTIONS = [
       "Sustituir la BIOS"
     ],
     "correctIndex": 1,
-    "explanation": "El driver traduce instrucciones del SO al lenguaje del dispositivo. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El driver traduce instrucciones del SO al lenguaje del dispositivo.",
     "topicRef": "SI02 Controladores"
   },
   {
     "id": "SI02-019",
     "unit": 2,
-    "statement": "Sobre SI02 Controladores, indica la afirmacion correcta.",
+    "statement": "¿Para que sirve un controlador (driver)?",
     "options": [
       "Disenar paginas web",
       "Sustituir la BIOS",
@@ -835,13 +835,13 @@ window.SI_QUESTIONS = [
       "Permite que el sistema operativo se comunique con un dispositivo hardware"
     ],
     "correctIndex": 3,
-    "explanation": "El driver traduce instrucciones del SO al lenguaje del dispositivo. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El driver traduce instrucciones del SO al lenguaje del dispositivo.",
     "topicRef": "SI02 Controladores"
   },
   {
     "id": "SI02-020",
     "unit": 2,
-    "statement": "Marca la opcion correcta segun SI02 Controladores.",
+    "statement": "¿Para que sirve un controlador (driver)?",
     "options": [
       "Disenar paginas web",
       "Comprimir ficheros multimedia",
@@ -849,7 +849,7 @@ window.SI_QUESTIONS = [
       "Sustituir la BIOS"
     ],
     "correctIndex": 2,
-    "explanation": "El driver traduce instrucciones del SO al lenguaje del dispositivo. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El driver traduce instrucciones del SO al lenguaje del dispositivo.",
     "topicRef": "SI02 Controladores"
   },
   {
@@ -869,7 +869,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI02-022",
     "unit": 2,
-    "statement": "En relacion con SI02 Actualizaciones y parches, selecciona la opcion correcta.",
+    "statement": "¿Que objetivo principal tiene aplicar parches de software?",
     "options": [
       "Eliminar la compatibilidad con hardware",
       "Reducir siempre el rendimiento del equipo",
@@ -877,13 +877,13 @@ window.SI_QUESTIONS = [
       "Cambiar automaticamente la licencia"
     ],
     "correctIndex": 2,
-    "explanation": "Los parches mejoran seguridad, estabilidad y, a veces, funcionalidad. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Los parches mejoran seguridad, estabilidad y, a veces, funcionalidad.",
     "topicRef": "SI02 Actualizaciones y parches"
   },
   {
     "id": "SI02-023",
     "unit": 2,
-    "statement": "Sobre SI02 Actualizaciones y parches, indica la afirmacion correcta.",
+    "statement": "¿Que objetivo principal tiene aplicar parches de software?",
     "options": [
       "Corregir errores y vulnerabilidades",
       "Reducir siempre el rendimiento del equipo",
@@ -891,13 +891,13 @@ window.SI_QUESTIONS = [
       "Eliminar la compatibilidad con hardware"
     ],
     "correctIndex": 0,
-    "explanation": "Los parches mejoran seguridad, estabilidad y, a veces, funcionalidad. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Los parches mejoran seguridad, estabilidad y, a veces, funcionalidad.",
     "topicRef": "SI02 Actualizaciones y parches"
   },
   {
     "id": "SI02-024",
     "unit": 2,
-    "statement": "Marca la opcion correcta segun SI02 Actualizaciones y parches.",
+    "statement": "¿Que objetivo principal tiene aplicar parches de software?",
     "options": [
       "Corregir errores y vulnerabilidades",
       "Eliminar la compatibilidad con hardware",
@@ -905,7 +905,7 @@ window.SI_QUESTIONS = [
       "Cambiar automaticamente la licencia"
     ],
     "correctIndex": 0,
-    "explanation": "Los parches mejoran seguridad, estabilidad y, a veces, funcionalidad. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Los parches mejoran seguridad, estabilidad y, a veces, funcionalidad.",
     "topicRef": "SI02 Actualizaciones y parches"
   },
   {
@@ -925,7 +925,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI02-026",
     "unit": 2,
-    "statement": "En relacion con SI02 Licencias, selecciona la opcion correcta.",
+    "statement": "En una licencia propietaria, ¿que suele estar restringido?",
     "options": [
       "Aceptar los terminos de uso",
       "Ejecutar el programa en un ordenador",
@@ -933,13 +933,13 @@ window.SI_QUESTIONS = [
       "Modificar y redistribuir libremente el codigo fuente"
     ],
     "correctIndex": 3,
-    "explanation": "El software propietario normalmente limita acceso al codigo y redistribucion. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El software propietario normalmente limita acceso al codigo y redistribucion.",
     "topicRef": "SI02 Licencias"
   },
   {
     "id": "SI02-027",
     "unit": 2,
-    "statement": "Sobre SI02 Licencias, indica la afirmacion correcta.",
+    "statement": "En una licencia propietaria, ¿que suele estar restringido?",
     "options": [
       "Recibir actualizaciones del fabricante",
       "Modificar y redistribuir libremente el codigo fuente",
@@ -947,13 +947,13 @@ window.SI_QUESTIONS = [
       "Aceptar los terminos de uso"
     ],
     "correctIndex": 1,
-    "explanation": "El software propietario normalmente limita acceso al codigo y redistribucion. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El software propietario normalmente limita acceso al codigo y redistribucion.",
     "topicRef": "SI02 Licencias"
   },
   {
     "id": "SI02-028",
     "unit": 2,
-    "statement": "Marca la opcion correcta segun SI02 Licencias.",
+    "statement": "En una licencia propietaria, ¿que suele estar restringido?",
     "options": [
       "Modificar y redistribuir libremente el codigo fuente",
       "Ejecutar el programa en un ordenador",
@@ -961,7 +961,7 @@ window.SI_QUESTIONS = [
       "Recibir actualizaciones del fabricante"
     ],
     "correctIndex": 0,
-    "explanation": "El software propietario normalmente limita acceso al codigo y redistribucion. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El software propietario normalmente limita acceso al codigo y redistribucion.",
     "topicRef": "SI02 Licencias"
   },
   {
@@ -981,7 +981,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI02-030",
     "unit": 2,
-    "statement": "En relacion con SI02 Desinstalacion, selecciona la opcion correcta.",
+    "statement": "¿Que practica es recomendable antes de una desinstalacion critica?",
     "options": [
       "Desactivar BIOS permanentemente",
       "Borrar la carpeta Windows",
@@ -989,13 +989,13 @@ window.SI_QUESTIONS = [
       "Crear copia de seguridad o punto de restauracion"
     ],
     "correctIndex": 3,
-    "explanation": "Una copia o restauracion facilita recuperar el sistema ante incidencias. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Una copia o restauracion facilita recuperar el sistema ante incidencias.",
     "topicRef": "SI02 Desinstalacion"
   },
   {
     "id": "SI02-031",
     "unit": 2,
-    "statement": "Sobre SI02 Desinstalacion, indica la afirmacion correcta.",
+    "statement": "¿Que practica es recomendable antes de una desinstalacion critica?",
     "options": [
       "Desactivar BIOS permanentemente",
       "Borrar la carpeta Windows",
@@ -1003,13 +1003,13 @@ window.SI_QUESTIONS = [
       "Formatear la RAM"
     ],
     "correctIndex": 2,
-    "explanation": "Una copia o restauracion facilita recuperar el sistema ante incidencias. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Una copia o restauracion facilita recuperar el sistema ante incidencias.",
     "topicRef": "SI02 Desinstalacion"
   },
   {
     "id": "SI02-032",
     "unit": 2,
-    "statement": "Marca la opcion correcta segun SI02 Desinstalacion.",
+    "statement": "¿Que practica es recomendable antes de una desinstalacion critica?",
     "options": [
       "Desactivar BIOS permanentemente",
       "Borrar la carpeta Windows",
@@ -1017,7 +1017,7 @@ window.SI_QUESTIONS = [
       "Formatear la RAM"
     ],
     "correctIndex": 2,
-    "explanation": "Una copia o restauracion facilita recuperar el sistema ante incidencias. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Una copia o restauracion facilita recuperar el sistema ante incidencias.",
     "topicRef": "SI02 Desinstalacion"
   },
   {
@@ -1037,7 +1037,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI02-034",
     "unit": 2,
-    "statement": "En relacion con SI02 Virtualizacion, selecciona la opcion correcta.",
+    "statement": "¿Que ventaja principal ofrece una maquina virtual para pruebas de software?",
     "options": [
       "Aumentar siempre la RAM fisica",
       "Eliminar la necesidad de SO invitado",
@@ -1045,13 +1045,13 @@ window.SI_QUESTIONS = [
       "Aislar cambios del sistema anfitrion"
     ],
     "correctIndex": 3,
-    "explanation": "La VM permite ensayar instalaciones sin comprometer el sistema base. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "La VM permite ensayar instalaciones sin comprometer el sistema base.",
     "topicRef": "SI02 Virtualizacion"
   },
   {
     "id": "SI02-035",
     "unit": 2,
-    "statement": "Sobre SI02 Virtualizacion, indica la afirmacion correcta.",
+    "statement": "¿Que ventaja principal ofrece una maquina virtual para pruebas de software?",
     "options": [
       "Aislar cambios del sistema anfitrion",
       "Convertir SSD en HDD",
@@ -1059,13 +1059,13 @@ window.SI_QUESTIONS = [
       "Aumentar siempre la RAM fisica"
     ],
     "correctIndex": 0,
-    "explanation": "La VM permite ensayar instalaciones sin comprometer el sistema base. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "La VM permite ensayar instalaciones sin comprometer el sistema base.",
     "topicRef": "SI02 Virtualizacion"
   },
   {
     "id": "SI02-036",
     "unit": 2,
-    "statement": "Marca la opcion correcta segun SI02 Virtualizacion.",
+    "statement": "¿Que ventaja principal ofrece una maquina virtual para pruebas de software?",
     "options": [
       "Convertir SSD en HDD",
       "Aislar cambios del sistema anfitrion",
@@ -1073,7 +1073,7 @@ window.SI_QUESTIONS = [
       "Eliminar la necesidad de SO invitado"
     ],
     "correctIndex": 1,
-    "explanation": "La VM permite ensayar instalaciones sin comprometer el sistema base. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "La VM permite ensayar instalaciones sin comprometer el sistema base.",
     "topicRef": "SI02 Virtualizacion"
   },
   {
@@ -1093,7 +1093,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI02-038",
     "unit": 2,
-    "statement": "En relacion con SI02 Tipos de software, selecciona la opcion correcta.",
+    "statement": "¿Cual de los siguientes es software de aplicacion?",
     "options": [
       "El gestor de arranque",
       "El firmware UEFI",
@@ -1101,13 +1101,13 @@ window.SI_QUESTIONS = [
       "El kernel del sistema"
     ],
     "correctIndex": 2,
-    "explanation": "El software de aplicacion resuelve tareas del usuario final. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El software de aplicacion resuelve tareas del usuario final.",
     "topicRef": "SI02 Tipos de software"
   },
   {
     "id": "SI02-039",
     "unit": 2,
-    "statement": "Sobre SI02 Tipos de software, indica la afirmacion correcta.",
+    "statement": "¿Cual de los siguientes es software de aplicacion?",
     "options": [
       "Un editor de texto",
       "El gestor de arranque",
@@ -1115,13 +1115,13 @@ window.SI_QUESTIONS = [
       "El firmware UEFI"
     ],
     "correctIndex": 0,
-    "explanation": "El software de aplicacion resuelve tareas del usuario final. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El software de aplicacion resuelve tareas del usuario final.",
     "topicRef": "SI02 Tipos de software"
   },
   {
     "id": "SI02-040",
     "unit": 2,
-    "statement": "Marca la opcion correcta segun SI02 Tipos de software.",
+    "statement": "¿Cual de los siguientes es software de aplicacion?",
     "options": [
       "El kernel del sistema",
       "El gestor de arranque",
@@ -1129,7 +1129,7 @@ window.SI_QUESTIONS = [
       "El firmware UEFI"
     ],
     "correctIndex": 2,
-    "explanation": "El software de aplicacion resuelve tareas del usuario final. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El software de aplicacion resuelve tareas del usuario final.",
     "topicRef": "SI02 Tipos de software"
   },
   {
@@ -1149,7 +1149,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI03-002",
     "unit": 3,
-    "statement": "En relacion con SI03 1 Caracteristicas de las redes, selecciona la opcion correcta.",
+    "statement": "¿Que es una red de ordenadores?",
     "options": [
       "Un solo PC sin perifericos",
       "Solo cableado electrico domestico",
@@ -1157,13 +1157,13 @@ window.SI_QUESTIONS = [
       "Conjunto de equipos interconectados que comparten recursos y datos"
     ],
     "correctIndex": 3,
-    "explanation": "Una red permite comunicacion y uso compartido entre nodos. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Una red permite comunicacion y uso compartido entre nodos.",
     "topicRef": "SI03 1 Caracteristicas de las redes"
   },
   {
     "id": "SI03-003",
     "unit": 3,
-    "statement": "Sobre SI03 1 Caracteristicas de las redes, indica la afirmacion correcta.",
+    "statement": "¿Que es una red de ordenadores?",
     "options": [
       "Un solo PC sin perifericos",
       "Un sistema operativo sin aplicaciones",
@@ -1171,13 +1171,13 @@ window.SI_QUESTIONS = [
       "Conjunto de equipos interconectados que comparten recursos y datos"
     ],
     "correctIndex": 3,
-    "explanation": "Una red permite comunicacion y uso compartido entre nodos. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Una red permite comunicacion y uso compartido entre nodos.",
     "topicRef": "SI03 1 Caracteristicas de las redes"
   },
   {
     "id": "SI03-004",
     "unit": 3,
-    "statement": "Marca la opcion correcta segun SI03 1 Caracteristicas de las redes.",
+    "statement": "¿Que es una red de ordenadores?",
     "options": [
       "Solo cableado electrico domestico",
       "Un sistema operativo sin aplicaciones",
@@ -1185,7 +1185,7 @@ window.SI_QUESTIONS = [
       "Un solo PC sin perifericos"
     ],
     "correctIndex": 2,
-    "explanation": "Una red permite comunicacion y uso compartido entre nodos. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Una red permite comunicacion y uso compartido entre nodos.",
     "topicRef": "SI03 1 Caracteristicas de las redes"
   },
   {
@@ -1205,7 +1205,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI03-006",
     "unit": 3,
-    "statement": "En relacion con SI03 1.2 Ventajas, selecciona la opcion correcta.",
+    "statement": "¿Cual es una ventaja habitual de una red local?",
     "options": [
       "Compartir impresoras y archivos entre usuarios",
       "Impedir cualquier acceso simultaneo",
@@ -1213,13 +1213,13 @@ window.SI_QUESTIONS = [
       "Sustituir todos los routers por monitores"
     ],
     "correctIndex": 0,
-    "explanation": "Las redes permiten centralizar y compartir recursos. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Las redes permiten centralizar y compartir recursos.",
     "topicRef": "SI03 1.2 Ventajas"
   },
   {
     "id": "SI03-007",
     "unit": 3,
-    "statement": "Sobre SI03 1.2 Ventajas, indica la afirmacion correcta.",
+    "statement": "¿Cual es una ventaja habitual de una red local?",
     "options": [
       "Impedir cualquier acceso simultaneo",
       "Compartir impresoras y archivos entre usuarios",
@@ -1227,13 +1227,13 @@ window.SI_QUESTIONS = [
       "Sustituir todos los routers por monitores"
     ],
     "correctIndex": 1,
-    "explanation": "Las redes permiten centralizar y compartir recursos. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Las redes permiten centralizar y compartir recursos.",
     "topicRef": "SI03 1.2 Ventajas"
   },
   {
     "id": "SI03-008",
     "unit": 3,
-    "statement": "Marca la opcion correcta segun SI03 1.2 Ventajas.",
+    "statement": "¿Cual es una ventaja habitual de una red local?",
     "options": [
       "Impedir cualquier acceso simultaneo",
       "Sustituir todos los routers por monitores",
@@ -1241,7 +1241,7 @@ window.SI_QUESTIONS = [
       "Eliminar el direccionamiento IP"
     ],
     "correctIndex": 2,
-    "explanation": "Las redes permiten centralizar y compartir recursos. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Las redes permiten centralizar y compartir recursos.",
     "topicRef": "SI03 1.2 Ventajas"
   },
   {
@@ -1261,7 +1261,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI03-010",
     "unit": 3,
-    "statement": "En relacion con SI03 2 Arquitectura de red, selecciona la opcion correcta.",
+    "statement": "¿Que modelo describe capas como fisica, enlace, red y transporte?",
     "options": [
       "Modelo RGB",
       "Modelo OSI",
@@ -1269,13 +1269,13 @@ window.SI_QUESTIONS = [
       "Modelo ACID"
     ],
     "correctIndex": 1,
-    "explanation": "OSI organiza la comunicacion en 7 capas funcionales. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "OSI organiza la comunicacion en 7 capas funcionales.",
     "topicRef": "SI03 2 Arquitectura de red"
   },
   {
     "id": "SI03-011",
     "unit": 3,
-    "statement": "Sobre SI03 2 Arquitectura de red, indica la afirmacion correcta.",
+    "statement": "¿Que modelo describe capas como fisica, enlace, red y transporte?",
     "options": [
       "Modelo OSI",
       "Modelo RAID",
@@ -1283,13 +1283,13 @@ window.SI_QUESTIONS = [
       "Modelo ACID"
     ],
     "correctIndex": 0,
-    "explanation": "OSI organiza la comunicacion en 7 capas funcionales. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "OSI organiza la comunicacion en 7 capas funcionales.",
     "topicRef": "SI03 2 Arquitectura de red"
   },
   {
     "id": "SI03-012",
     "unit": 3,
-    "statement": "Marca la opcion correcta segun SI03 2 Arquitectura de red.",
+    "statement": "¿Que modelo describe capas como fisica, enlace, red y transporte?",
     "options": [
       "Modelo ACID",
       "Modelo OSI",
@@ -1297,7 +1297,7 @@ window.SI_QUESTIONS = [
       "Modelo RGB"
     ],
     "correctIndex": 1,
-    "explanation": "OSI organiza la comunicacion en 7 capas funcionales. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "OSI organiza la comunicacion en 7 capas funcionales.",
     "topicRef": "SI03 2 Arquitectura de red"
   },
   {
@@ -1317,7 +1317,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI03-014",
     "unit": 3,
-    "statement": "En relacion con SI03 Topologias, selecciona la opcion correcta.",
+    "statement": "En una topologia estrella, ¿donde se conectan normalmente los equipos?",
     "options": [
       "Directamente a internet sin red local",
       "A un dispositivo central como switch o hub",
@@ -1325,13 +1325,13 @@ window.SI_QUESTIONS = [
       "En cadena cerrada sin elemento central"
     ],
     "correctIndex": 1,
-    "explanation": "La estrella concentra conexiones en un nodo central. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "La estrella concentra conexiones en un nodo central.",
     "topicRef": "SI03 Topologias"
   },
   {
     "id": "SI03-015",
     "unit": 3,
-    "statement": "Sobre SI03 Topologias, indica la afirmacion correcta.",
+    "statement": "En una topologia estrella, ¿donde se conectan normalmente los equipos?",
     "options": [
       "Solo mediante Bluetooth",
       "En cadena cerrada sin elemento central",
@@ -1339,13 +1339,13 @@ window.SI_QUESTIONS = [
       "Directamente a internet sin red local"
     ],
     "correctIndex": 2,
-    "explanation": "La estrella concentra conexiones en un nodo central. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "La estrella concentra conexiones en un nodo central.",
     "topicRef": "SI03 Topologias"
   },
   {
     "id": "SI03-016",
     "unit": 3,
-    "statement": "Marca la opcion correcta segun SI03 Topologias.",
+    "statement": "En una topologia estrella, ¿donde se conectan normalmente los equipos?",
     "options": [
       "Directamente a internet sin red local",
       "En cadena cerrada sin elemento central",
@@ -1353,7 +1353,7 @@ window.SI_QUESTIONS = [
       "A un dispositivo central como switch o hub"
     ],
     "correctIndex": 3,
-    "explanation": "La estrella concentra conexiones en un nodo central. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "La estrella concentra conexiones en un nodo central.",
     "topicRef": "SI03 Topologias"
   },
   {
@@ -1373,7 +1373,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI03-018",
     "unit": 3,
-    "statement": "En relacion con SI03 Dispositivos de red, selecciona la opcion correcta.",
+    "statement": "¿Que dispositivo opera habitualmente en capa 2 y reenvia tramas por MAC?",
     "options": [
       "Switch",
       "Modem analogico",
@@ -1381,13 +1381,13 @@ window.SI_QUESTIONS = [
       "Router"
     ],
     "correctIndex": 0,
-    "explanation": "El switch aprende MAC y conmuta tramas dentro de la LAN. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El switch aprende MAC y conmuta tramas dentro de la LAN.",
     "topicRef": "SI03 Dispositivos de red"
   },
   {
     "id": "SI03-019",
     "unit": 3,
-    "statement": "Sobre SI03 Dispositivos de red, indica la afirmacion correcta.",
+    "statement": "¿Que dispositivo opera habitualmente en capa 2 y reenvia tramas por MAC?",
     "options": [
       "Router",
       "Switch",
@@ -1395,13 +1395,13 @@ window.SI_QUESTIONS = [
       "Servidor DNS"
     ],
     "correctIndex": 1,
-    "explanation": "El switch aprende MAC y conmuta tramas dentro de la LAN. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El switch aprende MAC y conmuta tramas dentro de la LAN.",
     "topicRef": "SI03 Dispositivos de red"
   },
   {
     "id": "SI03-020",
     "unit": 3,
-    "statement": "Marca la opcion correcta segun SI03 Dispositivos de red.",
+    "statement": "¿Que dispositivo opera habitualmente en capa 2 y reenvia tramas por MAC?",
     "options": [
       "Router",
       "Servidor DNS",
@@ -1409,7 +1409,7 @@ window.SI_QUESTIONS = [
       "Switch"
     ],
     "correctIndex": 3,
-    "explanation": "El switch aprende MAC y conmuta tramas dentro de la LAN. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El switch aprende MAC y conmuta tramas dentro de la LAN.",
     "topicRef": "SI03 Dispositivos de red"
   },
   {
@@ -1429,7 +1429,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI03-022",
     "unit": 3,
-    "statement": "En relacion con SI03 Dispositivos de red, selecciona la opcion correcta.",
+    "statement": "¿Que equipo conecta redes diferentes y enruta paquetes IP?",
     "options": [
       "Teclado mecanico",
       "Lector de tarjetas",
@@ -1437,13 +1437,13 @@ window.SI_QUESTIONS = [
       "Repetidor de audio"
     ],
     "correctIndex": 2,
-    "explanation": "El router decide rutas entre redes distintas usando IP. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El router decide rutas entre redes distintas usando IP.",
     "topicRef": "SI03 Dispositivos de red"
   },
   {
     "id": "SI03-023",
     "unit": 3,
-    "statement": "Sobre SI03 Dispositivos de red, indica la afirmacion correcta.",
+    "statement": "¿Que equipo conecta redes diferentes y enruta paquetes IP?",
     "options": [
       "Router",
       "Repetidor de audio",
@@ -1451,13 +1451,13 @@ window.SI_QUESTIONS = [
       "Teclado mecanico"
     ],
     "correctIndex": 0,
-    "explanation": "El router decide rutas entre redes distintas usando IP. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El router decide rutas entre redes distintas usando IP.",
     "topicRef": "SI03 Dispositivos de red"
   },
   {
     "id": "SI03-024",
     "unit": 3,
-    "statement": "Marca la opcion correcta segun SI03 Dispositivos de red.",
+    "statement": "¿Que equipo conecta redes diferentes y enruta paquetes IP?",
     "options": [
       "Router",
       "Repetidor de audio",
@@ -1465,7 +1465,7 @@ window.SI_QUESTIONS = [
       "Teclado mecanico"
     ],
     "correctIndex": 0,
-    "explanation": "El router decide rutas entre redes distintas usando IP. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El router decide rutas entre redes distintas usando IP.",
     "topicRef": "SI03 Dispositivos de red"
   },
   {
@@ -1485,7 +1485,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI03-026",
     "unit": 3,
-    "statement": "En relacion con SI03 Protocolos, selecciona la opcion correcta.",
+    "statement": "¿Que conjunto de protocolos es la base de internet?",
     "options": [
       "NTFS/FAT",
       "TCP/IP",
@@ -1493,13 +1493,13 @@ window.SI_QUESTIONS = [
       "PCIe/SATA"
     ],
     "correctIndex": 1,
-    "explanation": "La suite TCP/IP define comunicacion extremo a extremo en internet. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "La suite TCP/IP define comunicacion extremo a extremo en internet.",
     "topicRef": "SI03 Protocolos"
   },
   {
     "id": "SI03-027",
     "unit": 3,
-    "statement": "Sobre SI03 Protocolos, indica la afirmacion correcta.",
+    "statement": "¿Que conjunto de protocolos es la base de internet?",
     "options": [
       "PCIe/SATA",
       "SMTP/UEFI",
@@ -1507,13 +1507,13 @@ window.SI_QUESTIONS = [
       "NTFS/FAT"
     ],
     "correctIndex": 2,
-    "explanation": "La suite TCP/IP define comunicacion extremo a extremo en internet. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "La suite TCP/IP define comunicacion extremo a extremo en internet.",
     "topicRef": "SI03 Protocolos"
   },
   {
     "id": "SI03-028",
     "unit": 3,
-    "statement": "Marca la opcion correcta segun SI03 Protocolos.",
+    "statement": "¿Que conjunto de protocolos es la base de internet?",
     "options": [
       "PCIe/SATA",
       "TCP/IP",
@@ -1521,7 +1521,7 @@ window.SI_QUESTIONS = [
       "SMTP/UEFI"
     ],
     "correctIndex": 1,
-    "explanation": "La suite TCP/IP define comunicacion extremo a extremo en internet. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "La suite TCP/IP define comunicacion extremo a extremo en internet.",
     "topicRef": "SI03 Protocolos"
   },
   {
@@ -1541,7 +1541,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI03-030",
     "unit": 3,
-    "statement": "En relacion con SI03 Medios de transmision, selecciona la opcion correcta.",
+    "statement": "¿Que medio es comun en redes Ethernet de cobre?",
     "options": [
       "Cinta magnetica",
       "Cable HDMI como unico medio LAN",
@@ -1549,13 +1549,13 @@ window.SI_QUESTIONS = [
       "Cable UTP de pares trenzados"
     ],
     "correctIndex": 3,
-    "explanation": "UTP es habitual en LAN Ethernet por coste y facilidad de despliegue. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "UTP es habitual en LAN Ethernet por coste y facilidad de despliegue.",
     "topicRef": "SI03 Medios de transmision"
   },
   {
     "id": "SI03-031",
     "unit": 3,
-    "statement": "Sobre SI03 Medios de transmision, indica la afirmacion correcta.",
+    "statement": "¿Que medio es comun en redes Ethernet de cobre?",
     "options": [
       "Cable HDMI como unico medio LAN",
       "Cinta magnetica",
@@ -1563,13 +1563,13 @@ window.SI_QUESTIONS = [
       "Cable de alimentacion ATX"
     ],
     "correctIndex": 2,
-    "explanation": "UTP es habitual en LAN Ethernet por coste y facilidad de despliegue. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "UTP es habitual en LAN Ethernet por coste y facilidad de despliegue.",
     "topicRef": "SI03 Medios de transmision"
   },
   {
     "id": "SI03-032",
     "unit": 3,
-    "statement": "Marca la opcion correcta segun SI03 Medios de transmision.",
+    "statement": "¿Que medio es comun en redes Ethernet de cobre?",
     "options": [
       "Cable de alimentacion ATX",
       "Cable UTP de pares trenzados",
@@ -1577,7 +1577,7 @@ window.SI_QUESTIONS = [
       "Cable HDMI como unico medio LAN"
     ],
     "correctIndex": 1,
-    "explanation": "UTP es habitual en LAN Ethernet por coste y facilidad de despliegue. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "UTP es habitual en LAN Ethernet por coste y facilidad de despliegue.",
     "topicRef": "SI03 Medios de transmision"
   },
   {
@@ -1597,7 +1597,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI03-034",
     "unit": 3,
-    "statement": "En relacion con SI03 Servicios de red, selecciona la opcion correcta.",
+    "statement": "¿Para que sirve DNS en una red IP?",
     "options": [
       "Controlar temperatura CPU",
       "Resolver nombres de dominio a direcciones IP",
@@ -1605,13 +1605,13 @@ window.SI_QUESTIONS = [
       "Asignar permisos NTFS"
     ],
     "correctIndex": 1,
-    "explanation": "DNS traduce nombres legibles a IP para localizar servicios. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "DNS traduce nombres legibles a IP para localizar servicios.",
     "topicRef": "SI03 Servicios de red"
   },
   {
     "id": "SI03-035",
     "unit": 3,
-    "statement": "Sobre SI03 Servicios de red, indica la afirmacion correcta.",
+    "statement": "¿Para que sirve DNS en una red IP?",
     "options": [
       "Controlar temperatura CPU",
       "Resolver nombres de dominio a direcciones IP",
@@ -1619,13 +1619,13 @@ window.SI_QUESTIONS = [
       "Formatear discos"
     ],
     "correctIndex": 1,
-    "explanation": "DNS traduce nombres legibles a IP para localizar servicios. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "DNS traduce nombres legibles a IP para localizar servicios.",
     "topicRef": "SI03 Servicios de red"
   },
   {
     "id": "SI03-036",
     "unit": 3,
-    "statement": "Marca la opcion correcta segun SI03 Servicios de red.",
+    "statement": "¿Para que sirve DNS en una red IP?",
     "options": [
       "Formatear discos",
       "Controlar temperatura CPU",
@@ -1633,7 +1633,7 @@ window.SI_QUESTIONS = [
       "Resolver nombres de dominio a direcciones IP"
     ],
     "correctIndex": 3,
-    "explanation": "DNS traduce nombres legibles a IP para localizar servicios. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "DNS traduce nombres legibles a IP para localizar servicios.",
     "topicRef": "SI03 Servicios de red"
   },
   {
@@ -1653,7 +1653,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI03-038",
     "unit": 3,
-    "statement": "En relacion con SI03 Modos de comunicacion, selecciona la opcion correcta.",
+    "statement": "¿Que significa comunicacion full-duplex?",
     "options": [
       "Alternar envio y recepcion sin coincidencia",
       "Enviar y recibir datos simultaneamente",
@@ -1661,13 +1661,13 @@ window.SI_QUESTIONS = [
       "No usar cableado"
     ],
     "correctIndex": 1,
-    "explanation": "Full-duplex habilita trafico bidireccional al mismo tiempo. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Full-duplex habilita trafico bidireccional al mismo tiempo.",
     "topicRef": "SI03 Modos de comunicacion"
   },
   {
     "id": "SI03-039",
     "unit": 3,
-    "statement": "Sobre SI03 Modos de comunicacion, indica la afirmacion correcta.",
+    "statement": "¿Que significa comunicacion full-duplex?",
     "options": [
       "Enviar y recibir datos simultaneamente",
       "No usar cableado",
@@ -1675,13 +1675,13 @@ window.SI_QUESTIONS = [
       "Alternar envio y recepcion sin coincidencia"
     ],
     "correctIndex": 0,
-    "explanation": "Full-duplex habilita trafico bidireccional al mismo tiempo. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Full-duplex habilita trafico bidireccional al mismo tiempo.",
     "topicRef": "SI03 Modos de comunicacion"
   },
   {
     "id": "SI03-040",
     "unit": 3,
-    "statement": "Marca la opcion correcta segun SI03 Modos de comunicacion.",
+    "statement": "¿Que significa comunicacion full-duplex?",
     "options": [
       "Alternar envio y recepcion sin coincidencia",
       "Solo enviar datos en un sentido",
@@ -1689,7 +1689,7 @@ window.SI_QUESTIONS = [
       "No usar cableado"
     ],
     "correctIndex": 2,
-    "explanation": "Full-duplex habilita trafico bidireccional al mismo tiempo. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Full-duplex habilita trafico bidireccional al mismo tiempo.",
     "topicRef": "SI03 Modos de comunicacion"
   },
   {
@@ -1709,7 +1709,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI04-002",
     "unit": 4,
-    "statement": "En relacion con SI04 1 Direccionamiento IP, selecciona la opcion correcta.",
+    "statement": "¿Cuantos bits tiene una direccion IPv4?",
     "options": [
       "64 bits",
       "128 bits",
@@ -1717,13 +1717,13 @@ window.SI_QUESTIONS = [
       "32 bits"
     ],
     "correctIndex": 3,
-    "explanation": "IPv4 usa 4 octetos, y cada octeto son 8 bits (4x8=32). Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "IPv4 usa 4 octetos, y cada octeto son 8 bits (4x8=32).",
     "topicRef": "SI04 1 Direccionamiento IP"
   },
   {
     "id": "SI04-003",
     "unit": 4,
-    "statement": "Sobre SI04 1 Direccionamiento IP, indica la afirmacion correcta.",
+    "statement": "¿Cuantos bits tiene una direccion IPv4?",
     "options": [
       "32 bits",
       "64 bits",
@@ -1731,13 +1731,13 @@ window.SI_QUESTIONS = [
       "128 bits"
     ],
     "correctIndex": 0,
-    "explanation": "IPv4 usa 4 octetos, y cada octeto son 8 bits (4x8=32). Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "IPv4 usa 4 octetos, y cada octeto son 8 bits (4x8=32).",
     "topicRef": "SI04 1 Direccionamiento IP"
   },
   {
     "id": "SI04-004",
     "unit": 4,
-    "statement": "Marca la opcion correcta segun SI04 1 Direccionamiento IP.",
+    "statement": "¿Cuantos bits tiene una direccion IPv4?",
     "options": [
       "32 bits",
       "16 bits",
@@ -1745,7 +1745,7 @@ window.SI_QUESTIONS = [
       "128 bits"
     ],
     "correctIndex": 0,
-    "explanation": "IPv4 usa 4 octetos, y cada octeto son 8 bits (4x8=32). Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "IPv4 usa 4 octetos, y cada octeto son 8 bits (4x8=32).",
     "topicRef": "SI04 1 Direccionamiento IP"
   },
   {
@@ -1765,7 +1765,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI04-006",
     "unit": 4,
-    "statement": "En relacion con SI04 1.1 Clases de direcciones, selecciona la opcion correcta.",
+    "statement": "En direccionamiento clasico, ¿que mascara por defecto corresponde a clase C?",
     "options": [
       "255.255.0.0",
       "255.255.255.0",
@@ -1773,13 +1773,13 @@ window.SI_QUESTIONS = [
       "255.0.0.0"
     ],
     "correctIndex": 1,
-    "explanation": "La clase C utiliza /24 como mascara por defecto. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "La clase C utiliza /24 como mascara por defecto.",
     "topicRef": "SI04 1.1 Clases de direcciones"
   },
   {
     "id": "SI04-007",
     "unit": 4,
-    "statement": "Sobre SI04 1.1 Clases de direcciones, indica la afirmacion correcta.",
+    "statement": "En direccionamiento clasico, ¿que mascara por defecto corresponde a clase C?",
     "options": [
       "255.255.255.0",
       "255.255.255.240",
@@ -1787,13 +1787,13 @@ window.SI_QUESTIONS = [
       "255.255.0.0"
     ],
     "correctIndex": 0,
-    "explanation": "La clase C utiliza /24 como mascara por defecto. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "La clase C utiliza /24 como mascara por defecto.",
     "topicRef": "SI04 1.1 Clases de direcciones"
   },
   {
     "id": "SI04-008",
     "unit": 4,
-    "statement": "Marca la opcion correcta segun SI04 1.1 Clases de direcciones.",
+    "statement": "En direccionamiento clasico, ¿que mascara por defecto corresponde a clase C?",
     "options": [
       "255.255.255.0",
       "255.255.0.0",
@@ -1801,7 +1801,7 @@ window.SI_QUESTIONS = [
       "255.0.0.0"
     ],
     "correctIndex": 0,
-    "explanation": "La clase C utiliza /24 como mascara por defecto. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "La clase C utiliza /24 como mascara por defecto.",
     "topicRef": "SI04 1.1 Clases de direcciones"
   },
   {
@@ -1821,7 +1821,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI04-010",
     "unit": 4,
-    "statement": "En relacion con SI04 1.2 Direcciones especificas, selecciona la opcion correcta.",
+    "statement": "¿Que direccion se reserva para loopback en IPv4?",
     "options": [
       "255.255.255.255",
       "127.0.0.1",
@@ -1829,13 +1829,13 @@ window.SI_QUESTIONS = [
       "224.0.0.1"
     ],
     "correctIndex": 1,
-    "explanation": "127.0.0.1 apunta al propio equipo para pruebas locales. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "127.0.0.1 apunta al propio equipo para pruebas locales.",
     "topicRef": "SI04 1.2 Direcciones especificas"
   },
   {
     "id": "SI04-011",
     "unit": 4,
-    "statement": "Sobre SI04 1.2 Direcciones especificas, indica la afirmacion correcta.",
+    "statement": "¿Que direccion se reserva para loopback en IPv4?",
     "options": [
       "127.0.0.1",
       "255.255.255.255",
@@ -1843,13 +1843,13 @@ window.SI_QUESTIONS = [
       "0.0.0.0"
     ],
     "correctIndex": 0,
-    "explanation": "127.0.0.1 apunta al propio equipo para pruebas locales. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "127.0.0.1 apunta al propio equipo para pruebas locales.",
     "topicRef": "SI04 1.2 Direcciones especificas"
   },
   {
     "id": "SI04-012",
     "unit": 4,
-    "statement": "Marca la opcion correcta segun SI04 1.2 Direcciones especificas.",
+    "statement": "¿Que direccion se reserva para loopback en IPv4?",
     "options": [
       "0.0.0.0",
       "255.255.255.255",
@@ -1857,7 +1857,7 @@ window.SI_QUESTIONS = [
       "127.0.0.1"
     ],
     "correctIndex": 3,
-    "explanation": "127.0.0.1 apunta al propio equipo para pruebas locales. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "127.0.0.1 apunta al propio equipo para pruebas locales.",
     "topicRef": "SI04 1.2 Direcciones especificas"
   },
   {
@@ -1877,7 +1877,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI04-014",
     "unit": 4,
-    "statement": "En relacion con SI04 1.3 Direcciones privadas, selecciona la opcion correcta.",
+    "statement": "¿Cual de estas direcciones pertenece a un rango privado?",
     "options": [
       "1.1.1.1",
       "8.8.8.8",
@@ -1885,13 +1885,13 @@ window.SI_QUESTIONS = [
       "192.168.10.25"
     ],
     "correctIndex": 3,
-    "explanation": "192.168.0.0/16 forma parte de los bloques privados RFC1918. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "192.168.0.0/16 forma parte de los bloques privados RFC1918.",
     "topicRef": "SI04 1.3 Direcciones privadas"
   },
   {
     "id": "SI04-015",
     "unit": 4,
-    "statement": "Sobre SI04 1.3 Direcciones privadas, indica la afirmacion correcta.",
+    "statement": "¿Cual de estas direcciones pertenece a un rango privado?",
     "options": [
       "172.64.1.2",
       "1.1.1.1",
@@ -1899,13 +1899,13 @@ window.SI_QUESTIONS = [
       "8.8.8.8"
     ],
     "correctIndex": 2,
-    "explanation": "192.168.0.0/16 forma parte de los bloques privados RFC1918. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "192.168.0.0/16 forma parte de los bloques privados RFC1918.",
     "topicRef": "SI04 1.3 Direcciones privadas"
   },
   {
     "id": "SI04-016",
     "unit": 4,
-    "statement": "Marca la opcion correcta segun SI04 1.3 Direcciones privadas.",
+    "statement": "¿Cual de estas direcciones pertenece a un rango privado?",
     "options": [
       "1.1.1.1",
       "172.64.1.2",
@@ -1913,7 +1913,7 @@ window.SI_QUESTIONS = [
       "192.168.10.25"
     ],
     "correctIndex": 3,
-    "explanation": "192.168.0.0/16 forma parte de los bloques privados RFC1918. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "192.168.0.0/16 forma parte de los bloques privados RFC1918.",
     "topicRef": "SI04 1.3 Direcciones privadas"
   },
   {
@@ -1933,7 +1933,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI04-018",
     "unit": 4,
-    "statement": "En relacion con SI04 1.3 Direcciones privadas, selecciona la opcion correcta.",
+    "statement": "¿Que rango APIPA usa Windows cuando no obtiene IP por DHCP?",
     "options": [
       "10.0.0.0/8",
       "100.64.0.0/10",
@@ -1941,13 +1941,13 @@ window.SI_QUESTIONS = [
       "192.0.2.0/24"
     ],
     "correctIndex": 2,
-    "explanation": "APIPA autoconfigura IP en 169.254.x.x ante fallo de DHCP. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "APIPA autoconfigura IP en 169.254.x.x ante fallo de DHCP.",
     "topicRef": "SI04 1.3 Direcciones privadas"
   },
   {
     "id": "SI04-019",
     "unit": 4,
-    "statement": "Sobre SI04 1.3 Direcciones privadas, indica la afirmacion correcta.",
+    "statement": "¿Que rango APIPA usa Windows cuando no obtiene IP por DHCP?",
     "options": [
       "192.0.2.0/24",
       "10.0.0.0/8",
@@ -1955,13 +1955,13 @@ window.SI_QUESTIONS = [
       "100.64.0.0/10"
     ],
     "correctIndex": 2,
-    "explanation": "APIPA autoconfigura IP en 169.254.x.x ante fallo de DHCP. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "APIPA autoconfigura IP en 169.254.x.x ante fallo de DHCP.",
     "topicRef": "SI04 1.3 Direcciones privadas"
   },
   {
     "id": "SI04-020",
     "unit": 4,
-    "statement": "Marca la opcion correcta segun SI04 1.3 Direcciones privadas.",
+    "statement": "¿Que rango APIPA usa Windows cuando no obtiene IP por DHCP?",
     "options": [
       "10.0.0.0/8",
       "169.254.0.0/16",
@@ -1969,7 +1969,7 @@ window.SI_QUESTIONS = [
       "100.64.0.0/10"
     ],
     "correctIndex": 1,
-    "explanation": "APIPA autoconfigura IP en 169.254.x.x ante fallo de DHCP. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "APIPA autoconfigura IP en 169.254.x.x ante fallo de DHCP.",
     "topicRef": "SI04 1.3 Direcciones privadas"
   },
   {
@@ -1989,7 +1989,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI04-022",
     "unit": 4,
-    "statement": "En relacion con SI04 1.4 Subredes, selecciona la opcion correcta.",
+    "statement": "¿Cual es la funcion principal de la mascara de subred?",
     "options": [
       "Separar la parte de red y la parte de host",
       "Asignar nombres DNS",
@@ -1997,13 +1997,13 @@ window.SI_QUESTIONS = [
       "Aumentar la velocidad del disco"
     ],
     "correctIndex": 0,
-    "explanation": "La mascara determina que bits identifican red y cuales host. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "La mascara determina que bits identifican red y cuales host.",
     "topicRef": "SI04 1.4 Subredes"
   },
   {
     "id": "SI04-023",
     "unit": 4,
-    "statement": "Sobre SI04 1.4 Subredes, indica la afirmacion correcta.",
+    "statement": "¿Cual es la funcion principal de la mascara de subred?",
     "options": [
       "Aumentar la velocidad del disco",
       "Encriptar paquetes automaticamente",
@@ -2011,13 +2011,13 @@ window.SI_QUESTIONS = [
       "Asignar nombres DNS"
     ],
     "correctIndex": 2,
-    "explanation": "La mascara determina que bits identifican red y cuales host. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "La mascara determina que bits identifican red y cuales host.",
     "topicRef": "SI04 1.4 Subredes"
   },
   {
     "id": "SI04-024",
     "unit": 4,
-    "statement": "Marca la opcion correcta segun SI04 1.4 Subredes.",
+    "statement": "¿Cual es la funcion principal de la mascara de subred?",
     "options": [
       "Aumentar la velocidad del disco",
       "Encriptar paquetes automaticamente",
@@ -2025,7 +2025,7 @@ window.SI_QUESTIONS = [
       "Asignar nombres DNS"
     ],
     "correctIndex": 2,
-    "explanation": "La mascara determina que bits identifican red y cuales host. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "La mascara determina que bits identifican red y cuales host.",
     "topicRef": "SI04 1.4 Subredes"
   },
   {
@@ -2045,7 +2045,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI04-026",
     "unit": 4,
-    "statement": "En relacion con SI04 1.4 Subredes, selecciona la opcion correcta.",
+    "statement": "En una subred /27, ¿cuantos hosts utilizables hay?",
     "options": [
       "62 hosts",
       "126 hosts",
@@ -2053,13 +2053,13 @@ window.SI_QUESTIONS = [
       "14 hosts"
     ],
     "correctIndex": 2,
-    "explanation": "Un /27 tiene 32 direcciones totales; 2 se reservan (red y broadcast). Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Un /27 tiene 32 direcciones totales; 2 se reservan (red y broadcast).",
     "topicRef": "SI04 1.4 Subredes"
   },
   {
     "id": "SI04-027",
     "unit": 4,
-    "statement": "Sobre SI04 1.4 Subredes, indica la afirmacion correcta.",
+    "statement": "En una subred /27, ¿cuantos hosts utilizables hay?",
     "options": [
       "62 hosts",
       "30 hosts",
@@ -2067,13 +2067,13 @@ window.SI_QUESTIONS = [
       "126 hosts"
     ],
     "correctIndex": 1,
-    "explanation": "Un /27 tiene 32 direcciones totales; 2 se reservan (red y broadcast). Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Un /27 tiene 32 direcciones totales; 2 se reservan (red y broadcast).",
     "topicRef": "SI04 1.4 Subredes"
   },
   {
     "id": "SI04-028",
     "unit": 4,
-    "statement": "Marca la opcion correcta segun SI04 1.4 Subredes.",
+    "statement": "En una subred /27, ¿cuantos hosts utilizables hay?",
     "options": [
       "126 hosts",
       "14 hosts",
@@ -2081,7 +2081,7 @@ window.SI_QUESTIONS = [
       "62 hosts"
     ],
     "correctIndex": 2,
-    "explanation": "Un /27 tiene 32 direcciones totales; 2 se reservan (red y broadcast). Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Un /27 tiene 32 direcciones totales; 2 se reservan (red y broadcast).",
     "topicRef": "SI04 1.4 Subredes"
   },
   {
@@ -2101,7 +2101,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI04-030",
     "unit": 4,
-    "statement": "En relacion con SI04 Direcciones especificas, selecciona la opcion correcta.",
+    "statement": "¿Que representa la direccion de broadcast de una subred?",
     "options": [
       "La direccion del servidor DNS",
       "La IP exclusiva del gateway",
@@ -2109,13 +2109,13 @@ window.SI_QUESTIONS = [
       "La direccion para enviar a todos los hosts de esa subred"
     ],
     "correctIndex": 3,
-    "explanation": "Broadcast identifica el envio simultaneo a todos los nodos del segmento. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Broadcast identifica el envio simultaneo a todos los nodos del segmento.",
     "topicRef": "SI04 Direcciones especificas"
   },
   {
     "id": "SI04-031",
     "unit": 4,
-    "statement": "Sobre SI04 Direcciones especificas, indica la afirmacion correcta.",
+    "statement": "¿Que representa la direccion de broadcast de una subred?",
     "options": [
       "La direccion para enviar a todos los hosts de esa subred",
       "La primera IP utilizable de host",
@@ -2123,13 +2123,13 @@ window.SI_QUESTIONS = [
       "La IP exclusiva del gateway"
     ],
     "correctIndex": 0,
-    "explanation": "Broadcast identifica el envio simultaneo a todos los nodos del segmento. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Broadcast identifica el envio simultaneo a todos los nodos del segmento.",
     "topicRef": "SI04 Direcciones especificas"
   },
   {
     "id": "SI04-032",
     "unit": 4,
-    "statement": "Marca la opcion correcta segun SI04 Direcciones especificas.",
+    "statement": "¿Que representa la direccion de broadcast de una subred?",
     "options": [
       "La direccion para enviar a todos los hosts de esa subred",
       "La direccion del servidor DNS",
@@ -2137,7 +2137,7 @@ window.SI_QUESTIONS = [
       "La primera IP utilizable de host"
     ],
     "correctIndex": 0,
-    "explanation": "Broadcast identifica el envio simultaneo a todos los nodos del segmento. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Broadcast identifica el envio simultaneo a todos los nodos del segmento.",
     "topicRef": "SI04 Direcciones especificas"
   },
   {
@@ -2157,7 +2157,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI04-034",
     "unit": 4,
-    "statement": "En relacion con SI04 Puerta de enlace, selecciona la opcion correcta.",
+    "statement": "¿Para que sirve la puerta de enlace predeterminada en un host?",
     "options": [
       "Para alcanzar redes externas a su subred local",
       "Para convertir IPv4 en FAT32",
@@ -2165,13 +2165,13 @@ window.SI_QUESTIONS = [
       "Para ampliar memoria RAM"
     ],
     "correctIndex": 0,
-    "explanation": "El gateway enruta trafico destinado fuera de la red local. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El gateway enruta trafico destinado fuera de la red local.",
     "topicRef": "SI04 Puerta de enlace"
   },
   {
     "id": "SI04-035",
     "unit": 4,
-    "statement": "Sobre SI04 Puerta de enlace, indica la afirmacion correcta.",
+    "statement": "¿Para que sirve la puerta de enlace predeterminada en un host?",
     "options": [
       "Para convertir IPv4 en FAT32",
       "Para alcanzar redes externas a su subred local",
@@ -2179,13 +2179,13 @@ window.SI_QUESTIONS = [
       "Para ampliar memoria RAM"
     ],
     "correctIndex": 1,
-    "explanation": "El gateway enruta trafico destinado fuera de la red local. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El gateway enruta trafico destinado fuera de la red local.",
     "topicRef": "SI04 Puerta de enlace"
   },
   {
     "id": "SI04-036",
     "unit": 4,
-    "statement": "Marca la opcion correcta segun SI04 Puerta de enlace.",
+    "statement": "¿Para que sirve la puerta de enlace predeterminada en un host?",
     "options": [
       "Para convertir IPv4 en FAT32",
       "Para editar politicas de grupo",
@@ -2193,7 +2193,7 @@ window.SI_QUESTIONS = [
       "Para alcanzar redes externas a su subred local"
     ],
     "correctIndex": 3,
-    "explanation": "El gateway enruta trafico destinado fuera de la red local. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El gateway enruta trafico destinado fuera de la red local.",
     "topicRef": "SI04 Puerta de enlace"
   },
   {
@@ -2213,7 +2213,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI04-038",
     "unit": 4,
-    "statement": "En relacion con SI04 CIDR, selecciona la opcion correcta.",
+    "statement": "¿Que notacion CIDR equivale a la mascara 255.255.255.0?",
     "options": [
       "/8",
       "/24",
@@ -2221,13 +2221,13 @@ window.SI_QUESTIONS = [
       "/30"
     ],
     "correctIndex": 1,
-    "explanation": "255.255.255.0 contiene 24 bits a 1 en la mascara. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "255.255.255.0 contiene 24 bits a 1 en la mascara.",
     "topicRef": "SI04 CIDR"
   },
   {
     "id": "SI04-039",
     "unit": 4,
-    "statement": "Sobre SI04 CIDR, indica la afirmacion correcta.",
+    "statement": "¿Que notacion CIDR equivale a la mascara 255.255.255.0?",
     "options": [
       "/8",
       "/24",
@@ -2235,13 +2235,13 @@ window.SI_QUESTIONS = [
       "/30"
     ],
     "correctIndex": 1,
-    "explanation": "255.255.255.0 contiene 24 bits a 1 en la mascara. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "255.255.255.0 contiene 24 bits a 1 en la mascara.",
     "topicRef": "SI04 CIDR"
   },
   {
     "id": "SI04-040",
     "unit": 4,
-    "statement": "Marca la opcion correcta segun SI04 CIDR.",
+    "statement": "¿Que notacion CIDR equivale a la mascara 255.255.255.0?",
     "options": [
       "/16",
       "/8",
@@ -2249,7 +2249,7 @@ window.SI_QUESTIONS = [
       "/24"
     ],
     "correctIndex": 3,
-    "explanation": "255.255.255.0 contiene 24 bits a 1 en la mascara. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "255.255.255.0 contiene 24 bits a 1 en la mascara.",
     "topicRef": "SI04 CIDR"
   },
   {
@@ -2269,7 +2269,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI05-002",
     "unit": 5,
-    "statement": "En relacion con SI05 1 Instalacion de Windows 7, selecciona la opcion correcta.",
+    "statement": "¿Que tipo de instalacion mantiene datos y aplicaciones previas si es compatible?",
     "options": [
       "Clonado en frio",
       "Instalacion desatendida por PXE",
@@ -2277,13 +2277,13 @@ window.SI_QUESTIONS = [
       "Actualizacion (upgrade)"
     ],
     "correctIndex": 3,
-    "explanation": "El modo upgrade intenta conservar configuracion y programas existentes. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El modo upgrade intenta conservar configuracion y programas existentes.",
     "topicRef": "SI05 1 Instalacion de Windows 7"
   },
   {
     "id": "SI05-003",
     "unit": 5,
-    "statement": "Sobre SI05 1 Instalacion de Windows 7, indica la afirmacion correcta.",
+    "statement": "¿Que tipo de instalacion mantiene datos y aplicaciones previas si es compatible?",
     "options": [
       "Actualizacion (upgrade)",
       "Instalacion desatendida por PXE",
@@ -2291,13 +2291,13 @@ window.SI_QUESTIONS = [
       "Instalacion limpia obligatoria"
     ],
     "correctIndex": 0,
-    "explanation": "El modo upgrade intenta conservar configuracion y programas existentes. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El modo upgrade intenta conservar configuracion y programas existentes.",
     "topicRef": "SI05 1 Instalacion de Windows 7"
   },
   {
     "id": "SI05-004",
     "unit": 5,
-    "statement": "Marca la opcion correcta segun SI05 1 Instalacion de Windows 7.",
+    "statement": "¿Que tipo de instalacion mantiene datos y aplicaciones previas si es compatible?",
     "options": [
       "Instalacion limpia obligatoria",
       "Clonado en frio",
@@ -2305,7 +2305,7 @@ window.SI_QUESTIONS = [
       "Instalacion desatendida por PXE"
     ],
     "correctIndex": 2,
-    "explanation": "El modo upgrade intenta conservar configuracion y programas existentes. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El modo upgrade intenta conservar configuracion y programas existentes.",
     "topicRef": "SI05 1 Instalacion de Windows 7"
   },
   {
@@ -2325,7 +2325,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI05-006",
     "unit": 5,
-    "statement": "En relacion con SI05 1.2 Requisitos hardware, selecciona la opcion correcta.",
+    "statement": "Antes de instalar Windows 7, ¿que debe verificarse?",
     "options": [
       "Que el monitor sea 4K obligatoriamente",
       "Que el equipo cumpla requisitos minimos de CPU, RAM y disco",
@@ -2333,13 +2333,13 @@ window.SI_QUESTIONS = [
       "Que todas las particiones sean dinamicas"
     ],
     "correctIndex": 1,
-    "explanation": "Sin requisitos minimos la instalacion puede no completarse o rendir mal. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Sin requisitos minimos la instalacion puede no completarse o rendir mal.",
     "topicRef": "SI05 1.2 Requisitos hardware"
   },
   {
     "id": "SI05-007",
     "unit": 5,
-    "statement": "Sobre SI05 1.2 Requisitos hardware, indica la afirmacion correcta.",
+    "statement": "Antes de instalar Windows 7, ¿que debe verificarse?",
     "options": [
       "Que el equipo cumpla requisitos minimos de CPU, RAM y disco",
       "Que todas las particiones sean dinamicas",
@@ -2347,13 +2347,13 @@ window.SI_QUESTIONS = [
       "Que no exista BIOS o UEFI"
     ],
     "correctIndex": 0,
-    "explanation": "Sin requisitos minimos la instalacion puede no completarse o rendir mal. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Sin requisitos minimos la instalacion puede no completarse o rendir mal.",
     "topicRef": "SI05 1.2 Requisitos hardware"
   },
   {
     "id": "SI05-008",
     "unit": 5,
-    "statement": "Marca la opcion correcta segun SI05 1.2 Requisitos hardware.",
+    "statement": "Antes de instalar Windows 7, ¿que debe verificarse?",
     "options": [
       "Que no exista BIOS o UEFI",
       "Que el monitor sea 4K obligatoriamente",
@@ -2361,7 +2361,7 @@ window.SI_QUESTIONS = [
       "Que todas las particiones sean dinamicas"
     ],
     "correctIndex": 2,
-    "explanation": "Sin requisitos minimos la instalacion puede no completarse o rendir mal. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Sin requisitos minimos la instalacion puede no completarse o rendir mal.",
     "topicRef": "SI05 1.2 Requisitos hardware"
   },
   {
@@ -2381,7 +2381,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI05-010",
     "unit": 5,
-    "statement": "En relacion con SI05 Particiones de disco, selecciona la opcion correcta.",
+    "statement": "¿Que describe mejor una particion primaria?",
     "options": [
       "Particion que puede contener un sistema arrancable",
       "Particion obligatoria para impresoras",
@@ -2389,13 +2389,13 @@ window.SI_QUESTIONS = [
       "Particion reservada exclusivamente a swap"
     ],
     "correctIndex": 0,
-    "explanation": "Las particiones primarias pueden marcarse activas para arranque. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Las particiones primarias pueden marcarse activas para arranque.",
     "topicRef": "SI05 Particiones de disco"
   },
   {
     "id": "SI05-011",
     "unit": 5,
-    "statement": "Sobre SI05 Particiones de disco, indica la afirmacion correcta.",
+    "statement": "¿Que describe mejor una particion primaria?",
     "options": [
       "Particion que puede contener un sistema arrancable",
       "Particion reservada exclusivamente a swap",
@@ -2403,13 +2403,13 @@ window.SI_QUESTIONS = [
       "Particion solo para archivos temporales"
     ],
     "correctIndex": 0,
-    "explanation": "Las particiones primarias pueden marcarse activas para arranque. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Las particiones primarias pueden marcarse activas para arranque.",
     "topicRef": "SI05 Particiones de disco"
   },
   {
     "id": "SI05-012",
     "unit": 5,
-    "statement": "Marca la opcion correcta segun SI05 Particiones de disco.",
+    "statement": "¿Que describe mejor una particion primaria?",
     "options": [
       "Particion solo para archivos temporales",
       "Particion reservada exclusivamente a swap",
@@ -2417,7 +2417,7 @@ window.SI_QUESTIONS = [
       "Particion obligatoria para impresoras"
     ],
     "correctIndex": 2,
-    "explanation": "Las particiones primarias pueden marcarse activas para arranque. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Las particiones primarias pueden marcarse activas para arranque.",
     "topicRef": "SI05 Particiones de disco"
   },
   {
@@ -2437,7 +2437,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI05-014",
     "unit": 5,
-    "statement": "En relacion con SI05 Formato de disco, selecciona la opcion correcta.",
+    "statement": "¿Que sistema de archivos es habitual en Windows 7 por seguridad y permisos?",
     "options": [
       "ext4",
       "NTFS",
@@ -2445,13 +2445,13 @@ window.SI_QUESTIONS = [
       "ReiserFS"
     ],
     "correctIndex": 1,
-    "explanation": "NTFS soporta ACL, cuotas y otras funciones avanzadas en Windows. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "NTFS soporta ACL, cuotas y otras funciones avanzadas en Windows.",
     "topicRef": "SI05 Formato de disco"
   },
   {
     "id": "SI05-015",
     "unit": 5,
-    "statement": "Sobre SI05 Formato de disco, indica la afirmacion correcta.",
+    "statement": "¿Que sistema de archivos es habitual en Windows 7 por seguridad y permisos?",
     "options": [
       "ext4",
       "ReiserFS",
@@ -2459,13 +2459,13 @@ window.SI_QUESTIONS = [
       "HFS+"
     ],
     "correctIndex": 2,
-    "explanation": "NTFS soporta ACL, cuotas y otras funciones avanzadas en Windows. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "NTFS soporta ACL, cuotas y otras funciones avanzadas en Windows.",
     "topicRef": "SI05 Formato de disco"
   },
   {
     "id": "SI05-016",
     "unit": 5,
-    "statement": "Marca la opcion correcta segun SI05 Formato de disco.",
+    "statement": "¿Que sistema de archivos es habitual en Windows 7 por seguridad y permisos?",
     "options": [
       "HFS+",
       "ReiserFS",
@@ -2473,7 +2473,7 @@ window.SI_QUESTIONS = [
       "NTFS"
     ],
     "correctIndex": 3,
-    "explanation": "NTFS soporta ACL, cuotas y otras funciones avanzadas en Windows. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "NTFS soporta ACL, cuotas y otras funciones avanzadas en Windows.",
     "topicRef": "SI05 Formato de disco"
   },
   {
@@ -2493,7 +2493,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI05-018",
     "unit": 5,
-    "statement": "En relacion con SI05 Arranque, selecciona la opcion correcta.",
+    "statement": "¿Que firmware moderno sustituye al BIOS tradicional en muchos equipos?",
     "options": [
       "DHCP",
       "SNMP",
@@ -2501,13 +2501,13 @@ window.SI_QUESTIONS = [
       "SMTP"
     ],
     "correctIndex": 2,
-    "explanation": "UEFI moderniza el arranque y gestion inicial del hardware. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "UEFI moderniza el arranque y gestion inicial del hardware.",
     "topicRef": "SI05 Arranque"
   },
   {
     "id": "SI05-019",
     "unit": 5,
-    "statement": "Sobre SI05 Arranque, indica la afirmacion correcta.",
+    "statement": "¿Que firmware moderno sustituye al BIOS tradicional en muchos equipos?",
     "options": [
       "DHCP",
       "SMTP",
@@ -2515,13 +2515,13 @@ window.SI_QUESTIONS = [
       "UEFI"
     ],
     "correctIndex": 3,
-    "explanation": "UEFI moderniza el arranque y gestion inicial del hardware. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "UEFI moderniza el arranque y gestion inicial del hardware.",
     "topicRef": "SI05 Arranque"
   },
   {
     "id": "SI05-020",
     "unit": 5,
-    "statement": "Marca la opcion correcta segun SI05 Arranque.",
+    "statement": "¿Que firmware moderno sustituye al BIOS tradicional en muchos equipos?",
     "options": [
       "UEFI",
       "DHCP",
@@ -2529,7 +2529,7 @@ window.SI_QUESTIONS = [
       "SMTP"
     ],
     "correctIndex": 0,
-    "explanation": "UEFI moderniza el arranque y gestion inicial del hardware. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "UEFI moderniza el arranque y gestion inicial del hardware.",
     "topicRef": "SI05 Arranque"
   },
   {
@@ -2549,7 +2549,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI05-022",
     "unit": 5,
-    "statement": "En relacion con SI05 Configuracion inicial, selecciona la opcion correcta.",
+    "statement": "Durante la instalacion, ¿que parametro regional suele configurarse?",
     "options": [
       "Direccion MAC del router",
       "Frecuencia del monitor",
@@ -2557,13 +2557,13 @@ window.SI_QUESTIONS = [
       "Idioma, formato de hora y distribucion de teclado"
     ],
     "correctIndex": 3,
-    "explanation": "Las opciones regionales ajustan idioma y formato local del sistema. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Las opciones regionales ajustan idioma y formato local del sistema.",
     "topicRef": "SI05 Configuracion inicial"
   },
   {
     "id": "SI05-023",
     "unit": 5,
-    "statement": "Sobre SI05 Configuracion inicial, indica la afirmacion correcta.",
+    "statement": "Durante la instalacion, ¿que parametro regional suele configurarse?",
     "options": [
       "Frecuencia del monitor",
       "Voltaje de la fuente ATX",
@@ -2571,13 +2571,13 @@ window.SI_QUESTIONS = [
       "Idioma, formato de hora y distribucion de teclado"
     ],
     "correctIndex": 3,
-    "explanation": "Las opciones regionales ajustan idioma y formato local del sistema. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Las opciones regionales ajustan idioma y formato local del sistema.",
     "topicRef": "SI05 Configuracion inicial"
   },
   {
     "id": "SI05-024",
     "unit": 5,
-    "statement": "Marca la opcion correcta segun SI05 Configuracion inicial.",
+    "statement": "Durante la instalacion, ¿que parametro regional suele configurarse?",
     "options": [
       "Idioma, formato de hora y distribucion de teclado",
       "Frecuencia del monitor",
@@ -2585,7 +2585,7 @@ window.SI_QUESTIONS = [
       "Direccion MAC del router"
     ],
     "correctIndex": 0,
-    "explanation": "Las opciones regionales ajustan idioma y formato local del sistema. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Las opciones regionales ajustan idioma y formato local del sistema.",
     "topicRef": "SI05 Configuracion inicial"
   },
   {
@@ -2605,7 +2605,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI05-026",
     "unit": 5,
-    "statement": "En relacion con SI05 Controladores, selecciona la opcion correcta.",
+    "statement": "Tras instalar Windows, ¿que accion mejora compatibilidad de hardware?",
     "options": [
       "Instalar drivers actualizados del fabricante",
       "Borrar Device Manager",
@@ -2613,13 +2613,13 @@ window.SI_QUESTIONS = [
       "Eliminar la carpeta System32"
     ],
     "correctIndex": 0,
-    "explanation": "Los controladores correctos aseguran funcionamiento optimo de dispositivos. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Los controladores correctos aseguran funcionamiento optimo de dispositivos.",
     "topicRef": "SI05 Controladores"
   },
   {
     "id": "SI05-027",
     "unit": 5,
-    "statement": "Sobre SI05 Controladores, indica la afirmacion correcta.",
+    "statement": "Tras instalar Windows, ¿que accion mejora compatibilidad de hardware?",
     "options": [
       "Eliminar la carpeta System32",
       "Deshabilitar todos los servicios",
@@ -2627,13 +2627,13 @@ window.SI_QUESTIONS = [
       "Borrar Device Manager"
     ],
     "correctIndex": 2,
-    "explanation": "Los controladores correctos aseguran funcionamiento optimo de dispositivos. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Los controladores correctos aseguran funcionamiento optimo de dispositivos.",
     "topicRef": "SI05 Controladores"
   },
   {
     "id": "SI05-028",
     "unit": 5,
-    "statement": "Marca la opcion correcta segun SI05 Controladores.",
+    "statement": "Tras instalar Windows, ¿que accion mejora compatibilidad de hardware?",
     "options": [
       "Borrar Device Manager",
       "Deshabilitar todos los servicios",
@@ -2641,7 +2641,7 @@ window.SI_QUESTIONS = [
       "Instalar drivers actualizados del fabricante"
     ],
     "correctIndex": 3,
-    "explanation": "Los controladores correctos aseguran funcionamiento optimo de dispositivos. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Los controladores correctos aseguran funcionamiento optimo de dispositivos.",
     "topicRef": "SI05 Controladores"
   },
   {
@@ -2661,7 +2661,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI05-030",
     "unit": 5,
-    "statement": "En relacion con SI05 Actualizaciones, selecciona la opcion correcta.",
+    "statement": "¿Que ventaja aporta activar actualizaciones de seguridad?",
     "options": [
       "Anular permisos NTFS",
       "Convertir disco basico en cinta",
@@ -2669,13 +2669,13 @@ window.SI_QUESTIONS = [
       "Desinstalar automaticamente Office"
     ],
     "correctIndex": 2,
-    "explanation": "Actualizar corrige fallos explotables y fortalece la seguridad. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Actualizar corrige fallos explotables y fortalece la seguridad.",
     "topicRef": "SI05 Actualizaciones"
   },
   {
     "id": "SI05-031",
     "unit": 5,
-    "statement": "Sobre SI05 Actualizaciones, indica la afirmacion correcta.",
+    "statement": "¿Que ventaja aporta activar actualizaciones de seguridad?",
     "options": [
       "Convertir disco basico en cinta",
       "Desinstalar automaticamente Office",
@@ -2683,13 +2683,13 @@ window.SI_QUESTIONS = [
       "Reducir vulnerabilidades conocidas del sistema"
     ],
     "correctIndex": 3,
-    "explanation": "Actualizar corrige fallos explotables y fortalece la seguridad. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Actualizar corrige fallos explotables y fortalece la seguridad.",
     "topicRef": "SI05 Actualizaciones"
   },
   {
     "id": "SI05-032",
     "unit": 5,
-    "statement": "Marca la opcion correcta segun SI05 Actualizaciones.",
+    "statement": "¿Que ventaja aporta activar actualizaciones de seguridad?",
     "options": [
       "Anular permisos NTFS",
       "Convertir disco basico en cinta",
@@ -2697,7 +2697,7 @@ window.SI_QUESTIONS = [
       "Reducir vulnerabilidades conocidas del sistema"
     ],
     "correctIndex": 3,
-    "explanation": "Actualizar corrige fallos explotables y fortalece la seguridad. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Actualizar corrige fallos explotables y fortalece la seguridad.",
     "topicRef": "SI05 Actualizaciones"
   },
   {
@@ -2717,7 +2717,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI05-034",
     "unit": 5,
-    "statement": "En relacion con SI05 Cuentas de usuario, selecciona la opcion correcta.",
+    "statement": "¿Que permiso adicional tiene una cuenta administradora frente a una estandar?",
     "options": [
       "Saltar automaticamente el UAC",
       "Editar firmware del router del vecino",
@@ -2725,13 +2725,13 @@ window.SI_QUESTIONS = [
       "Instalar software y modificar configuraciones globales"
     ],
     "correctIndex": 3,
-    "explanation": "La cuenta admin tiene privilegios elevados sobre el sistema local. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "La cuenta admin tiene privilegios elevados sobre el sistema local.",
     "topicRef": "SI05 Cuentas de usuario"
   },
   {
     "id": "SI05-035",
     "unit": 5,
-    "statement": "Sobre SI05 Cuentas de usuario, indica la afirmacion correcta.",
+    "statement": "¿Que permiso adicional tiene una cuenta administradora frente a una estandar?",
     "options": [
       "Editar firmware del router del vecino",
       "Cambiar la IP publica del ISP",
@@ -2739,13 +2739,13 @@ window.SI_QUESTIONS = [
       "Instalar software y modificar configuraciones globales"
     ],
     "correctIndex": 3,
-    "explanation": "La cuenta admin tiene privilegios elevados sobre el sistema local. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "La cuenta admin tiene privilegios elevados sobre el sistema local.",
     "topicRef": "SI05 Cuentas de usuario"
   },
   {
     "id": "SI05-036",
     "unit": 5,
-    "statement": "Marca la opcion correcta segun SI05 Cuentas de usuario.",
+    "statement": "¿Que permiso adicional tiene una cuenta administradora frente a una estandar?",
     "options": [
       "Instalar software y modificar configuraciones globales",
       "Editar firmware del router del vecino",
@@ -2753,7 +2753,7 @@ window.SI_QUESTIONS = [
       "Saltar automaticamente el UAC"
     ],
     "correctIndex": 0,
-    "explanation": "La cuenta admin tiene privilegios elevados sobre el sistema local. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "La cuenta admin tiene privilegios elevados sobre el sistema local.",
     "topicRef": "SI05 Cuentas de usuario"
   },
   {
@@ -2773,7 +2773,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI05-038",
     "unit": 5,
-    "statement": "En relacion con SI05 Recuperacion del sistema, selecciona la opcion correcta.",
+    "statement": "¿Para que sirve un punto de restauracion en Windows?",
     "options": [
       "Reparar una fuente de alimentacion",
       "Cambiar CPU sin apagar",
@@ -2781,13 +2781,13 @@ window.SI_QUESTIONS = [
       "Aumentar fisicamente el disco duro"
     ],
     "correctIndex": 2,
-    "explanation": "Permite revertir cambios de sistema sin afectar datos personales en muchos casos. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Permite revertir cambios de sistema sin afectar datos personales en muchos casos.",
     "topicRef": "SI05 Recuperacion del sistema"
   },
   {
     "id": "SI05-039",
     "unit": 5,
-    "statement": "Sobre SI05 Recuperacion del sistema, indica la afirmacion correcta.",
+    "statement": "¿Para que sirve un punto de restauracion en Windows?",
     "options": [
       "Reparar una fuente de alimentacion",
       "Cambiar CPU sin apagar",
@@ -2795,13 +2795,13 @@ window.SI_QUESTIONS = [
       "Volver a un estado anterior de configuracion del sistema"
     ],
     "correctIndex": 3,
-    "explanation": "Permite revertir cambios de sistema sin afectar datos personales en muchos casos. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Permite revertir cambios de sistema sin afectar datos personales en muchos casos.",
     "topicRef": "SI05 Recuperacion del sistema"
   },
   {
     "id": "SI05-040",
     "unit": 5,
-    "statement": "Marca la opcion correcta segun SI05 Recuperacion del sistema.",
+    "statement": "¿Para que sirve un punto de restauracion en Windows?",
     "options": [
       "Volver a un estado anterior de configuracion del sistema",
       "Aumentar fisicamente el disco duro",
@@ -2809,7 +2809,7 @@ window.SI_QUESTIONS = [
       "Reparar una fuente de alimentacion"
     ],
     "correctIndex": 0,
-    "explanation": "Permite revertir cambios de sistema sin afectar datos personales en muchos casos. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Permite revertir cambios de sistema sin afectar datos personales en muchos casos.",
     "topicRef": "SI05 Recuperacion del sistema"
   },
   {
@@ -2829,7 +2829,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI06-002",
     "unit": 6,
-    "statement": "En relacion con SI06 1 Herramientas administrativas, selecciona la opcion correcta.",
+    "statement": "¿Que consola agrupa complementos administrativos en Windows?",
     "options": [
       "Microsoft Management Console (MMC)",
       "Paint",
@@ -2837,13 +2837,13 @@ window.SI_QUESTIONS = [
       "Bloc de notas"
     ],
     "correctIndex": 0,
-    "explanation": "MMC centraliza herramientas como usuarios, eventos o servicios. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "MMC centraliza herramientas como usuarios, eventos o servicios.",
     "topicRef": "SI06 1 Herramientas administrativas"
   },
   {
     "id": "SI06-003",
     "unit": 6,
-    "statement": "Sobre SI06 1 Herramientas administrativas, indica la afirmacion correcta.",
+    "statement": "¿Que consola agrupa complementos administrativos en Windows?",
     "options": [
       "Paint",
       "Calculadora",
@@ -2851,13 +2851,13 @@ window.SI_QUESTIONS = [
       "Microsoft Management Console (MMC)"
     ],
     "correctIndex": 3,
-    "explanation": "MMC centraliza herramientas como usuarios, eventos o servicios. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "MMC centraliza herramientas como usuarios, eventos o servicios.",
     "topicRef": "SI06 1 Herramientas administrativas"
   },
   {
     "id": "SI06-004",
     "unit": 6,
-    "statement": "Marca la opcion correcta segun SI06 1 Herramientas administrativas.",
+    "statement": "¿Que consola agrupa complementos administrativos en Windows?",
     "options": [
       "Calculadora",
       "Bloc de notas",
@@ -2865,7 +2865,7 @@ window.SI_QUESTIONS = [
       "Microsoft Management Console (MMC)"
     ],
     "correctIndex": 3,
-    "explanation": "MMC centraliza herramientas como usuarios, eventos o servicios. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "MMC centraliza herramientas como usuarios, eventos o servicios.",
     "topicRef": "SI06 1 Herramientas administrativas"
   },
   {
@@ -2885,7 +2885,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI06-006",
     "unit": 6,
-    "statement": "En relacion con SI06 2 Administracion de usuarios, selecciona la opcion correcta.",
+    "statement": "¿Donde se gestionan usuarios y grupos locales en entorno grafico clasico?",
     "options": [
       "Defragmentador",
       "Monitor de recursos",
@@ -2893,13 +2893,13 @@ window.SI_QUESTIONS = [
       "Administrador de tareas"
     ],
     "correctIndex": 2,
-    "explanation": "El complemento de usuarios y grupos permite altas, bajas y pertenencias. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El complemento de usuarios y grupos permite altas, bajas y pertenencias.",
     "topicRef": "SI06 2 Administracion de usuarios"
   },
   {
     "id": "SI06-007",
     "unit": 6,
-    "statement": "Sobre SI06 2 Administracion de usuarios, indica la afirmacion correcta.",
+    "statement": "¿Donde se gestionan usuarios y grupos locales en entorno grafico clasico?",
     "options": [
       "Administrador de tareas",
       "Defragmentador",
@@ -2907,13 +2907,13 @@ window.SI_QUESTIONS = [
       "Monitor de recursos"
     ],
     "correctIndex": 2,
-    "explanation": "El complemento de usuarios y grupos permite altas, bajas y pertenencias. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El complemento de usuarios y grupos permite altas, bajas y pertenencias.",
     "topicRef": "SI06 2 Administracion de usuarios"
   },
   {
     "id": "SI06-008",
     "unit": 6,
-    "statement": "Marca la opcion correcta segun SI06 2 Administracion de usuarios.",
+    "statement": "¿Donde se gestionan usuarios y grupos locales en entorno grafico clasico?",
     "options": [
       "Administrador de tareas",
       "Defragmentador",
@@ -2921,7 +2921,7 @@ window.SI_QUESTIONS = [
       "Usuarios y grupos locales"
     ],
     "correctIndex": 3,
-    "explanation": "El complemento de usuarios y grupos permite altas, bajas y pertenencias. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El complemento de usuarios y grupos permite altas, bajas y pertenencias.",
     "topicRef": "SI06 2 Administracion de usuarios"
   },
   {
@@ -2941,7 +2941,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI06-010",
     "unit": 6,
-    "statement": "En relacion con SI06 Politicas locales, selecciona la opcion correcta.",
+    "statement": "¿Que utilidad configura politicas de seguridad locales?",
     "options": [
       "Visor de fotos",
       "Editor de directivas de grupo local",
@@ -2949,13 +2949,13 @@ window.SI_QUESTIONS = [
       "Reproductor multimedia"
     ],
     "correctIndex": 1,
-    "explanation": "Las GPO locales aplican restricciones y ajustes de seguridad. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Las GPO locales aplican restricciones y ajustes de seguridad.",
     "topicRef": "SI06 Politicas locales"
   },
   {
     "id": "SI06-011",
     "unit": 6,
-    "statement": "Sobre SI06 Politicas locales, indica la afirmacion correcta.",
+    "statement": "¿Que utilidad configura politicas de seguridad locales?",
     "options": [
       "Visor de fotos",
       "Reproductor multimedia",
@@ -2963,13 +2963,13 @@ window.SI_QUESTIONS = [
       "Editor de directivas de grupo local"
     ],
     "correctIndex": 3,
-    "explanation": "Las GPO locales aplican restricciones y ajustes de seguridad. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Las GPO locales aplican restricciones y ajustes de seguridad.",
     "topicRef": "SI06 Politicas locales"
   },
   {
     "id": "SI06-012",
     "unit": 6,
-    "statement": "Marca la opcion correcta segun SI06 Politicas locales.",
+    "statement": "¿Que utilidad configura politicas de seguridad locales?",
     "options": [
       "Visor de fotos",
       "Administrador de impresion",
@@ -2977,7 +2977,7 @@ window.SI_QUESTIONS = [
       "Reproductor multimedia"
     ],
     "correctIndex": 2,
-    "explanation": "Las GPO locales aplican restricciones y ajustes de seguridad. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Las GPO locales aplican restricciones y ajustes de seguridad.",
     "topicRef": "SI06 Politicas locales"
   },
   {
@@ -2997,7 +2997,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI06-014",
     "unit": 6,
-    "statement": "En relacion con SI06 Programacion de tareas, selecciona la opcion correcta.",
+    "statement": "¿Para automatizar ejecuciones a una hora concreta se usa?",
     "options": [
       "Programador de tareas",
       "Limpieza de disco exclusivamente",
@@ -3005,13 +3005,13 @@ window.SI_QUESTIONS = [
       "Teclado en pantalla"
     ],
     "correctIndex": 0,
-    "explanation": "Task Scheduler dispara tareas segun desencadenadores de tiempo o evento. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Task Scheduler dispara tareas segun desencadenadores de tiempo o evento.",
     "topicRef": "SI06 Programacion de tareas"
   },
   {
     "id": "SI06-015",
     "unit": 6,
-    "statement": "Sobre SI06 Programacion de tareas, indica la afirmacion correcta.",
+    "statement": "¿Para automatizar ejecuciones a una hora concreta se usa?",
     "options": [
       "Limpieza de disco exclusivamente",
       "Mapa de caracteres",
@@ -3019,13 +3019,13 @@ window.SI_QUESTIONS = [
       "Teclado en pantalla"
     ],
     "correctIndex": 2,
-    "explanation": "Task Scheduler dispara tareas segun desencadenadores de tiempo o evento. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Task Scheduler dispara tareas segun desencadenadores de tiempo o evento.",
     "topicRef": "SI06 Programacion de tareas"
   },
   {
     "id": "SI06-016",
     "unit": 6,
-    "statement": "Marca la opcion correcta segun SI06 Programacion de tareas.",
+    "statement": "¿Para automatizar ejecuciones a una hora concreta se usa?",
     "options": [
       "Limpieza de disco exclusivamente",
       "Mapa de caracteres",
@@ -3033,7 +3033,7 @@ window.SI_QUESTIONS = [
       "Teclado en pantalla"
     ],
     "correctIndex": 2,
-    "explanation": "Task Scheduler dispara tareas segun desencadenadores de tiempo o evento. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Task Scheduler dispara tareas segun desencadenadores de tiempo o evento.",
     "topicRef": "SI06 Programacion de tareas"
   },
   {
@@ -3053,7 +3053,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI06-018",
     "unit": 6,
-    "statement": "En relacion con SI06 Visor de eventos, selecciona la opcion correcta.",
+    "statement": "¿Que herramienta permite revisar errores y avisos del sistema?",
     "options": [
       "Marcador de volumen",
       "Consola de juegos",
@@ -3061,13 +3061,13 @@ window.SI_QUESTIONS = [
       "Visor de eventos"
     ],
     "correctIndex": 3,
-    "explanation": "Event Viewer registra eventos de aplicacion, sistema y seguridad. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Event Viewer registra eventos de aplicacion, sistema y seguridad.",
     "topicRef": "SI06 Visor de eventos"
   },
   {
     "id": "SI06-019",
     "unit": 6,
-    "statement": "Sobre SI06 Visor de eventos, indica la afirmacion correcta.",
+    "statement": "¿Que herramienta permite revisar errores y avisos del sistema?",
     "options": [
       "Visor de eventos",
       "Consola de juegos",
@@ -3075,13 +3075,13 @@ window.SI_QUESTIONS = [
       "Marcador de volumen"
     ],
     "correctIndex": 0,
-    "explanation": "Event Viewer registra eventos de aplicacion, sistema y seguridad. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Event Viewer registra eventos de aplicacion, sistema y seguridad.",
     "topicRef": "SI06 Visor de eventos"
   },
   {
     "id": "SI06-020",
     "unit": 6,
-    "statement": "Marca la opcion correcta segun SI06 Visor de eventos.",
+    "statement": "¿Que herramienta permite revisar errores y avisos del sistema?",
     "options": [
       "Marcador de volumen",
       "Visor de eventos",
@@ -3089,7 +3089,7 @@ window.SI_QUESTIONS = [
       "Consola de juegos"
     ],
     "correctIndex": 1,
-    "explanation": "Event Viewer registra eventos de aplicacion, sistema y seguridad. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Event Viewer registra eventos de aplicacion, sistema y seguridad.",
     "topicRef": "SI06 Visor de eventos"
   },
   {
@@ -3109,7 +3109,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI06-022",
     "unit": 6,
-    "statement": "En relacion con SI06 Servicios, selecciona la opcion correcta.",
+    "statement": "En la gestion de servicios, modo de inicio \"Automatico\" significa que...",
     "options": [
       "Nunca se inicia",
       "El servicio se inicia con el arranque del sistema",
@@ -3117,13 +3117,13 @@ window.SI_QUESTIONS = [
       "Se ejecuta una sola vez al instalar"
     ],
     "correctIndex": 1,
-    "explanation": "Automatico carga el servicio al iniciar Windows, sin accion manual. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Automatico carga el servicio al iniciar Windows, sin accion manual.",
     "topicRef": "SI06 Servicios"
   },
   {
     "id": "SI06-023",
     "unit": 6,
-    "statement": "Sobre SI06 Servicios, indica la afirmacion correcta.",
+    "statement": "En la gestion de servicios, modo de inicio \"Automatico\" significa que...",
     "options": [
       "Solo puede arrancarse desde BIOS",
       "Nunca se inicia",
@@ -3131,13 +3131,13 @@ window.SI_QUESTIONS = [
       "El servicio se inicia con el arranque del sistema"
     ],
     "correctIndex": 3,
-    "explanation": "Automatico carga el servicio al iniciar Windows, sin accion manual. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Automatico carga el servicio al iniciar Windows, sin accion manual.",
     "topicRef": "SI06 Servicios"
   },
   {
     "id": "SI06-024",
     "unit": 6,
-    "statement": "Marca la opcion correcta segun SI06 Servicios.",
+    "statement": "En la gestion de servicios, modo de inicio \"Automatico\" significa que...",
     "options": [
       "Solo puede arrancarse desde BIOS",
       "Se ejecuta una sola vez al instalar",
@@ -3145,7 +3145,7 @@ window.SI_QUESTIONS = [
       "Nunca se inicia"
     ],
     "correctIndex": 2,
-    "explanation": "Automatico carga el servicio al iniciar Windows, sin accion manual. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Automatico carga el servicio al iniciar Windows, sin accion manual.",
     "topicRef": "SI06 Servicios"
   },
   {
@@ -3165,7 +3165,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI06-026",
     "unit": 6,
-    "statement": "En relacion con SI06 Permisos NTFS, selecciona la opcion correcta.",
+    "statement": "¿Que permiso NTFS permite leer contenido y ejecutar programas sin modificar archivos?",
     "options": [
       "Tomar posesion remota",
       "Modificar propietario",
@@ -3173,13 +3173,13 @@ window.SI_QUESTIONS = [
       "Lectura y ejecucion"
     ],
     "correctIndex": 3,
-    "explanation": "Lectura y ejecucion autoriza abrir y ejecutar, no escribir ni borrar. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Lectura y ejecucion autoriza abrir y ejecutar, no escribir ni borrar.",
     "topicRef": "SI06 Permisos NTFS"
   },
   {
     "id": "SI06-027",
     "unit": 6,
-    "statement": "Sobre SI06 Permisos NTFS, indica la afirmacion correcta.",
+    "statement": "¿Que permiso NTFS permite leer contenido y ejecutar programas sin modificar archivos?",
     "options": [
       "Modificar propietario",
       "Control total",
@@ -3187,13 +3187,13 @@ window.SI_QUESTIONS = [
       "Tomar posesion remota"
     ],
     "correctIndex": 2,
-    "explanation": "Lectura y ejecucion autoriza abrir y ejecutar, no escribir ni borrar. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Lectura y ejecucion autoriza abrir y ejecutar, no escribir ni borrar.",
     "topicRef": "SI06 Permisos NTFS"
   },
   {
     "id": "SI06-028",
     "unit": 6,
-    "statement": "Marca la opcion correcta segun SI06 Permisos NTFS.",
+    "statement": "¿Que permiso NTFS permite leer contenido y ejecutar programas sin modificar archivos?",
     "options": [
       "Modificar propietario",
       "Lectura y ejecucion",
@@ -3201,7 +3201,7 @@ window.SI_QUESTIONS = [
       "Tomar posesion remota"
     ],
     "correctIndex": 1,
-    "explanation": "Lectura y ejecucion autoriza abrir y ejecutar, no escribir ni borrar. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Lectura y ejecucion autoriza abrir y ejecutar, no escribir ni borrar.",
     "topicRef": "SI06 Permisos NTFS"
   },
   {
@@ -3221,7 +3221,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI06-030",
     "unit": 6,
-    "statement": "En relacion con SI06 Copias de seguridad, selecciona la opcion correcta.",
+    "statement": "¿Que finalidad tiene una imagen del sistema?",
     "options": [
       "Sustituir controladores por defecto",
       "Cambiar fondo de escritorio",
@@ -3229,13 +3229,13 @@ window.SI_QUESTIONS = [
       "Restaurar el equipo a un estado completo previo"
     ],
     "correctIndex": 3,
-    "explanation": "Una imagen conserva particiones y estado para recuperacion integral. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Una imagen conserva particiones y estado para recuperacion integral.",
     "topicRef": "SI06 Copias de seguridad"
   },
   {
     "id": "SI06-031",
     "unit": 6,
-    "statement": "Sobre SI06 Copias de seguridad, indica la afirmacion correcta.",
+    "statement": "¿Que finalidad tiene una imagen del sistema?",
     "options": [
       "Incrementar nucleos de CPU",
       "Cambiar fondo de escritorio",
@@ -3243,13 +3243,13 @@ window.SI_QUESTIONS = [
       "Sustituir controladores por defecto"
     ],
     "correctIndex": 2,
-    "explanation": "Una imagen conserva particiones y estado para recuperacion integral. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Una imagen conserva particiones y estado para recuperacion integral.",
     "topicRef": "SI06 Copias de seguridad"
   },
   {
     "id": "SI06-032",
     "unit": 6,
-    "statement": "Marca la opcion correcta segun SI06 Copias de seguridad.",
+    "statement": "¿Que finalidad tiene una imagen del sistema?",
     "options": [
       "Sustituir controladores por defecto",
       "Cambiar fondo de escritorio",
@@ -3257,7 +3257,7 @@ window.SI_QUESTIONS = [
       "Incrementar nucleos de CPU"
     ],
     "correctIndex": 2,
-    "explanation": "Una imagen conserva particiones y estado para recuperacion integral. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Una imagen conserva particiones y estado para recuperacion integral.",
     "topicRef": "SI06 Copias de seguridad"
   },
   {
@@ -3277,7 +3277,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI06-034",
     "unit": 6,
-    "statement": "En relacion con SI06 Comandos basicos, selecciona la opcion correcta.",
+    "statement": "¿Que comando muestra el usuario actual en consola Windows?",
     "options": [
       "whoami",
       "mkdir",
@@ -3285,13 +3285,13 @@ window.SI_QUESTIONS = [
       "shutdown"
     ],
     "correctIndex": 0,
-    "explanation": "whoami devuelve la identidad del usuario en sesion. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "whoami devuelve la identidad del usuario en sesion.",
     "topicRef": "SI06 Comandos basicos"
   },
   {
     "id": "SI06-035",
     "unit": 6,
-    "statement": "Sobre SI06 Comandos basicos, indica la afirmacion correcta.",
+    "statement": "¿Que comando muestra el usuario actual en consola Windows?",
     "options": [
       "mkdir",
       "whoami",
@@ -3299,13 +3299,13 @@ window.SI_QUESTIONS = [
       "ping"
     ],
     "correctIndex": 1,
-    "explanation": "whoami devuelve la identidad del usuario en sesion. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "whoami devuelve la identidad del usuario en sesion.",
     "topicRef": "SI06 Comandos basicos"
   },
   {
     "id": "SI06-036",
     "unit": 6,
-    "statement": "Marca la opcion correcta segun SI06 Comandos basicos.",
+    "statement": "¿Que comando muestra el usuario actual en consola Windows?",
     "options": [
       "ping",
       "mkdir",
@@ -3313,7 +3313,7 @@ window.SI_QUESTIONS = [
       "whoami"
     ],
     "correctIndex": 3,
-    "explanation": "whoami devuelve la identidad del usuario en sesion. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "whoami devuelve la identidad del usuario en sesion.",
     "topicRef": "SI06 Comandos basicos"
   },
   {
@@ -3333,7 +3333,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI06-038",
     "unit": 6,
-    "statement": "En relacion con SI06 Arranque seguro, selecciona la opcion correcta.",
+    "statement": "¿Para que se usa el modo seguro en Windows?",
     "options": [
       "Actualizar BIOS por red",
       "Acelerar videojuegos automaticamente",
@@ -3341,13 +3341,13 @@ window.SI_QUESTIONS = [
       "Borrar perfiles de usuario siempre"
     ],
     "correctIndex": 2,
-    "explanation": "Modo seguro facilita localizar fallos de drivers o software conflictivo. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Modo seguro facilita localizar fallos de drivers o software conflictivo.",
     "topicRef": "SI06 Arranque seguro"
   },
   {
     "id": "SI06-039",
     "unit": 6,
-    "statement": "Sobre SI06 Arranque seguro, indica la afirmacion correcta.",
+    "statement": "¿Para que se usa el modo seguro en Windows?",
     "options": [
       "Diagnosticar problemas cargando controladores y servicios minimos",
       "Borrar perfiles de usuario siempre",
@@ -3355,13 +3355,13 @@ window.SI_QUESTIONS = [
       "Acelerar videojuegos automaticamente"
     ],
     "correctIndex": 0,
-    "explanation": "Modo seguro facilita localizar fallos de drivers o software conflictivo. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Modo seguro facilita localizar fallos de drivers o software conflictivo.",
     "topicRef": "SI06 Arranque seguro"
   },
   {
     "id": "SI06-040",
     "unit": 6,
-    "statement": "Marca la opcion correcta segun SI06 Arranque seguro.",
+    "statement": "¿Para que se usa el modo seguro en Windows?",
     "options": [
       "Diagnosticar problemas cargando controladores y servicios minimos",
       "Borrar perfiles de usuario siempre",
@@ -3369,7 +3369,7 @@ window.SI_QUESTIONS = [
       "Acelerar videojuegos automaticamente"
     ],
     "correctIndex": 0,
-    "explanation": "Modo seguro facilita localizar fallos de drivers o software conflictivo. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Modo seguro facilita localizar fallos de drivers o software conflictivo.",
     "topicRef": "SI06 Arranque seguro"
   },
   {
@@ -3389,7 +3389,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI07-002",
     "unit": 7,
-    "statement": "En relacion con SI07 1 Administracion de redes en Windows 7, selecciona la opcion correcta.",
+    "statement": "¿Que panel centraliza adaptadores, perfil de red y uso compartido en Windows 7?",
     "options": [
       "Centro de redes y recursos compartidos",
       "Administrador de dispositivos unicamente",
@@ -3397,13 +3397,13 @@ window.SI_QUESTIONS = [
       "Visor de eventos"
     ],
     "correctIndex": 0,
-    "explanation": "Ese centro resume estado de red y accesos de configuracion principales. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Ese centro resume estado de red y accesos de configuracion principales.",
     "topicRef": "SI07 1 Administracion de redes en Windows 7"
   },
   {
     "id": "SI07-003",
     "unit": 7,
-    "statement": "Sobre SI07 1 Administracion de redes en Windows 7, indica la afirmacion correcta.",
+    "statement": "¿Que panel centraliza adaptadores, perfil de red y uso compartido en Windows 7?",
     "options": [
       "Administrador de dispositivos unicamente",
       "Monitor de rendimiento",
@@ -3411,13 +3411,13 @@ window.SI_QUESTIONS = [
       "Centro de redes y recursos compartidos"
     ],
     "correctIndex": 3,
-    "explanation": "Ese centro resume estado de red y accesos de configuracion principales. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Ese centro resume estado de red y accesos de configuracion principales.",
     "topicRef": "SI07 1 Administracion de redes en Windows 7"
   },
   {
     "id": "SI07-004",
     "unit": 7,
-    "statement": "Marca la opcion correcta segun SI07 1 Administracion de redes en Windows 7.",
+    "statement": "¿Que panel centraliza adaptadores, perfil de red y uso compartido en Windows 7?",
     "options": [
       "Monitor de rendimiento",
       "Visor de eventos",
@@ -3425,7 +3425,7 @@ window.SI_QUESTIONS = [
       "Administrador de dispositivos unicamente"
     ],
     "correctIndex": 2,
-    "explanation": "Ese centro resume estado de red y accesos de configuracion principales. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Ese centro resume estado de red y accesos de configuracion principales.",
     "topicRef": "SI07 1 Administracion de redes en Windows 7"
   },
   {
@@ -3445,7 +3445,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI07-006",
     "unit": 7,
-    "statement": "En relacion con SI07 1.3 Grupo Hogar, selecciona la opcion correcta.",
+    "statement": "¿Que objetivo tenia Grupo Hogar en Windows 7?",
     "options": [
       "Facilitar compartir recursos entre equipos domesticos",
       "Desactivar servicios de red",
@@ -3453,13 +3453,13 @@ window.SI_QUESTIONS = [
       "Sustituir DNS por defecto"
     ],
     "correctIndex": 0,
-    "explanation": "Grupo Hogar simplificaba comparticion en redes domesticas. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Grupo Hogar simplificaba comparticion en redes domesticas.",
     "topicRef": "SI07 1.3 Grupo Hogar"
   },
   {
     "id": "SI07-007",
     "unit": 7,
-    "statement": "Sobre SI07 1.3 Grupo Hogar, indica la afirmacion correcta.",
+    "statement": "¿Que objetivo tenia Grupo Hogar en Windows 7?",
     "options": [
       "Sustituir DNS por defecto",
       "Facilitar compartir recursos entre equipos domesticos",
@@ -3467,13 +3467,13 @@ window.SI_QUESTIONS = [
       "Gestionar dominios Active Directory"
     ],
     "correctIndex": 1,
-    "explanation": "Grupo Hogar simplificaba comparticion en redes domesticas. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Grupo Hogar simplificaba comparticion en redes domesticas.",
     "topicRef": "SI07 1.3 Grupo Hogar"
   },
   {
     "id": "SI07-008",
     "unit": 7,
-    "statement": "Marca la opcion correcta segun SI07 1.3 Grupo Hogar.",
+    "statement": "¿Que objetivo tenia Grupo Hogar en Windows 7?",
     "options": [
       "Sustituir DNS por defecto",
       "Gestionar dominios Active Directory",
@@ -3481,7 +3481,7 @@ window.SI_QUESTIONS = [
       "Desactivar servicios de red"
     ],
     "correctIndex": 2,
-    "explanation": "Grupo Hogar simplificaba comparticion en redes domesticas. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Grupo Hogar simplificaba comparticion en redes domesticas.",
     "topicRef": "SI07 1.3 Grupo Hogar"
   },
   {
@@ -3501,7 +3501,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI07-010",
     "unit": 7,
-    "statement": "En relacion con SI07 Redes de area local, selecciona la opcion correcta.",
+    "statement": "¿Que diferencia clave hay entre grupo de trabajo y dominio?",
     "options": [
       "El grupo de trabajo requiere controlador de dominio",
       "No existe diferencia funcional",
@@ -3509,13 +3509,13 @@ window.SI_QUESTIONS = [
       "El dominio centraliza autenticacion y administracion"
     ],
     "correctIndex": 3,
-    "explanation": "En dominio hay gestion centralizada; en workgroup es descentralizada. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "En dominio hay gestion centralizada; en workgroup es descentralizada.",
     "topicRef": "SI07 Redes de area local"
   },
   {
     "id": "SI07-011",
     "unit": 7,
-    "statement": "Sobre SI07 Redes de area local, indica la afirmacion correcta.",
+    "statement": "¿Que diferencia clave hay entre grupo de trabajo y dominio?",
     "options": [
       "No existe diferencia funcional",
       "El dominio centraliza autenticacion y administracion",
@@ -3523,13 +3523,13 @@ window.SI_QUESTIONS = [
       "El dominio no permite politicas de usuario"
     ],
     "correctIndex": 1,
-    "explanation": "En dominio hay gestion centralizada; en workgroup es descentralizada. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "En dominio hay gestion centralizada; en workgroup es descentralizada.",
     "topicRef": "SI07 Redes de area local"
   },
   {
     "id": "SI07-012",
     "unit": 7,
-    "statement": "Marca la opcion correcta segun SI07 Redes de area local.",
+    "statement": "¿Que diferencia clave hay entre grupo de trabajo y dominio?",
     "options": [
       "El dominio centraliza autenticacion y administracion",
       "El grupo de trabajo requiere controlador de dominio",
@@ -3537,7 +3537,7 @@ window.SI_QUESTIONS = [
       "No existe diferencia funcional"
     ],
     "correctIndex": 0,
-    "explanation": "En dominio hay gestion centralizada; en workgroup es descentralizada. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "En dominio hay gestion centralizada; en workgroup es descentralizada.",
     "topicRef": "SI07 Redes de area local"
   },
   {
@@ -3557,7 +3557,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI07-014",
     "unit": 7,
-    "statement": "En relacion con SI07 Recursos compartidos, selecciona la opcion correcta.",
+    "statement": "Al combinar permisos de comparticion y NTFS, ¿que permiso efectivo prevalece?",
     "options": [
       "Solo se aplica el de NTFS",
       "Solo se aplica el de comparticion",
@@ -3565,13 +3565,13 @@ window.SI_QUESTIONS = [
       "Siempre control total"
     ],
     "correctIndex": 2,
-    "explanation": "El acceso efectivo queda limitado por la restriccion mayor. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El acceso efectivo queda limitado por la restriccion mayor.",
     "topicRef": "SI07 Recursos compartidos"
   },
   {
     "id": "SI07-015",
     "unit": 7,
-    "statement": "Sobre SI07 Recursos compartidos, indica la afirmacion correcta.",
+    "statement": "Al combinar permisos de comparticion y NTFS, ¿que permiso efectivo prevalece?",
     "options": [
       "Siempre control total",
       "Solo se aplica el de comparticion",
@@ -3579,13 +3579,13 @@ window.SI_QUESTIONS = [
       "El mas restrictivo"
     ],
     "correctIndex": 3,
-    "explanation": "El acceso efectivo queda limitado por la restriccion mayor. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El acceso efectivo queda limitado por la restriccion mayor.",
     "topicRef": "SI07 Recursos compartidos"
   },
   {
     "id": "SI07-016",
     "unit": 7,
-    "statement": "Marca la opcion correcta segun SI07 Recursos compartidos.",
+    "statement": "Al combinar permisos de comparticion y NTFS, ¿que permiso efectivo prevalece?",
     "options": [
       "El mas restrictivo",
       "Solo se aplica el de comparticion",
@@ -3593,7 +3593,7 @@ window.SI_QUESTIONS = [
       "Solo se aplica el de NTFS"
     ],
     "correctIndex": 0,
-    "explanation": "El acceso efectivo queda limitado por la restriccion mayor. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El acceso efectivo queda limitado por la restriccion mayor.",
     "topicRef": "SI07 Recursos compartidos"
   },
   {
@@ -3613,7 +3613,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI07-018",
     "unit": 7,
-    "statement": "En relacion con SI07 1.4 Nueva conexion, selecciona la opcion correcta.",
+    "statement": "¿Que herramienta de consola muestra la configuracion IP de interfaces en Windows?",
     "options": [
       "format",
       "ipconfig",
@@ -3621,13 +3621,13 @@ window.SI_QUESTIONS = [
       "xcopy"
     ],
     "correctIndex": 1,
-    "explanation": "ipconfig lista IP, mascara, gateway y otros datos del adaptador. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "ipconfig lista IP, mascara, gateway y otros datos del adaptador.",
     "topicRef": "SI07 1.4 Nueva conexion"
   },
   {
     "id": "SI07-019",
     "unit": 7,
-    "statement": "Sobre SI07 1.4 Nueva conexion, indica la afirmacion correcta.",
+    "statement": "¿Que herramienta de consola muestra la configuracion IP de interfaces en Windows?",
     "options": [
       "xcopy",
       "ipconfig",
@@ -3635,13 +3635,13 @@ window.SI_QUESTIONS = [
       "format"
     ],
     "correctIndex": 1,
-    "explanation": "ipconfig lista IP, mascara, gateway y otros datos del adaptador. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "ipconfig lista IP, mascara, gateway y otros datos del adaptador.",
     "topicRef": "SI07 1.4 Nueva conexion"
   },
   {
     "id": "SI07-020",
     "unit": 7,
-    "statement": "Marca la opcion correcta segun SI07 1.4 Nueva conexion.",
+    "statement": "¿Que herramienta de consola muestra la configuracion IP de interfaces en Windows?",
     "options": [
       "ipconfig",
       "xcopy",
@@ -3649,7 +3649,7 @@ window.SI_QUESTIONS = [
       "chkdsk"
     ],
     "correctIndex": 0,
-    "explanation": "ipconfig lista IP, mascara, gateway y otros datos del adaptador. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "ipconfig lista IP, mascara, gateway y otros datos del adaptador.",
     "topicRef": "SI07 1.4 Nueva conexion"
   },
   {
@@ -3669,7 +3669,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI07-022",
     "unit": 7,
-    "statement": "En relacion con SI07 Diagnostico, selecciona la opcion correcta.",
+    "statement": "¿Que comando comprueba conectividad basica enviando eco ICMP?",
     "options": [
       "tracert /release",
       "gpupdate",
@@ -3677,13 +3677,13 @@ window.SI_QUESTIONS = [
       "net share"
     ],
     "correctIndex": 2,
-    "explanation": "ping valida alcance y latencia basica con solicitudes ICMP. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "ping valida alcance y latencia basica con solicitudes ICMP.",
     "topicRef": "SI07 Diagnostico"
   },
   {
     "id": "SI07-023",
     "unit": 7,
-    "statement": "Sobre SI07 Diagnostico, indica la afirmacion correcta.",
+    "statement": "¿Que comando comprueba conectividad basica enviando eco ICMP?",
     "options": [
       "tracert /release",
       "gpupdate",
@@ -3691,13 +3691,13 @@ window.SI_QUESTIONS = [
       "net share"
     ],
     "correctIndex": 2,
-    "explanation": "ping valida alcance y latencia basica con solicitudes ICMP. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "ping valida alcance y latencia basica con solicitudes ICMP.",
     "topicRef": "SI07 Diagnostico"
   },
   {
     "id": "SI07-024",
     "unit": 7,
-    "statement": "Marca la opcion correcta segun SI07 Diagnostico.",
+    "statement": "¿Que comando comprueba conectividad basica enviando eco ICMP?",
     "options": [
       "tracert /release",
       "gpupdate",
@@ -3705,7 +3705,7 @@ window.SI_QUESTIONS = [
       "net share"
     ],
     "correctIndex": 2,
-    "explanation": "ping valida alcance y latencia basica con solicitudes ICMP. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "ping valida alcance y latencia basica con solicitudes ICMP.",
     "topicRef": "SI07 Diagnostico"
   },
   {
@@ -3725,7 +3725,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI07-026",
     "unit": 7,
-    "statement": "En relacion con SI07 Firewall, selecciona la opcion correcta.",
+    "statement": "¿Que funcion principal tiene el firewall de Windows?",
     "options": [
       "Filtrar trafico entrante y saliente segun reglas",
       "Compilar codigo fuente",
@@ -3733,13 +3733,13 @@ window.SI_QUESTIONS = [
       "Crear particiones en discos"
     ],
     "correctIndex": 0,
-    "explanation": "Firewall controla comunicaciones permitidas o bloqueadas por politica. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Firewall controla comunicaciones permitidas o bloqueadas por politica.",
     "topicRef": "SI07 Firewall"
   },
   {
     "id": "SI07-027",
     "unit": 7,
-    "statement": "Sobre SI07 Firewall, indica la afirmacion correcta.",
+    "statement": "¿Que funcion principal tiene el firewall de Windows?",
     "options": [
       "Filtrar trafico entrante y saliente segun reglas",
       "Crear particiones en discos",
@@ -3747,13 +3747,13 @@ window.SI_QUESTIONS = [
       "Actualizar BIOS automaticamente"
     ],
     "correctIndex": 0,
-    "explanation": "Firewall controla comunicaciones permitidas o bloqueadas por politica. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Firewall controla comunicaciones permitidas o bloqueadas por politica.",
     "topicRef": "SI07 Firewall"
   },
   {
     "id": "SI07-028",
     "unit": 7,
-    "statement": "Marca la opcion correcta segun SI07 Firewall.",
+    "statement": "¿Que funcion principal tiene el firewall de Windows?",
     "options": [
       "Actualizar BIOS automaticamente",
       "Filtrar trafico entrante y saliente segun reglas",
@@ -3761,7 +3761,7 @@ window.SI_QUESTIONS = [
       "Compilar codigo fuente"
     ],
     "correctIndex": 1,
-    "explanation": "Firewall controla comunicaciones permitidas o bloqueadas por politica. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Firewall controla comunicaciones permitidas o bloqueadas por politica.",
     "topicRef": "SI07 Firewall"
   },
   {
@@ -3781,7 +3781,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI07-030",
     "unit": 7,
-    "statement": "En relacion con SI07 Red inalambrica, selecciona la opcion correcta.",
+    "statement": "¿Que cifrado se considera adecuado en redes Wi-Fi domesticas de esa epoca?",
     "options": [
       "WPA2",
       "Sin clave SSID oculto",
@@ -3789,13 +3789,13 @@ window.SI_QUESTIONS = [
       "WEP abierto"
     ],
     "correctIndex": 0,
-    "explanation": "WPA2 mejora notablemente seguridad frente a WEP. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "WPA2 mejora notablemente seguridad frente a WEP.",
     "topicRef": "SI07 Red inalambrica"
   },
   {
     "id": "SI07-031",
     "unit": 7,
-    "statement": "Sobre SI07 Red inalambrica, indica la afirmacion correcta.",
+    "statement": "¿Que cifrado se considera adecuado en redes Wi-Fi domesticas de esa epoca?",
     "options": [
       "Telnet cifrado",
       "Sin clave SSID oculto",
@@ -3803,13 +3803,13 @@ window.SI_QUESTIONS = [
       "WEP abierto"
     ],
     "correctIndex": 2,
-    "explanation": "WPA2 mejora notablemente seguridad frente a WEP. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "WPA2 mejora notablemente seguridad frente a WEP.",
     "topicRef": "SI07 Red inalambrica"
   },
   {
     "id": "SI07-032",
     "unit": 7,
-    "statement": "Marca la opcion correcta segun SI07 Red inalambrica.",
+    "statement": "¿Que cifrado se considera adecuado en redes Wi-Fi domesticas de esa epoca?",
     "options": [
       "WEP abierto",
       "Sin clave SSID oculto",
@@ -3817,7 +3817,7 @@ window.SI_QUESTIONS = [
       "WPA2"
     ],
     "correctIndex": 3,
-    "explanation": "WPA2 mejora notablemente seguridad frente a WEP. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "WPA2 mejora notablemente seguridad frente a WEP.",
     "topicRef": "SI07 Red inalambrica"
   },
   {
@@ -3837,7 +3837,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI07-034",
     "unit": 7,
-    "statement": "En relacion con SI07 Acceso remoto, selecciona la opcion correcta.",
+    "statement": "¿Que requisito es habitual para usar Escritorio remoto en Windows cliente?",
     "options": [
       "Eliminar el servicio de terminal",
       "Tener habilitado el acceso remoto y permisos de usuario",
@@ -3845,13 +3845,13 @@ window.SI_QUESTIONS = [
       "Quitar contraseña a todas las cuentas"
     ],
     "correctIndex": 1,
-    "explanation": "RDP exige habilitacion del servicio y autorizacion de cuentas. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "RDP exige habilitacion del servicio y autorizacion de cuentas.",
     "topicRef": "SI07 Acceso remoto"
   },
   {
     "id": "SI07-035",
     "unit": 7,
-    "statement": "Sobre SI07 Acceso remoto, indica la afirmacion correcta.",
+    "statement": "¿Que requisito es habitual para usar Escritorio remoto en Windows cliente?",
     "options": [
       "Quitar contraseña a todas las cuentas",
       "Eliminar el servicio de terminal",
@@ -3859,13 +3859,13 @@ window.SI_QUESTIONS = [
       "Desactivar totalmente la red"
     ],
     "correctIndex": 2,
-    "explanation": "RDP exige habilitacion del servicio y autorizacion de cuentas. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "RDP exige habilitacion del servicio y autorizacion de cuentas.",
     "topicRef": "SI07 Acceso remoto"
   },
   {
     "id": "SI07-036",
     "unit": 7,
-    "statement": "Marca la opcion correcta segun SI07 Acceso remoto.",
+    "statement": "¿Que requisito es habitual para usar Escritorio remoto en Windows cliente?",
     "options": [
       "Eliminar el servicio de terminal",
       "Desactivar totalmente la red",
@@ -3873,7 +3873,7 @@ window.SI_QUESTIONS = [
       "Tener habilitado el acceso remoto y permisos de usuario"
     ],
     "correctIndex": 3,
-    "explanation": "RDP exige habilitacion del servicio y autorizacion de cuentas. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "RDP exige habilitacion del servicio y autorizacion de cuentas.",
     "topicRef": "SI07 Acceso remoto"
   },
   {
@@ -3893,7 +3893,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI07-038",
     "unit": 7,
-    "statement": "En relacion con SI07 DHCP, selecciona la opcion correcta.",
+    "statement": "¿Que ventaja aporta DHCP en una LAN?",
     "options": [
       "Eliminar necesidad de switch",
       "Aumentar frecuencia de CPU",
@@ -3901,13 +3901,13 @@ window.SI_QUESTIONS = [
       "Sustituir servidor de archivos"
     ],
     "correctIndex": 2,
-    "explanation": "DHCP evita configurar manualmente IP en cada equipo. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "DHCP evita configurar manualmente IP en cada equipo.",
     "topicRef": "SI07 DHCP"
   },
   {
     "id": "SI07-039",
     "unit": 7,
-    "statement": "Sobre SI07 DHCP, indica la afirmacion correcta.",
+    "statement": "¿Que ventaja aporta DHCP en una LAN?",
     "options": [
       "Eliminar necesidad de switch",
       "Aumentar frecuencia de CPU",
@@ -3915,13 +3915,13 @@ window.SI_QUESTIONS = [
       "Asignacion automatica de parametros IP a clientes"
     ],
     "correctIndex": 3,
-    "explanation": "DHCP evita configurar manualmente IP en cada equipo. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "DHCP evita configurar manualmente IP en cada equipo.",
     "topicRef": "SI07 DHCP"
   },
   {
     "id": "SI07-040",
     "unit": 7,
-    "statement": "Marca la opcion correcta segun SI07 DHCP.",
+    "statement": "¿Que ventaja aporta DHCP en una LAN?",
     "options": [
       "Sustituir servidor de archivos",
       "Asignacion automatica de parametros IP a clientes",
@@ -3929,7 +3929,7 @@ window.SI_QUESTIONS = [
       "Aumentar frecuencia de CPU"
     ],
     "correctIndex": 1,
-    "explanation": "DHCP evita configurar manualmente IP en cada equipo. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "DHCP evita configurar manualmente IP en cada equipo.",
     "topicRef": "SI07 DHCP"
   },
   {
@@ -3949,7 +3949,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI08-002",
     "unit": 8,
-    "statement": "En relacion con SI08 1 Introduccion, selecciona la opcion correcta.",
+    "statement": "¿Que es una distribucion Linux?",
     "options": [
       "Unicamente una interfaz grafica",
       "Una extension exclusiva de navegador",
@@ -3957,13 +3957,13 @@ window.SI_QUESTIONS = [
       "Conjunto de kernel, utilidades y gestor de paquetes mantenido por una comunidad o empresa"
     ],
     "correctIndex": 3,
-    "explanation": "Una distro integra componentes para ofrecer un sistema instalable completo. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Una distro integra componentes para ofrecer un sistema instalable completo.",
     "topicRef": "SI08 1 Introduccion"
   },
   {
     "id": "SI08-003",
     "unit": 8,
-    "statement": "Sobre SI08 1 Introduccion, indica la afirmacion correcta.",
+    "statement": "¿Que es una distribucion Linux?",
     "options": [
       "Conjunto de kernel, utilidades y gestor de paquetes mantenido por una comunidad o empresa",
       "Una extension exclusiva de navegador",
@@ -3971,13 +3971,13 @@ window.SI_QUESTIONS = [
       "Unicamente una interfaz grafica"
     ],
     "correctIndex": 0,
-    "explanation": "Una distro integra componentes para ofrecer un sistema instalable completo. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Una distro integra componentes para ofrecer un sistema instalable completo.",
     "topicRef": "SI08 1 Introduccion"
   },
   {
     "id": "SI08-004",
     "unit": 8,
-    "statement": "Marca la opcion correcta segun SI08 1 Introduccion.",
+    "statement": "¿Que es una distribucion Linux?",
     "options": [
       "Una extension exclusiva de navegador",
       "Conjunto de kernel, utilidades y gestor de paquetes mantenido por una comunidad o empresa",
@@ -3985,7 +3985,7 @@ window.SI_QUESTIONS = [
       "Unicamente una interfaz grafica"
     ],
     "correctIndex": 1,
-    "explanation": "Una distro integra componentes para ofrecer un sistema instalable completo. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Una distro integra componentes para ofrecer un sistema instalable completo.",
     "topicRef": "SI08 1 Introduccion"
   },
   {
@@ -4005,7 +4005,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI08-006",
     "unit": 8,
-    "statement": "En relacion con SI08 1.1 Distribuciones, selecciona la opcion correcta.",
+    "statement": "¿Cual de los siguientes es un ejemplo de distribucion Linux?",
     "options": [
       "Windows Server",
       "MS-DOS",
@@ -4013,13 +4013,13 @@ window.SI_QUESTIONS = [
       "Ubuntu"
     ],
     "correctIndex": 3,
-    "explanation": "Ubuntu es una distribucion Linux basada en Debian. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Ubuntu es una distribucion Linux basada en Debian.",
     "topicRef": "SI08 1.1 Distribuciones"
   },
   {
     "id": "SI08-007",
     "unit": 8,
-    "statement": "Sobre SI08 1.1 Distribuciones, indica la afirmacion correcta.",
+    "statement": "¿Cual de los siguientes es un ejemplo de distribucion Linux?",
     "options": [
       "macOS",
       "MS-DOS",
@@ -4027,13 +4027,13 @@ window.SI_QUESTIONS = [
       "Windows Server"
     ],
     "correctIndex": 2,
-    "explanation": "Ubuntu es una distribucion Linux basada en Debian. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Ubuntu es una distribucion Linux basada en Debian.",
     "topicRef": "SI08 1.1 Distribuciones"
   },
   {
     "id": "SI08-008",
     "unit": 8,
-    "statement": "Marca la opcion correcta segun SI08 1.1 Distribuciones.",
+    "statement": "¿Cual de los siguientes es un ejemplo de distribucion Linux?",
     "options": [
       "macOS",
       "MS-DOS",
@@ -4041,7 +4041,7 @@ window.SI_QUESTIONS = [
       "Windows Server"
     ],
     "correctIndex": 2,
-    "explanation": "Ubuntu es una distribucion Linux basada en Debian. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Ubuntu es una distribucion Linux basada en Debian.",
     "topicRef": "SI08 1.1 Distribuciones"
   },
   {
@@ -4061,7 +4061,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI08-010",
     "unit": 8,
-    "statement": "En relacion con SI08 1.2 Licencias, selecciona la opcion correcta.",
+    "statement": "¿Que licencia promueve usar, estudiar, modificar y redistribuir software?",
     "options": [
       "Contrato NDA interno",
       "GNU GPL",
@@ -4069,13 +4069,13 @@ window.SI_QUESTIONS = [
       "Licencia OEM vinculada a BIOS"
     ],
     "correctIndex": 1,
-    "explanation": "La GPL protege libertades del software libre bajo copyleft. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "La GPL protege libertades del software libre bajo copyleft.",
     "topicRef": "SI08 1.2 Licencias"
   },
   {
     "id": "SI08-011",
     "unit": 8,
-    "statement": "Sobre SI08 1.2 Licencias, indica la afirmacion correcta.",
+    "statement": "¿Que licencia promueve usar, estudiar, modificar y redistribuir software?",
     "options": [
       "EULA cerrada propietaria",
       "GNU GPL",
@@ -4083,13 +4083,13 @@ window.SI_QUESTIONS = [
       "Contrato NDA interno"
     ],
     "correctIndex": 1,
-    "explanation": "La GPL protege libertades del software libre bajo copyleft. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "La GPL protege libertades del software libre bajo copyleft.",
     "topicRef": "SI08 1.2 Licencias"
   },
   {
     "id": "SI08-012",
     "unit": 8,
-    "statement": "Marca la opcion correcta segun SI08 1.2 Licencias.",
+    "statement": "¿Que licencia promueve usar, estudiar, modificar y redistribuir software?",
     "options": [
       "Licencia OEM vinculada a BIOS",
       "Contrato NDA interno",
@@ -4097,7 +4097,7 @@ window.SI_QUESTIONS = [
       "GNU GPL"
     ],
     "correctIndex": 3,
-    "explanation": "La GPL protege libertades del software libre bajo copyleft. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "La GPL protege libertades del software libre bajo copyleft.",
     "topicRef": "SI08 1.2 Licencias"
   },
   {
@@ -4117,7 +4117,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI08-014",
     "unit": 8,
-    "statement": "En relacion con SI08 2 Instalacion, selecciona la opcion correcta.",
+    "statement": "En Linux, ¿que punto de montaje es la raiz del sistema?",
     "options": [
       "D:\\",
       "/boot.ini",
@@ -4125,13 +4125,13 @@ window.SI_QUESTIONS = [
       "C:\\"
     ],
     "correctIndex": 2,
-    "explanation": "La jerarquia de directorios Linux parte de la raiz '/'. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "La jerarquia de directorios Linux parte de la raiz '/'.",
     "topicRef": "SI08 2 Instalacion"
   },
   {
     "id": "SI08-015",
     "unit": 8,
-    "statement": "Sobre SI08 2 Instalacion, indica la afirmacion correcta.",
+    "statement": "En Linux, ¿que punto de montaje es la raiz del sistema?",
     "options": [
       "D:\\",
       "C:\\",
@@ -4139,13 +4139,13 @@ window.SI_QUESTIONS = [
       "/boot.ini"
     ],
     "correctIndex": 2,
-    "explanation": "La jerarquia de directorios Linux parte de la raiz '/'. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "La jerarquia de directorios Linux parte de la raiz '/'.",
     "topicRef": "SI08 2 Instalacion"
   },
   {
     "id": "SI08-016",
     "unit": 8,
-    "statement": "Marca la opcion correcta segun SI08 2 Instalacion.",
+    "statement": "En Linux, ¿que punto de montaje es la raiz del sistema?",
     "options": [
       "C:\\",
       "/",
@@ -4153,7 +4153,7 @@ window.SI_QUESTIONS = [
       "D:\\"
     ],
     "correctIndex": 1,
-    "explanation": "La jerarquia de directorios Linux parte de la raiz '/'. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "La jerarquia de directorios Linux parte de la raiz '/'.",
     "topicRef": "SI08 2 Instalacion"
   },
   {
@@ -4173,7 +4173,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI08-018",
     "unit": 8,
-    "statement": "En relacion con SI08 Particionado, selecciona la opcion correcta.",
+    "statement": "¿Que uso comun tiene la particion swap?",
     "options": [
       "Area de intercambio para apoyar la gestion de memoria",
       "Sustituir la particion /home obligatoriamente",
@@ -4181,13 +4181,13 @@ window.SI_QUESTIONS = [
       "Guardar exclusivamente logs de red"
     ],
     "correctIndex": 0,
-    "explanation": "Swap se usa como memoria virtual cuando RAM es insuficiente o para hibernacion. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Swap se usa como memoria virtual cuando RAM es insuficiente o para hibernacion.",
     "topicRef": "SI08 Particionado"
   },
   {
     "id": "SI08-019",
     "unit": 8,
-    "statement": "Sobre SI08 Particionado, indica la afirmacion correcta.",
+    "statement": "¿Que uso comun tiene la particion swap?",
     "options": [
       "Area de intercambio para apoyar la gestion de memoria",
       "Almacenar BIOS del equipo",
@@ -4195,13 +4195,13 @@ window.SI_QUESTIONS = [
       "Guardar exclusivamente logs de red"
     ],
     "correctIndex": 0,
-    "explanation": "Swap se usa como memoria virtual cuando RAM es insuficiente o para hibernacion. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Swap se usa como memoria virtual cuando RAM es insuficiente o para hibernacion.",
     "topicRef": "SI08 Particionado"
   },
   {
     "id": "SI08-020",
     "unit": 8,
-    "statement": "Marca la opcion correcta segun SI08 Particionado.",
+    "statement": "¿Que uso comun tiene la particion swap?",
     "options": [
       "Sustituir la particion /home obligatoriamente",
       "Area de intercambio para apoyar la gestion de memoria",
@@ -4209,7 +4209,7 @@ window.SI_QUESTIONS = [
       "Guardar exclusivamente logs de red"
     ],
     "correctIndex": 1,
-    "explanation": "Swap se usa como memoria virtual cuando RAM es insuficiente o para hibernacion. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Swap se usa como memoria virtual cuando RAM es insuficiente o para hibernacion.",
     "topicRef": "SI08 Particionado"
   },
   {
@@ -4229,7 +4229,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI08-022",
     "unit": 8,
-    "statement": "En relacion con SI08 Gestores de paquetes, selecciona la opcion correcta.",
+    "statement": "¿Que herramienta gestiona paquetes en Debian/Ubuntu desde consola?",
     "options": [
       "yum (RHEL clasico)",
       "choco",
@@ -4237,13 +4237,13 @@ window.SI_QUESTIONS = [
       "pkgadd (Solaris)"
     ],
     "correctIndex": 2,
-    "explanation": "apt instala, actualiza y elimina paquetes en sistemas Debian-like. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "apt instala, actualiza y elimina paquetes en sistemas Debian-like.",
     "topicRef": "SI08 Gestores de paquetes"
   },
   {
     "id": "SI08-023",
     "unit": 8,
-    "statement": "Sobre SI08 Gestores de paquetes, indica la afirmacion correcta.",
+    "statement": "¿Que herramienta gestiona paquetes en Debian/Ubuntu desde consola?",
     "options": [
       "yum (RHEL clasico)",
       "apt",
@@ -4251,13 +4251,13 @@ window.SI_QUESTIONS = [
       "choco"
     ],
     "correctIndex": 1,
-    "explanation": "apt instala, actualiza y elimina paquetes en sistemas Debian-like. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "apt instala, actualiza y elimina paquetes en sistemas Debian-like.",
     "topicRef": "SI08 Gestores de paquetes"
   },
   {
     "id": "SI08-024",
     "unit": 8,
-    "statement": "Marca la opcion correcta segun SI08 Gestores de paquetes.",
+    "statement": "¿Que herramienta gestiona paquetes en Debian/Ubuntu desde consola?",
     "options": [
       "yum (RHEL clasico)",
       "pkgadd (Solaris)",
@@ -4265,7 +4265,7 @@ window.SI_QUESTIONS = [
       "apt"
     ],
     "correctIndex": 3,
-    "explanation": "apt instala, actualiza y elimina paquetes en sistemas Debian-like. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "apt instala, actualiza y elimina paquetes en sistemas Debian-like.",
     "topicRef": "SI08 Gestores de paquetes"
   },
   {
@@ -4285,7 +4285,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI08-026",
     "unit": 8,
-    "statement": "En relacion con SI08 Privilegios, selecciona la opcion correcta.",
+    "statement": "¿Para que se utiliza el comando sudo?",
     "options": [
       "Activar Bluetooth en BIOS",
       "Formatear todas las particiones",
@@ -4293,13 +4293,13 @@ window.SI_QUESTIONS = [
       "Cambiar automaticamente el kernel"
     ],
     "correctIndex": 2,
-    "explanation": "sudo delega permisos administrativos segun politica configurada. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "sudo delega permisos administrativos segun politica configurada.",
     "topicRef": "SI08 Privilegios"
   },
   {
     "id": "SI08-027",
     "unit": 8,
-    "statement": "Sobre SI08 Privilegios, indica la afirmacion correcta.",
+    "statement": "¿Para que se utiliza el comando sudo?",
     "options": [
       "Formatear todas las particiones",
       "Activar Bluetooth en BIOS",
@@ -4307,13 +4307,13 @@ window.SI_QUESTIONS = [
       "Ejecutar una accion con privilegios elevados de forma controlada"
     ],
     "correctIndex": 3,
-    "explanation": "sudo delega permisos administrativos segun politica configurada. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "sudo delega permisos administrativos segun politica configurada.",
     "topicRef": "SI08 Privilegios"
   },
   {
     "id": "SI08-028",
     "unit": 8,
-    "statement": "Marca la opcion correcta segun SI08 Privilegios.",
+    "statement": "¿Para que se utiliza el comando sudo?",
     "options": [
       "Activar Bluetooth en BIOS",
       "Ejecutar una accion con privilegios elevados de forma controlada",
@@ -4321,7 +4321,7 @@ window.SI_QUESTIONS = [
       "Cambiar automaticamente el kernel"
     ],
     "correctIndex": 1,
-    "explanation": "sudo delega permisos administrativos segun politica configurada. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "sudo delega permisos administrativos segun politica configurada.",
     "topicRef": "SI08 Privilegios"
   },
   {
@@ -4341,7 +4341,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI08-030",
     "unit": 8,
-    "statement": "En relacion con SI08 Sistema de ficheros, selecciona la opcion correcta.",
+    "statement": "¿Que sistema de archivos es muy comun en Linux generalista?",
     "options": [
       "ext4",
       "NTFS exclusivo",
@@ -4349,13 +4349,13 @@ window.SI_QUESTIONS = [
       "FAT12"
     ],
     "correctIndex": 0,
-    "explanation": "ext4 es estable y extendido en muchas distribuciones Linux. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "ext4 es estable y extendido en muchas distribuciones Linux.",
     "topicRef": "SI08 Sistema de ficheros"
   },
   {
     "id": "SI08-031",
     "unit": 8,
-    "statement": "Sobre SI08 Sistema de ficheros, indica la afirmacion correcta.",
+    "statement": "¿Que sistema de archivos es muy comun en Linux generalista?",
     "options": [
       "FAT12",
       "APFS",
@@ -4363,13 +4363,13 @@ window.SI_QUESTIONS = [
       "ext4"
     ],
     "correctIndex": 3,
-    "explanation": "ext4 es estable y extendido en muchas distribuciones Linux. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "ext4 es estable y extendido en muchas distribuciones Linux.",
     "topicRef": "SI08 Sistema de ficheros"
   },
   {
     "id": "SI08-032",
     "unit": 8,
-    "statement": "Marca la opcion correcta segun SI08 Sistema de ficheros.",
+    "statement": "¿Que sistema de archivos es muy comun en Linux generalista?",
     "options": [
       "FAT12",
       "ext4",
@@ -4377,7 +4377,7 @@ window.SI_QUESTIONS = [
       "NTFS exclusivo"
     ],
     "correctIndex": 1,
-    "explanation": "ext4 es estable y extendido en muchas distribuciones Linux. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "ext4 es estable y extendido en muchas distribuciones Linux.",
     "topicRef": "SI08 Sistema de ficheros"
   },
   {
@@ -4397,7 +4397,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI08-034",
     "unit": 8,
-    "statement": "En relacion con SI08 Interprete de comandos, selecciona la opcion correcta.",
+    "statement": "¿Que es Bash en GNU/Linux?",
     "options": [
       "Un interprete de comandos (shell)",
       "Un compilador Java",
@@ -4405,13 +4405,13 @@ window.SI_QUESTIONS = [
       "Un gestor de particiones GUI"
     ],
     "correctIndex": 0,
-    "explanation": "Bash procesa comandos y scripts en terminal. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Bash procesa comandos y scripts en terminal.",
     "topicRef": "SI08 Interprete de comandos"
   },
   {
     "id": "SI08-035",
     "unit": 8,
-    "statement": "Sobre SI08 Interprete de comandos, indica la afirmacion correcta.",
+    "statement": "¿Que es Bash en GNU/Linux?",
     "options": [
       "Un sistema de archivos",
       "Un interprete de comandos (shell)",
@@ -4419,13 +4419,13 @@ window.SI_QUESTIONS = [
       "Un compilador Java"
     ],
     "correctIndex": 1,
-    "explanation": "Bash procesa comandos y scripts en terminal. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Bash procesa comandos y scripts en terminal.",
     "topicRef": "SI08 Interprete de comandos"
   },
   {
     "id": "SI08-036",
     "unit": 8,
-    "statement": "Marca la opcion correcta segun SI08 Interprete de comandos.",
+    "statement": "¿Que es Bash en GNU/Linux?",
     "options": [
       "Un compilador Java",
       "Un interprete de comandos (shell)",
@@ -4433,7 +4433,7 @@ window.SI_QUESTIONS = [
       "Un sistema de archivos"
     ],
     "correctIndex": 1,
-    "explanation": "Bash procesa comandos y scripts en terminal. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Bash procesa comandos y scripts en terminal.",
     "topicRef": "SI08 Interprete de comandos"
   },
   {
@@ -4453,7 +4453,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI08-038",
     "unit": 8,
-    "statement": "En relacion con SI08 Instalacion de Ubuntu, selecciona la opcion correcta.",
+    "statement": "¿Que permite probar el entorno antes de instalar definitivamente Ubuntu?",
     "options": [
       "Convertir ext4 en NTFS automaticamente",
       "Usar solo arranque por red PXE",
@@ -4461,13 +4461,13 @@ window.SI_QUESTIONS = [
       "Desactivar la RAM desde BIOS"
     ],
     "correctIndex": 2,
-    "explanation": "El modo Live ejecuta el sistema desde medio de instalacion sin alterar disco. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "El modo Live ejecuta el sistema desde medio de instalacion sin alterar disco.",
     "topicRef": "SI08 Instalacion de Ubuntu"
   },
   {
     "id": "SI08-039",
     "unit": 8,
-    "statement": "Sobre SI08 Instalacion de Ubuntu, indica la afirmacion correcta.",
+    "statement": "¿Que permite probar el entorno antes de instalar definitivamente Ubuntu?",
     "options": [
       "Iniciar en modo Live",
       "Usar solo arranque por red PXE",
@@ -4475,13 +4475,13 @@ window.SI_QUESTIONS = [
       "Convertir ext4 en NTFS automaticamente"
     ],
     "correctIndex": 0,
-    "explanation": "El modo Live ejecuta el sistema desde medio de instalacion sin alterar disco. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "El modo Live ejecuta el sistema desde medio de instalacion sin alterar disco.",
     "topicRef": "SI08 Instalacion de Ubuntu"
   },
   {
     "id": "SI08-040",
     "unit": 8,
-    "statement": "Marca la opcion correcta segun SI08 Instalacion de Ubuntu.",
+    "statement": "¿Que permite probar el entorno antes de instalar definitivamente Ubuntu?",
     "options": [
       "Desactivar la RAM desde BIOS",
       "Iniciar en modo Live",
@@ -4489,7 +4489,7 @@ window.SI_QUESTIONS = [
       "Usar solo arranque por red PXE"
     ],
     "correctIndex": 1,
-    "explanation": "El modo Live ejecuta el sistema desde medio de instalacion sin alterar disco. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "El modo Live ejecuta el sistema desde medio de instalacion sin alterar disco.",
     "topicRef": "SI08 Instalacion de Ubuntu"
   },
   {
@@ -4509,7 +4509,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI09-002",
     "unit": 9,
-    "statement": "En relacion con SI09 1 Administracion de usuarios, selecciona la opcion correcta.",
+    "statement": "¿Que fichero almacena informacion basica de cuentas de usuario en Linux?",
     "options": [
       "/boot/grub/grub.cfg",
       "/etc/passwd",
@@ -4517,13 +4517,13 @@ window.SI_QUESTIONS = [
       "/var/log/auth.log"
     ],
     "correctIndex": 1,
-    "explanation": "passwd guarda nombre, UID, shell y otros metadatos de la cuenta. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "passwd guarda nombre, UID, shell y otros metadatos de la cuenta.",
     "topicRef": "SI09 1 Administracion de usuarios"
   },
   {
     "id": "SI09-003",
     "unit": 9,
-    "statement": "Sobre SI09 1 Administracion de usuarios, indica la afirmacion correcta.",
+    "statement": "¿Que fichero almacena informacion basica de cuentas de usuario en Linux?",
     "options": [
       "/var/log/auth.log",
       "/etc/fstab",
@@ -4531,13 +4531,13 @@ window.SI_QUESTIONS = [
       "/etc/passwd"
     ],
     "correctIndex": 3,
-    "explanation": "passwd guarda nombre, UID, shell y otros metadatos de la cuenta. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "passwd guarda nombre, UID, shell y otros metadatos de la cuenta.",
     "topicRef": "SI09 1 Administracion de usuarios"
   },
   {
     "id": "SI09-004",
     "unit": 9,
-    "statement": "Marca la opcion correcta segun SI09 1 Administracion de usuarios.",
+    "statement": "¿Que fichero almacena informacion basica de cuentas de usuario en Linux?",
     "options": [
       "/etc/fstab",
       "/var/log/auth.log",
@@ -4545,7 +4545,7 @@ window.SI_QUESTIONS = [
       "/etc/passwd"
     ],
     "correctIndex": 3,
-    "explanation": "passwd guarda nombre, UID, shell y otros metadatos de la cuenta. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "passwd guarda nombre, UID, shell y otros metadatos de la cuenta.",
     "topicRef": "SI09 1 Administracion de usuarios"
   },
   {
@@ -4565,7 +4565,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI09-006",
     "unit": 9,
-    "statement": "En relacion con SI09 1 Administracion de usuarios, selecciona la opcion correcta.",
+    "statement": "¿Donde se almacenan hashes de contraseñas en sistemas Linux modernos?",
     "options": [
       "/root/.bashrc",
       "/tmp/passwords.txt",
@@ -4573,13 +4573,13 @@ window.SI_QUESTIONS = [
       "/etc/hosts"
     ],
     "correctIndex": 2,
-    "explanation": "shadow restringe acceso y guarda hashes de credenciales. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "shadow restringe acceso y guarda hashes de credenciales.",
     "topicRef": "SI09 1 Administracion de usuarios"
   },
   {
     "id": "SI09-007",
     "unit": 9,
-    "statement": "Sobre SI09 1 Administracion de usuarios, indica la afirmacion correcta.",
+    "statement": "¿Donde se almacenan hashes de contraseñas en sistemas Linux modernos?",
     "options": [
       "/tmp/passwords.txt",
       "/root/.bashrc",
@@ -4587,13 +4587,13 @@ window.SI_QUESTIONS = [
       "/etc/hosts"
     ],
     "correctIndex": 2,
-    "explanation": "shadow restringe acceso y guarda hashes de credenciales. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "shadow restringe acceso y guarda hashes de credenciales.",
     "topicRef": "SI09 1 Administracion de usuarios"
   },
   {
     "id": "SI09-008",
     "unit": 9,
-    "statement": "Marca la opcion correcta segun SI09 1 Administracion de usuarios.",
+    "statement": "¿Donde se almacenan hashes de contraseñas en sistemas Linux modernos?",
     "options": [
       "/tmp/passwords.txt",
       "/etc/shadow",
@@ -4601,7 +4601,7 @@ window.SI_QUESTIONS = [
       "/etc/hosts"
     ],
     "correctIndex": 1,
-    "explanation": "shadow restringe acceso y guarda hashes de credenciales. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "shadow restringe acceso y guarda hashes de credenciales.",
     "topicRef": "SI09 1 Administracion de usuarios"
   },
   {
@@ -4621,7 +4621,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI09-010",
     "unit": 9,
-    "statement": "En relacion con SI09 Comandos de usuarios, selecciona la opcion correcta.",
+    "statement": "¿Que comando crea un usuario nuevo desde terminal?",
     "options": [
       "mkfs",
       "route",
@@ -4629,13 +4629,13 @@ window.SI_QUESTIONS = [
       "useradd"
     ],
     "correctIndex": 3,
-    "explanation": "useradd alta cuentas; luego se define contraseña con passwd. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "useradd alta cuentas; luego se define contraseña con passwd.",
     "topicRef": "SI09 Comandos de usuarios"
   },
   {
     "id": "SI09-011",
     "unit": 9,
-    "statement": "Sobre SI09 Comandos de usuarios, indica la afirmacion correcta.",
+    "statement": "¿Que comando crea un usuario nuevo desde terminal?",
     "options": [
       "route",
       "mkfs",
@@ -4643,13 +4643,13 @@ window.SI_QUESTIONS = [
       "useradd"
     ],
     "correctIndex": 3,
-    "explanation": "useradd alta cuentas; luego se define contraseña con passwd. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "useradd alta cuentas; luego se define contraseña con passwd.",
     "topicRef": "SI09 Comandos de usuarios"
   },
   {
     "id": "SI09-012",
     "unit": 9,
-    "statement": "Marca la opcion correcta segun SI09 Comandos de usuarios.",
+    "statement": "¿Que comando crea un usuario nuevo desde terminal?",
     "options": [
       "mkfs",
       "useradd",
@@ -4657,7 +4657,7 @@ window.SI_QUESTIONS = [
       "passwd -l"
     ],
     "correctIndex": 1,
-    "explanation": "useradd alta cuentas; luego se define contraseña con passwd. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "useradd alta cuentas; luego se define contraseña con passwd.",
     "topicRef": "SI09 Comandos de usuarios"
   },
   {
@@ -4677,7 +4677,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI09-014",
     "unit": 9,
-    "statement": "En relacion con SI09 Permisos, selecciona la opcion correcta.",
+    "statement": "¿Que significa chmod 755 sobre un directorio?",
     "options": [
       "Propietario rwx; grupo r-x; otros r-x",
       "Permisos especiales SUID en todos",
@@ -4685,13 +4685,13 @@ window.SI_QUESTIONS = [
       "Todos con solo escritura"
     ],
     "correctIndex": 0,
-    "explanation": "755 otorga control completo al propietario y lectura/ejecucion al resto. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "755 otorga control completo al propietario y lectura/ejecucion al resto.",
     "topicRef": "SI09 Permisos"
   },
   {
     "id": "SI09-015",
     "unit": 9,
-    "statement": "Sobre SI09 Permisos, indica la afirmacion correcta.",
+    "statement": "¿Que significa chmod 755 sobre un directorio?",
     "options": [
       "Permisos especiales SUID en todos",
       "Propietario r--; grupo rwx; otros ---",
@@ -4699,13 +4699,13 @@ window.SI_QUESTIONS = [
       "Todos con solo escritura"
     ],
     "correctIndex": 2,
-    "explanation": "755 otorga control completo al propietario y lectura/ejecucion al resto. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "755 otorga control completo al propietario y lectura/ejecucion al resto.",
     "topicRef": "SI09 Permisos"
   },
   {
     "id": "SI09-016",
     "unit": 9,
-    "statement": "Marca la opcion correcta segun SI09 Permisos.",
+    "statement": "¿Que significa chmod 755 sobre un directorio?",
     "options": [
       "Propietario rwx; grupo r-x; otros r-x",
       "Permisos especiales SUID en todos",
@@ -4713,7 +4713,7 @@ window.SI_QUESTIONS = [
       "Propietario r--; grupo rwx; otros ---"
     ],
     "correctIndex": 0,
-    "explanation": "755 otorga control completo al propietario y lectura/ejecucion al resto. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "755 otorga control completo al propietario y lectura/ejecucion al resto.",
     "topicRef": "SI09 Permisos"
   },
   {
@@ -4733,7 +4733,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI09-018",
     "unit": 9,
-    "statement": "En relacion con SI09 Permisos, selecciona la opcion correcta.",
+    "statement": "¿Que comando cambia propietario y grupo de un archivo?",
     "options": [
       "chmod",
       "cat",
@@ -4741,13 +4741,13 @@ window.SI_QUESTIONS = [
       "chown"
     ],
     "correctIndex": 3,
-    "explanation": "chown ajusta titularidad; chmod regula permisos. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "chown ajusta titularidad; chmod regula permisos.",
     "topicRef": "SI09 Permisos"
   },
   {
     "id": "SI09-019",
     "unit": 9,
-    "statement": "Sobre SI09 Permisos, indica la afirmacion correcta.",
+    "statement": "¿Que comando cambia propietario y grupo de un archivo?",
     "options": [
       "chmod",
       "grep",
@@ -4755,13 +4755,13 @@ window.SI_QUESTIONS = [
       "chown"
     ],
     "correctIndex": 3,
-    "explanation": "chown ajusta titularidad; chmod regula permisos. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "chown ajusta titularidad; chmod regula permisos.",
     "topicRef": "SI09 Permisos"
   },
   {
     "id": "SI09-020",
     "unit": 9,
-    "statement": "Marca la opcion correcta segun SI09 Permisos.",
+    "statement": "¿Que comando cambia propietario y grupo de un archivo?",
     "options": [
       "cat",
       "grep",
@@ -4769,7 +4769,7 @@ window.SI_QUESTIONS = [
       "chmod"
     ],
     "correctIndex": 2,
-    "explanation": "chown ajusta titularidad; chmod regula permisos. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "chown ajusta titularidad; chmod regula permisos.",
     "topicRef": "SI09 Permisos"
   },
   {
@@ -4789,7 +4789,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI09-022",
     "unit": 9,
-    "statement": "En relacion con SI09 Enlaces, selecciona la opcion correcta.",
+    "statement": "¿Que diferencia principal tiene un enlace simbolico frente a uno duro?",
     "options": [
       "El simbolico apunta por ruta y puede romperse si se mueve el destino",
       "El simbolico duplica el contenido fisico",
@@ -4797,13 +4797,13 @@ window.SI_QUESTIONS = [
       "El duro funciona entre sistemas de archivos remotos siempre"
     ],
     "correctIndex": 0,
-    "explanation": "Symlink referencia una ruta; hard link comparte inodo en mismo FS. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Symlink referencia una ruta; hard link comparte inodo en mismo FS.",
     "topicRef": "SI09 Enlaces"
   },
   {
     "id": "SI09-023",
     "unit": 9,
-    "statement": "Sobre SI09 Enlaces, indica la afirmacion correcta.",
+    "statement": "¿Que diferencia principal tiene un enlace simbolico frente a uno duro?",
     "options": [
       "No existe diferencia",
       "El duro funciona entre sistemas de archivos remotos siempre",
@@ -4811,13 +4811,13 @@ window.SI_QUESTIONS = [
       "El simbolico apunta por ruta y puede romperse si se mueve el destino"
     ],
     "correctIndex": 3,
-    "explanation": "Symlink referencia una ruta; hard link comparte inodo en mismo FS. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Symlink referencia una ruta; hard link comparte inodo en mismo FS.",
     "topicRef": "SI09 Enlaces"
   },
   {
     "id": "SI09-024",
     "unit": 9,
-    "statement": "Marca la opcion correcta segun SI09 Enlaces.",
+    "statement": "¿Que diferencia principal tiene un enlace simbolico frente a uno duro?",
     "options": [
       "El simbolico apunta por ruta y puede romperse si se mueve el destino",
       "El simbolico duplica el contenido fisico",
@@ -4825,7 +4825,7 @@ window.SI_QUESTIONS = [
       "No existe diferencia"
     ],
     "correctIndex": 0,
-    "explanation": "Symlink referencia una ruta; hard link comparte inodo en mismo FS. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Symlink referencia una ruta; hard link comparte inodo en mismo FS.",
     "topicRef": "SI09 Enlaces"
   },
   {
@@ -4845,7 +4845,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI09-026",
     "unit": 9,
-    "statement": "En relacion con SI09 Sistemas de ficheros, selecciona la opcion correcta.",
+    "statement": "¿Para que sirve /etc/fstab?",
     "options": [
       "Compilar modulos del kernel",
       "Guardar claves SSH privadas",
@@ -4853,13 +4853,13 @@ window.SI_QUESTIONS = [
       "Registrar procesos activos"
     ],
     "correctIndex": 2,
-    "explanation": "fstab indica dispositivos y opciones de montaje al arranque. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "fstab indica dispositivos y opciones de montaje al arranque.",
     "topicRef": "SI09 Sistemas de ficheros"
   },
   {
     "id": "SI09-027",
     "unit": 9,
-    "statement": "Sobre SI09 Sistemas de ficheros, indica la afirmacion correcta.",
+    "statement": "¿Para que sirve /etc/fstab?",
     "options": [
       "Guardar claves SSH privadas",
       "Registrar procesos activos",
@@ -4867,13 +4867,13 @@ window.SI_QUESTIONS = [
       "Definir montajes persistentes de sistemas de archivos"
     ],
     "correctIndex": 3,
-    "explanation": "fstab indica dispositivos y opciones de montaje al arranque. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "fstab indica dispositivos y opciones de montaje al arranque.",
     "topicRef": "SI09 Sistemas de ficheros"
   },
   {
     "id": "SI09-028",
     "unit": 9,
-    "statement": "Marca la opcion correcta segun SI09 Sistemas de ficheros.",
+    "statement": "¿Para que sirve /etc/fstab?",
     "options": [
       "Registrar procesos activos",
       "Guardar claves SSH privadas",
@@ -4881,7 +4881,7 @@ window.SI_QUESTIONS = [
       "Definir montajes persistentes de sistemas de archivos"
     ],
     "correctIndex": 3,
-    "explanation": "fstab indica dispositivos y opciones de montaje al arranque. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "fstab indica dispositivos y opciones de montaje al arranque.",
     "topicRef": "SI09 Sistemas de ficheros"
   },
   {
@@ -4901,7 +4901,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI09-030",
     "unit": 9,
-    "statement": "En relacion con SI09 Procesos, selecciona la opcion correcta.",
+    "statement": "¿Que comando muestra procesos en ejecucion en formato dinamico?",
     "options": [
       "top",
       "nano",
@@ -4909,13 +4909,13 @@ window.SI_QUESTIONS = [
       "tar"
     ],
     "correctIndex": 0,
-    "explanation": "top actualiza en tiempo real consumo y estado de procesos. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "top actualiza en tiempo real consumo y estado de procesos.",
     "topicRef": "SI09 Procesos"
   },
   {
     "id": "SI09-031",
     "unit": 9,
-    "statement": "Sobre SI09 Procesos, indica la afirmacion correcta.",
+    "statement": "¿Que comando muestra procesos en ejecucion en formato dinamico?",
     "options": [
       "dd",
       "tar",
@@ -4923,13 +4923,13 @@ window.SI_QUESTIONS = [
       "top"
     ],
     "correctIndex": 3,
-    "explanation": "top actualiza en tiempo real consumo y estado de procesos. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "top actualiza en tiempo real consumo y estado de procesos.",
     "topicRef": "SI09 Procesos"
   },
   {
     "id": "SI09-032",
     "unit": 9,
-    "statement": "Marca la opcion correcta segun SI09 Procesos.",
+    "statement": "¿Que comando muestra procesos en ejecucion en formato dinamico?",
     "options": [
       "tar",
       "dd",
@@ -4937,7 +4937,7 @@ window.SI_QUESTIONS = [
       "top"
     ],
     "correctIndex": 3,
-    "explanation": "top actualiza en tiempo real consumo y estado de procesos. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "top actualiza en tiempo real consumo y estado de procesos.",
     "topicRef": "SI09 Procesos"
   },
   {
@@ -4957,7 +4957,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI09-034",
     "unit": 9,
-    "statement": "En relacion con SI09 Procesos, selecciona la opcion correcta.",
+    "statement": "¿Que señal envia por defecto el comando kill sin parametros extra?",
     "options": [
       "SIGTERM (15)",
       "SIGSTOP (19)",
@@ -4965,13 +4965,13 @@ window.SI_QUESTIONS = [
       "SIGHUP (1)"
     ],
     "correctIndex": 0,
-    "explanation": "kill usa TERM por defecto para finalizar de forma controlada. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "kill usa TERM por defecto para finalizar de forma controlada.",
     "topicRef": "SI09 Procesos"
   },
   {
     "id": "SI09-035",
     "unit": 9,
-    "statement": "Sobre SI09 Procesos, indica la afirmacion correcta.",
+    "statement": "¿Que señal envia por defecto el comando kill sin parametros extra?",
     "options": [
       "SIGKILL (9)",
       "SIGHUP (1)",
@@ -4979,13 +4979,13 @@ window.SI_QUESTIONS = [
       "SIGSTOP (19)"
     ],
     "correctIndex": 2,
-    "explanation": "kill usa TERM por defecto para finalizar de forma controlada. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "kill usa TERM por defecto para finalizar de forma controlada.",
     "topicRef": "SI09 Procesos"
   },
   {
     "id": "SI09-036",
     "unit": 9,
-    "statement": "Marca la opcion correcta segun SI09 Procesos.",
+    "statement": "¿Que señal envia por defecto el comando kill sin parametros extra?",
     "options": [
       "SIGHUP (1)",
       "SIGSTOP (19)",
@@ -4993,7 +4993,7 @@ window.SI_QUESTIONS = [
       "SIGTERM (15)"
     ],
     "correctIndex": 3,
-    "explanation": "kill usa TERM por defecto para finalizar de forma controlada. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "kill usa TERM por defecto para finalizar de forma controlada.",
     "topicRef": "SI09 Procesos"
   },
   {
@@ -5013,7 +5013,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI09-038",
     "unit": 9,
-    "statement": "En relacion con SI09 Programacion de tareas, selecciona la opcion correcta.",
+    "statement": "¿Que utilidad se usa para programar tareas periodicas por usuario en Linux?",
     "options": [
       "ifconfig",
       "passwd",
@@ -5021,13 +5021,13 @@ window.SI_QUESTIONS = [
       "crontab"
     ],
     "correctIndex": 3,
-    "explanation": "crontab define comandos que se ejecutan en franjas temporales repetitivas. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "crontab define comandos que se ejecutan en franjas temporales repetitivas.",
     "topicRef": "SI09 Programacion de tareas"
   },
   {
     "id": "SI09-039",
     "unit": 9,
-    "statement": "Sobre SI09 Programacion de tareas, indica la afirmacion correcta.",
+    "statement": "¿Que utilidad se usa para programar tareas periodicas por usuario en Linux?",
     "options": [
       "ifconfig",
       "passwd",
@@ -5035,13 +5035,13 @@ window.SI_QUESTIONS = [
       "crontab"
     ],
     "correctIndex": 3,
-    "explanation": "crontab define comandos que se ejecutan en franjas temporales repetitivas. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "crontab define comandos que se ejecutan en franjas temporales repetitivas.",
     "topicRef": "SI09 Programacion de tareas"
   },
   {
     "id": "SI09-040",
     "unit": 9,
-    "statement": "Marca la opcion correcta segun SI09 Programacion de tareas.",
+    "statement": "¿Que utilidad se usa para programar tareas periodicas por usuario en Linux?",
     "options": [
       "passwd",
       "crontab",
@@ -5049,7 +5049,7 @@ window.SI_QUESTIONS = [
       "mount"
     ],
     "correctIndex": 1,
-    "explanation": "crontab define comandos que se ejecutan en franjas temporales repetitivas. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "crontab define comandos que se ejecutan en franjas temporales repetitivas.",
     "topicRef": "SI09 Programacion de tareas"
   },
   {
@@ -5069,7 +5069,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI10-002",
     "unit": 10,
-    "statement": "En relacion con SI10 1.1 Configuracion de la red cableada, selecciona la opcion correcta.",
+    "statement": "¿Que comando moderno muestra direcciones y estado de interfaces en Linux?",
     "options": [
       "ip addr",
       "tasklist",
@@ -5077,13 +5077,13 @@ window.SI_QUESTIONS = [
       "regedit"
     ],
     "correctIndex": 0,
-    "explanation": "ip addr forma parte de iproute2 y consulta configuracion de interfaces. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "ip addr forma parte de iproute2 y consulta configuracion de interfaces.",
     "topicRef": "SI10 1.1 Configuracion de la red cableada"
   },
   {
     "id": "SI10-003",
     "unit": 10,
-    "statement": "Sobre SI10 1.1 Configuracion de la red cableada, indica la afirmacion correcta.",
+    "statement": "¿Que comando moderno muestra direcciones y estado de interfaces en Linux?",
     "options": [
       "tasklist",
       "ip addr",
@@ -5091,13 +5091,13 @@ window.SI_QUESTIONS = [
       "diskpart"
     ],
     "correctIndex": 1,
-    "explanation": "ip addr forma parte de iproute2 y consulta configuracion de interfaces. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "ip addr forma parte de iproute2 y consulta configuracion de interfaces.",
     "topicRef": "SI10 1.1 Configuracion de la red cableada"
   },
   {
     "id": "SI10-004",
     "unit": 10,
-    "statement": "Marca la opcion correcta segun SI10 1.1 Configuracion de la red cableada.",
+    "statement": "¿Que comando moderno muestra direcciones y estado de interfaces en Linux?",
     "options": [
       "diskpart",
       "ip addr",
@@ -5105,7 +5105,7 @@ window.SI_QUESTIONS = [
       "tasklist"
     ],
     "correctIndex": 1,
-    "explanation": "ip addr forma parte de iproute2 y consulta configuracion de interfaces. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "ip addr forma parte de iproute2 y consulta configuracion de interfaces.",
     "topicRef": "SI10 1.1 Configuracion de la red cableada"
   },
   {
@@ -5125,7 +5125,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI10-006",
     "unit": 10,
-    "statement": "En relacion con SI10 1.1.3 Ficheros de configuracion, selecciona la opcion correcta.",
+    "statement": "En sistemas Debian clasicos, ¿que fichero se relaciona con configuracion de interfaces persistentes?",
     "options": [
       "/etc/services.d",
       "/etc/passwd",
@@ -5133,13 +5133,13 @@ window.SI_QUESTIONS = [
       "/etc/network/interfaces"
     ],
     "correctIndex": 3,
-    "explanation": "Ese archivo define interfaces, metodos y parametros de red en ifupdown. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Ese archivo define interfaces, metodos y parametros de red en ifupdown.",
     "topicRef": "SI10 1.1.3 Ficheros de configuracion"
   },
   {
     "id": "SI10-007",
     "unit": 10,
-    "statement": "Sobre SI10 1.1.3 Ficheros de configuracion, indica la afirmacion correcta.",
+    "statement": "En sistemas Debian clasicos, ¿que fichero se relaciona con configuracion de interfaces persistentes?",
     "options": [
       "/etc/services.d",
       "/etc/passwd",
@@ -5147,13 +5147,13 @@ window.SI_QUESTIONS = [
       "/etc/network/interfaces"
     ],
     "correctIndex": 3,
-    "explanation": "Ese archivo define interfaces, metodos y parametros de red en ifupdown. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Ese archivo define interfaces, metodos y parametros de red en ifupdown.",
     "topicRef": "SI10 1.1.3 Ficheros de configuracion"
   },
   {
     "id": "SI10-008",
     "unit": 10,
-    "statement": "Marca la opcion correcta segun SI10 1.1.3 Ficheros de configuracion.",
+    "statement": "En sistemas Debian clasicos, ¿que fichero se relaciona con configuracion de interfaces persistentes?",
     "options": [
       "/etc/services.d",
       "/etc/network/interfaces",
@@ -5161,7 +5161,7 @@ window.SI_QUESTIONS = [
       "/etc/passwd"
     ],
     "correctIndex": 1,
-    "explanation": "Ese archivo define interfaces, metodos y parametros de red en ifupdown. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Ese archivo define interfaces, metodos y parametros de red en ifupdown.",
     "topicRef": "SI10 1.1.3 Ficheros de configuracion"
   },
   {
@@ -5181,7 +5181,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI10-010",
     "unit": 10,
-    "statement": "En relacion con SI10 DHCP cliente, selecciona la opcion correcta.",
+    "statement": "¿Que utilidad solicita o renueva configuracion IP a un servidor DHCP?",
     "options": [
       "mkinitcpio",
       "sed",
@@ -5189,13 +5189,13 @@ window.SI_QUESTIONS = [
       "dhclient"
     ],
     "correctIndex": 3,
-    "explanation": "dhclient actua como cliente DHCP para obtener concesiones de red. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "dhclient actua como cliente DHCP para obtener concesiones de red.",
     "topicRef": "SI10 DHCP cliente"
   },
   {
     "id": "SI10-011",
     "unit": 10,
-    "statement": "Sobre SI10 DHCP cliente, indica la afirmacion correcta.",
+    "statement": "¿Que utilidad solicita o renueva configuracion IP a un servidor DHCP?",
     "options": [
       "mkinitcpio",
       "dhclient",
@@ -5203,13 +5203,13 @@ window.SI_QUESTIONS = [
       "sed"
     ],
     "correctIndex": 1,
-    "explanation": "dhclient actua como cliente DHCP para obtener concesiones de red. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "dhclient actua como cliente DHCP para obtener concesiones de red.",
     "topicRef": "SI10 DHCP cliente"
   },
   {
     "id": "SI10-012",
     "unit": 10,
-    "statement": "Marca la opcion correcta segun SI10 DHCP cliente.",
+    "statement": "¿Que utilidad solicita o renueva configuracion IP a un servidor DHCP?",
     "options": [
       "fsck",
       "sed",
@@ -5217,7 +5217,7 @@ window.SI_QUESTIONS = [
       "dhclient"
     ],
     "correctIndex": 3,
-    "explanation": "dhclient actua como cliente DHCP para obtener concesiones de red. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "dhclient actua como cliente DHCP para obtener concesiones de red.",
     "topicRef": "SI10 DHCP cliente"
   },
   {
@@ -5237,7 +5237,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI10-014",
     "unit": 10,
-    "statement": "En relacion con SI10 Servicio SSH, selecciona la opcion correcta.",
+    "statement": "¿Que servicio permite administracion remota cifrada en Linux?",
     "options": [
       "TFTP",
       "SSH",
@@ -5245,13 +5245,13 @@ window.SI_QUESTIONS = [
       "FTP anonimo"
     ],
     "correctIndex": 1,
-    "explanation": "SSH protege autenticacion y trafico mediante cifrado. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "SSH protege autenticacion y trafico mediante cifrado.",
     "topicRef": "SI10 Servicio SSH"
   },
   {
     "id": "SI10-015",
     "unit": 10,
-    "statement": "Sobre SI10 Servicio SSH, indica la afirmacion correcta.",
+    "statement": "¿Que servicio permite administracion remota cifrada en Linux?",
     "options": [
       "FTP anonimo",
       "SSH",
@@ -5259,13 +5259,13 @@ window.SI_QUESTIONS = [
       "Telnet sin cifrar"
     ],
     "correctIndex": 1,
-    "explanation": "SSH protege autenticacion y trafico mediante cifrado. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "SSH protege autenticacion y trafico mediante cifrado.",
     "topicRef": "SI10 Servicio SSH"
   },
   {
     "id": "SI10-016",
     "unit": 10,
-    "statement": "Marca la opcion correcta segun SI10 Servicio SSH.",
+    "statement": "¿Que servicio permite administracion remota cifrada en Linux?",
     "options": [
       "Telnet sin cifrar",
       "TFTP",
@@ -5273,7 +5273,7 @@ window.SI_QUESTIONS = [
       "SSH"
     ],
     "correctIndex": 3,
-    "explanation": "SSH protege autenticacion y trafico mediante cifrado. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "SSH protege autenticacion y trafico mediante cifrado.",
     "topicRef": "SI10 Servicio SSH"
   },
   {
@@ -5293,7 +5293,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI10-018",
     "unit": 10,
-    "statement": "En relacion con SI10 Comparticion de recursos, selecciona la opcion correcta.",
+    "statement": "¿Que tecnologia se usa para compartir carpetas Linux con clientes Windows en red local?",
     "options": [
       "syslog",
       "GRUB",
@@ -5301,13 +5301,13 @@ window.SI_QUESTIONS = [
       "cron"
     ],
     "correctIndex": 2,
-    "explanation": "Samba implementa SMB/CIFS para interoperar con entornos Windows. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "Samba implementa SMB/CIFS para interoperar con entornos Windows.",
     "topicRef": "SI10 Comparticion de recursos"
   },
   {
     "id": "SI10-019",
     "unit": 10,
-    "statement": "Sobre SI10 Comparticion de recursos, indica la afirmacion correcta.",
+    "statement": "¿Que tecnologia se usa para compartir carpetas Linux con clientes Windows en red local?",
     "options": [
       "GRUB",
       "Samba",
@@ -5315,13 +5315,13 @@ window.SI_QUESTIONS = [
       "syslog"
     ],
     "correctIndex": 1,
-    "explanation": "Samba implementa SMB/CIFS para interoperar con entornos Windows. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "Samba implementa SMB/CIFS para interoperar con entornos Windows.",
     "topicRef": "SI10 Comparticion de recursos"
   },
   {
     "id": "SI10-020",
     "unit": 10,
-    "statement": "Marca la opcion correcta segun SI10 Comparticion de recursos.",
+    "statement": "¿Que tecnologia se usa para compartir carpetas Linux con clientes Windows en red local?",
     "options": [
       "Samba",
       "syslog",
@@ -5329,7 +5329,7 @@ window.SI_QUESTIONS = [
       "cron"
     ],
     "correctIndex": 0,
-    "explanation": "Samba implementa SMB/CIFS para interoperar con entornos Windows. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "Samba implementa SMB/CIFS para interoperar con entornos Windows.",
     "topicRef": "SI10 Comparticion de recursos"
   },
   {
@@ -5349,7 +5349,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI10-022",
     "unit": 10,
-    "statement": "En relacion con SI10 Comparticion Linux, selecciona la opcion correcta.",
+    "statement": "¿Que protocolo es habitual para compartir directorios entre sistemas Linux/Unix?",
     "options": [
       "IMAP",
       "NFS",
@@ -5357,13 +5357,13 @@ window.SI_QUESTIONS = [
       "POP3"
     ],
     "correctIndex": 1,
-    "explanation": "NFS exporta sistemas de archivos en red para clientes Unix-like. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "NFS exporta sistemas de archivos en red para clientes Unix-like.",
     "topicRef": "SI10 Comparticion Linux"
   },
   {
     "id": "SI10-023",
     "unit": 10,
-    "statement": "Sobre SI10 Comparticion Linux, indica la afirmacion correcta.",
+    "statement": "¿Que protocolo es habitual para compartir directorios entre sistemas Linux/Unix?",
     "options": [
       "NFS",
       "IMAP",
@@ -5371,13 +5371,13 @@ window.SI_QUESTIONS = [
       "RDP"
     ],
     "correctIndex": 0,
-    "explanation": "NFS exporta sistemas de archivos en red para clientes Unix-like. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "NFS exporta sistemas de archivos en red para clientes Unix-like.",
     "topicRef": "SI10 Comparticion Linux"
   },
   {
     "id": "SI10-024",
     "unit": 10,
-    "statement": "Marca la opcion correcta segun SI10 Comparticion Linux.",
+    "statement": "¿Que protocolo es habitual para compartir directorios entre sistemas Linux/Unix?",
     "options": [
       "POP3",
       "IMAP",
@@ -5385,7 +5385,7 @@ window.SI_QUESTIONS = [
       "RDP"
     ],
     "correctIndex": 2,
-    "explanation": "NFS exporta sistemas de archivos en red para clientes Unix-like. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "NFS exporta sistemas de archivos en red para clientes Unix-like.",
     "topicRef": "SI10 Comparticion Linux"
   },
   {
@@ -5405,7 +5405,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI10-026",
     "unit": 10,
-    "statement": "En relacion con SI10 Resolucion de nombres, selecciona la opcion correcta.",
+    "statement": "¿Que fichero indica servidores DNS de resolucion en muchas distribuciones?",
     "options": [
       "/etc/cron.daily",
       "/var/spool/mail",
@@ -5413,13 +5413,13 @@ window.SI_QUESTIONS = [
       "/etc/resolv.conf"
     ],
     "correctIndex": 3,
-    "explanation": "resolv.conf incluye nameserver y otras directivas de resolucion. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "resolv.conf incluye nameserver y otras directivas de resolucion.",
     "topicRef": "SI10 Resolucion de nombres"
   },
   {
     "id": "SI10-027",
     "unit": 10,
-    "statement": "Sobre SI10 Resolucion de nombres, indica la afirmacion correcta.",
+    "statement": "¿Que fichero indica servidores DNS de resolucion en muchas distribuciones?",
     "options": [
       "/etc/shadow",
       "/etc/cron.daily",
@@ -5427,13 +5427,13 @@ window.SI_QUESTIONS = [
       "/etc/resolv.conf"
     ],
     "correctIndex": 3,
-    "explanation": "resolv.conf incluye nameserver y otras directivas de resolucion. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "resolv.conf incluye nameserver y otras directivas de resolucion.",
     "topicRef": "SI10 Resolucion de nombres"
   },
   {
     "id": "SI10-028",
     "unit": 10,
-    "statement": "Marca la opcion correcta segun SI10 Resolucion de nombres.",
+    "statement": "¿Que fichero indica servidores DNS de resolucion en muchas distribuciones?",
     "options": [
       "/etc/resolv.conf",
       "/var/spool/mail",
@@ -5441,7 +5441,7 @@ window.SI_QUESTIONS = [
       "/etc/cron.daily"
     ],
     "correctIndex": 0,
-    "explanation": "resolv.conf incluye nameserver y otras directivas de resolucion. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "resolv.conf incluye nameserver y otras directivas de resolucion.",
     "topicRef": "SI10 Resolucion de nombres"
   },
   {
@@ -5461,7 +5461,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI10-030",
     "unit": 10,
-    "statement": "En relacion con SI10 Resolucion local, selecciona la opcion correcta.",
+    "statement": "¿Para que se utiliza el fichero /etc/hosts?",
     "options": [
       "Configurar particiones de swap",
       "Mapear nombres a IP localmente sin consultar DNS externo",
@@ -5469,13 +5469,13 @@ window.SI_QUESTIONS = [
       "Guardar binarios del kernel"
     ],
     "correctIndex": 1,
-    "explanation": "hosts permite resolucion estatica local de nombres. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "hosts permite resolucion estatica local de nombres.",
     "topicRef": "SI10 Resolucion local"
   },
   {
     "id": "SI10-031",
     "unit": 10,
-    "statement": "Sobre SI10 Resolucion local, indica la afirmacion correcta.",
+    "statement": "¿Para que se utiliza el fichero /etc/hosts?",
     "options": [
       "Definir usuarios y grupos",
       "Configurar particiones de swap",
@@ -5483,13 +5483,13 @@ window.SI_QUESTIONS = [
       "Guardar binarios del kernel"
     ],
     "correctIndex": 2,
-    "explanation": "hosts permite resolucion estatica local de nombres. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "hosts permite resolucion estatica local de nombres.",
     "topicRef": "SI10 Resolucion local"
   },
   {
     "id": "SI10-032",
     "unit": 10,
-    "statement": "Marca la opcion correcta segun SI10 Resolucion local.",
+    "statement": "¿Para que se utiliza el fichero /etc/hosts?",
     "options": [
       "Mapear nombres a IP localmente sin consultar DNS externo",
       "Definir usuarios y grupos",
@@ -5497,7 +5497,7 @@ window.SI_QUESTIONS = [
       "Guardar binarios del kernel"
     ],
     "correctIndex": 0,
-    "explanation": "hosts permite resolucion estatica local de nombres. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "hosts permite resolucion estatica local de nombres.",
     "topicRef": "SI10 Resolucion local"
   },
   {
@@ -5517,7 +5517,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI10-034",
     "unit": 10,
-    "statement": "En relacion con SI10 Seguridad, selecciona la opcion correcta.",
+    "statement": "¿Que herramienta simplifica reglas de firewall en Ubuntu?",
     "options": [
       "ufw",
       "passwd",
@@ -5525,13 +5525,13 @@ window.SI_QUESTIONS = [
       "apt-key"
     ],
     "correctIndex": 0,
-    "explanation": "ufw gestiona reglas de netfilter con sintaxis simplificada. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "ufw gestiona reglas de netfilter con sintaxis simplificada.",
     "topicRef": "SI10 Seguridad"
   },
   {
     "id": "SI10-035",
     "unit": 10,
-    "statement": "Sobre SI10 Seguridad, indica la afirmacion correcta.",
+    "statement": "¿Que herramienta simplifica reglas de firewall en Ubuntu?",
     "options": [
       "cron",
       "apt-key",
@@ -5539,13 +5539,13 @@ window.SI_QUESTIONS = [
       "ufw"
     ],
     "correctIndex": 3,
-    "explanation": "ufw gestiona reglas de netfilter con sintaxis simplificada. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "ufw gestiona reglas de netfilter con sintaxis simplificada.",
     "topicRef": "SI10 Seguridad"
   },
   {
     "id": "SI10-036",
     "unit": 10,
-    "statement": "Marca la opcion correcta segun SI10 Seguridad.",
+    "statement": "¿Que herramienta simplifica reglas de firewall en Ubuntu?",
     "options": [
       "passwd",
       "ufw",
@@ -5553,7 +5553,7 @@ window.SI_QUESTIONS = [
       "apt-key"
     ],
     "correctIndex": 1,
-    "explanation": "ufw gestiona reglas de netfilter con sintaxis simplificada. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "ufw gestiona reglas de netfilter con sintaxis simplificada.",
     "topicRef": "SI10 Seguridad"
   },
   {
@@ -5573,7 +5573,7 @@ window.SI_QUESTIONS = [
   {
     "id": "SI10-038",
     "unit": 10,
-    "statement": "En relacion con SI10 Diagnostico de red, selecciona la opcion correcta.",
+    "statement": "¿Que comando moderno muestra sockets y puertos en escucha?",
     "options": [
       "echo",
       "uname",
@@ -5581,13 +5581,13 @@ window.SI_QUESTIONS = [
       "ss"
     ],
     "correctIndex": 3,
-    "explanation": "ss inspecciona conexiones y puertos, sustituyendo en parte a netstat. Esta pregunta repasa el mismo concepto en formato contextual.",
+    "explanation": "ss inspecciona conexiones y puertos, sustituyendo en parte a netstat.",
     "topicRef": "SI10 Diagnostico de red"
   },
   {
     "id": "SI10-039",
     "unit": 10,
-    "statement": "Sobre SI10 Diagnostico de red, indica la afirmacion correcta.",
+    "statement": "¿Que comando moderno muestra sockets y puertos en escucha?",
     "options": [
       "ss",
       "echo",
@@ -5595,13 +5595,13 @@ window.SI_QUESTIONS = [
       "uname"
     ],
     "correctIndex": 0,
-    "explanation": "ss inspecciona conexiones y puertos, sustituyendo en parte a netstat. Esta variante cambia el enunciado para reforzar la comprension.",
+    "explanation": "ss inspecciona conexiones y puertos, sustituyendo en parte a netstat.",
     "topicRef": "SI10 Diagnostico de red"
   },
   {
     "id": "SI10-040",
     "unit": 10,
-    "statement": "Marca la opcion correcta segun SI10 Diagnostico de red.",
+    "statement": "¿Que comando moderno muestra sockets y puertos en escucha?",
     "options": [
       "uname",
       "echo",
@@ -5609,7 +5609,7 @@ window.SI_QUESTIONS = [
       "ss"
     ],
     "correctIndex": 3,
-    "explanation": "ss inspecciona conexiones y puertos, sustituyendo en parte a netstat. Esta variante valida el mismo contenido con redaccion alternativa.",
+    "explanation": "ss inspecciona conexiones y puertos, sustituyendo en parte a netstat.",
     "topicRef": "SI10 Diagnostico de red"
   }
 ];

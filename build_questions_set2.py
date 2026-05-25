@@ -824,19 +824,9 @@ def build_questions():
 
         q_index = 1
         for seed in seeds:
-            for variant in range(4):
-                if variant == 0:
-                    statement = seed["question"]
-                    explanation = seed["explanation"]
-                elif variant == 1:
-                    statement = f"En relacion con {seed['topicRef']}, selecciona la opcion correcta."
-                    explanation = seed["explanation"] + " Esta variante refuerza el mismo concepto desde contexto de unidad."
-                elif variant == 2:
-                    statement = f"Sobre {seed['topicRef']}, indica la afirmacion correcta."
-                    explanation = seed["explanation"] + " Esta variante amplia la practica con redaccion distinta."
-                else:
-                    statement = f"Marca la opcion correcta segun {seed['topicRef']}."
-                    explanation = seed["explanation"] + " Esta variante comprueba el mismo objetivo con otro enunciado."
+            for _ in range(4):
+                statement = seed["question"]
+                explanation = seed["explanation"]
 
                 options = [seed["correct"], *seed["wrongs"]]
                 rng.shuffle(options)
